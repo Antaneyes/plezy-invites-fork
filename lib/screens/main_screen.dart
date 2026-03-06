@@ -1,4 +1,5 @@
 import 'dart:io' show Platform, exit;
+import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show KeyUpEvent, SystemNavigator;
@@ -47,6 +48,7 @@ import 'video_player_screen.dart';
 import 'profile/profile_switch_screen.dart';
 import '../services/watch_next_service.dart';
 import '../watch_together/watch_together.dart';
+import '../watch_together/widgets/watch_together_invitation_dialogs.dart';
 
 /// Provides access to the main screen's focus control.
 class MainScreenFocusScope extends InheritedWidget {
@@ -144,6 +146,7 @@ class _MainScreenState extends State<MainScreen> with RouteAware, WindowListener
     if (!_isOffline) {
       _setupWatchTogetherCallback();
       _setupWatchNextDeepLink();
+      _setupWatchTogetherInvitations();
     }
 
     // Set up data invalidation callback for profile switching (skip in offline mode)
@@ -338,6 +341,37 @@ class _MainScreenState extends State<MainScreen> with RouteAware, WindowListener
     });
   }
 
+  void _setupWatchTogetherInvitations() {
+    _inviteEventsSubscription?.cancel();
+    final invitationProvider = context.read<WatchTogetherInvitationProvider>();
+    _inviteEventsSubscription = invitationProvider.inviteEvents.listen((invite) {
+      if (!mounted || _isOffline) return;
+      _showInvitationDialog(invite);
+    });
+  }
+
+  Future<void> _showInvitationDialog(SessionInvitation invite) async {
+    final decision = await showIncomingWatchTogetherInvitationDialog(context, invite);
+
+    if (!mounted) return;
+    final invitationProvider = context.read<WatchTogetherInvitationProvider>();
+    if (decision == IncomingInvitationAction.join) {
+      try {
+        final watchTogether = context.read<WatchTogetherProvider>();
+        final displayName = context.read<UserProfileProvider>().currentUser?.displayName.trim();
+        if (displayName != null && displayName.isNotEmpty) {
+          watchTogether.setDisplayName(displayName);
+        }
+        await watchTogether.joinSession(invite.sessionId);
+        invitationProvider.acceptInvite(invite);
+      } catch (e) {
+        appLogger.e('Failed to join invited session', error: e);
+      }
+    } else if (decision == IncomingInvitationAction.decline) {
+      invitationProvider.declineInvite(invite);
+    }
+  }
+
   /// Handle a Watch Next content ID by fetching metadata and starting playback
   Future<void> _handleWatchNextContentId(String contentId) async {
     if (!mounted) return;
@@ -401,6 +435,7 @@ class _MainScreenState extends State<MainScreen> with RouteAware, WindowListener
   }
 
   bool _companionRemoteSetup = false;
+  StreamSubscription<SessionInvitation>? _inviteEventsSubscription;
 
   @override
   void didChangeDependencies() {
@@ -518,6 +553,7 @@ class _MainScreenState extends State<MainScreen> with RouteAware, WindowListener
       receiver.onHome = null;
       receiver.onSearchAction = null;
     }
+    _inviteEventsSubscription?.cancel();
 
     super.dispose();
   }
@@ -1114,9 +1150,7 @@ class _MainScreenState extends State<MainScreen> with RouteAware, WindowListener
               builder: (context, settingsProvider, child) {
                 final hideLabels = !settingsProvider.showNavBarLabels;
                 return NavigationBarTheme(
-                  data: NavigationBarTheme.of(context).copyWith(
-                    height: hideLabels ? 56 : null,
-                  ),
+                  data: NavigationBarTheme.of(context).copyWith(height: hideLabels ? 56 : null),
                   child: NavigationBar(
                     selectedIndex: _currentIndex,
                     onDestinationSelected: _selectTab,

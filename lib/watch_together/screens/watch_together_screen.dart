@@ -6,15 +6,19 @@ import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
 
 import '../../i18n/strings.g.dart';
+import '../../providers/user_profile_provider.dart';
 import '../../focus/focusable_button.dart';
 import '../../focus/focusable_wrapper.dart';
 import '../../utils/app_logger.dart';
 import '../../utils/dialogs.dart';
 import '../../widgets/focused_scroll_scaffold.dart';
+import '../models/invite_target.dart';
 import '../models/watch_session.dart';
+import '../providers/watch_together_invitation_provider.dart';
 import '../providers/watch_together_provider.dart';
 import '../services/watch_together_peer_service.dart';
 import '../widgets/join_session_dialog.dart';
+import '../widgets/watch_together_invitation_dialogs.dart';
 
 /// Main screen for Watch Together functionality
 ///
@@ -104,6 +108,7 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final invites = context.watch<WatchTogetherInvitationProvider>();
 
     return Center(
       child: ConstrainedBox(
@@ -172,6 +177,22 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
                   ),
                 ),
               ),
+              const SizedBox(height: 16),
+              SizedBox(
+                width: double.infinity,
+                child: FocusableButton(
+                  onPressed: _isCreating || _isJoining ? null : () => _openInvitationsInbox(context, invites),
+                  child: OutlinedButton.icon(
+                    onPressed: _isCreating || _isJoining ? null : () => _openInvitationsInbox(context, invites),
+                    icon: const Icon(Symbols.mail_rounded),
+                    label: Text(
+                      invites.pendingCount > 0
+                          ? t.watchTogether.invitations.buttonWithCount(count: invites.pendingCount)
+                          : t.watchTogether.invitations.button,
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
@@ -186,6 +207,7 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
     setState(() => _isCreating = true);
 
     try {
+      widget.watchTogether.setDisplayName(_currentPlexDisplayName());
       await widget.watchTogether.createSession(controlMode: controlMode);
     } catch (e) {
       appLogger.e('Failed to create session', error: e);
@@ -244,6 +266,7 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
     setState(() => _isJoining = true);
 
     try {
+      widget.watchTogether.setDisplayName(_currentPlexDisplayName());
       await widget.watchTogether.joinSession(sessionId);
     } catch (e) {
       appLogger.e('Failed to join session', error: e);
@@ -255,6 +278,31 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
         setState(() => _isJoining = false);
       }
     }
+  }
+
+  Future<void> _openInvitationsInbox(BuildContext context, WatchTogetherInvitationProvider invites) async {
+    await invites.refreshInvites();
+    if (!context.mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => InvitationsInboxDialog(
+        onJoinInvitation: (invite) async {
+          Navigator.of(dialogContext).pop();
+          widget.watchTogether.setDisplayName(_currentPlexDisplayName());
+          await widget.watchTogether.joinSession(invite.sessionId);
+          invites.acceptInvite(invite);
+        },
+      ),
+    );
+  }
+
+  String _currentPlexDisplayName() {
+    final user = context.read<UserProfileProvider>().currentUser;
+    final displayName = user?.displayName.trim();
+    if (displayName != null && displayName.isNotEmpty) {
+      return displayName;
+    }
+    return 'Usuario';
   }
 }
 
@@ -391,6 +439,21 @@ class _ActiveSessionContent extends StatelessWidget {
 
         const SizedBox(height: 24),
 
+        if (watchTogether.isHost) ...[
+          SizedBox(
+            width: double.infinity,
+            child: FocusableButton(
+              onPressed: () => _inviteParticipant(context),
+              child: FilledButton.icon(
+                onPressed: () => _inviteParticipant(context),
+                icon: const Icon(Symbols.person_add_rounded),
+                label: const Text('Invitar amigo'),
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+        ],
+
         // Leave/End Session Button
         SizedBox(
           width: double.infinity,
@@ -424,6 +487,31 @@ class _ActiveSessionContent extends StatelessWidget {
     if (confirmed) {
       await watchTogether.leaveSession();
     }
+  }
+
+  Future<void> _inviteParticipant(BuildContext context) async {
+    final invitationProvider = context.read<WatchTogetherInvitationProvider>();
+    final userProfile = context.read<UserProfileProvider>();
+    final targets = await invitationProvider.loadInviteTargets();
+    if (!context.mounted) return;
+
+    final selectedTarget = await showDialog<InviteTarget>(
+      context: context,
+      builder: (_) => InviteByIdentityDialog(targets: targets),
+    );
+    if (selectedTarget == null || selectedTarget.identity.isEmpty) return;
+
+    final fromName = userProfile.currentUser?.displayName ?? t.watchTogether.host;
+    invitationProvider.sendInvite(
+      toIdentity: selectedTarget.identity,
+      sessionId: watchTogether.sessionId ?? '',
+      fromDisplayName: fromName,
+      mediaTitle: watchTogether.session?.mediaTitle,
+      controlMode: watchTogether.controlMode.name,
+    );
+
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t.watchTogether.invitations.invitationSent)));
   }
 }
 

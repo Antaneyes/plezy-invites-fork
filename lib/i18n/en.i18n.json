@@ -685,7 +685,29 @@
     "relayUnreachable": "The relay server is unreachable. This may be caused by your ISP blocking the connection. You can still try, but Watch Together may not work.",
     "reconnectingToHost": "Reconnecting to host...",
     "participantJoined": "${name} joined",
-    "participantLeft": "${name} left"
+    "participantLeft": "${name} left",
+    "invitations": {
+      "button": "Invitations",
+      "buttonWithCount": "Invitations (${count})",
+      "inviteFriend": "Invite friend",
+      "invitationSent": "Invitation sent",
+      "searchFriends": "Search friends",
+      "searchHint": "Type a name",
+      "noFriendsFound": "No friends found for this account",
+      "homeBadge": "Home",
+      "friendBadge": "Friend",
+      "inboxTitle": "Session invitations",
+      "noPending": "No pending invitations",
+      "sessionLine": "Session: ${sessionId}",
+      "mediaLine": "Media: ${mediaTitle}",
+      "incomingTitle": "Watch Together invitation",
+      "incomingBodyWithMedia": "${fromName} invited you to watch \"${mediaTitle}\"",
+      "incomingBodyWithoutMedia": "${fromName} invited you to a Watch Together session",
+      "later": "Later",
+      "decline": "Decline",
+      "join": "Join",
+      "close": "Close"
+    }
   },
   "downloads": {
     "title": "Downloads",

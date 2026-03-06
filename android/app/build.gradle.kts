@@ -50,7 +50,9 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.edde746.plezy"
+        val baseApplicationId = "com.edde746.plezy"
+        val appIdSuffix = System.getenv("PLEZY_APP_ID_SUFFIX")?.trim().orEmpty()
+        applicationId = if (appIdSuffix.isNotEmpty()) "$baseApplicationId.$appIdSuffix" else baseApplicationId
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = 25  // Fire OS 6.x (API 25); overrides libmpv-android's minSdk=26
@@ -102,10 +104,14 @@ android {
             val keystorePropertiesFile = rootProject.file("key.properties")
             if (keystorePropertiesFile.exists()) {
                 signingConfig = signingConfigs.getByName("release")
+            } else {
+                // Fallback for local/CI release test builds so APK is always installable.
+                signingConfig = signingConfigs.getByName("debug")
             }
             // If key.properties doesn't exist, it will use debug signing for CI builds
             ndk {
-                debugSymbolLevel = "FULL"
+                // Keep release APK size reasonable for sideload testing.
+                debugSymbolLevel = "SYMBOL_TABLE"
             }
         }
     }

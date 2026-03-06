@@ -94,16 +94,16 @@ class _TranslationsAuthKo implements TranslationsAuthEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => 'Plex 계정으로 로그인';
-	@override String get showQRCode => 'QR 코드';
-	@override String get authenticate => '인증';
-	@override String get debugEnterToken => '디버깅을 위해 Plex 토큰을 입력하세요.';
-	@override String get plexTokenLabel => 'Plex 인증 토큰';
-	@override String get plexTokenHint => 'Plex.tv 토큰을 입력하세요';
-	@override String get authenticationTimeout => '인증 시간이 초과되었습니다. 다시 시도해 주세요.';
-	@override String get scanQRToSignIn => 'QR 코드를 스캔하여 로그인';
-	@override String get waitingForAuth => '인증 대기 중... 브라우저에서 로그인을 완료해 주세요.';
-	@override String get useBrowser => '브라우저 사용';
+	@override String get signInWithPlex => 'Plex ê³„ì •ìœ¼ë¡œ ë¡œê·¸ì¸';
+	@override String get showQRCode => 'QR ì½”ë“œ';
+	@override String get authenticate => 'ì¸ì¦';
+	@override String get debugEnterToken => 'ë””ë²„ê¹…ì„ ìœ„í•´ Plex í† í°ì„ ìž…ë ¥í•˜ì„¸ìš”.';
+	@override String get plexTokenLabel => 'Plex ì¸ì¦ í† í°';
+	@override String get plexTokenHint => 'Plex.tv í† í°ì„ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get authenticationTimeout => 'ì¸ì¦ ì‹œê°„ì´ ì´ˆê³¼ë˜ì—ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•´ ì£¼ì„¸ìš”.';
+	@override String get scanQRToSignIn => 'QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ì—¬ ë¡œê·¸ì¸';
+	@override String get waitingForAuth => 'ì¸ì¦ ëŒ€ê¸° ì¤‘... ë¸Œë¼ìš°ì €ì—ì„œ ë¡œê·¸ì¸ì„ ì™„ë£Œí•´ ì£¼ì„¸ìš”.';
+	@override String get useBrowser => 'ë¸Œë¼ìš°ì € ì‚¬ìš©';
 }
 
 // Path: common
@@ -113,50 +113,50 @@ class _TranslationsCommonKo implements TranslationsCommonEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => '취소';
-	@override String get save => '저장';
-	@override String get close => '닫기';
-	@override String get clear => '지우기';
-	@override String get reset => '초기화';
-	@override String get later => '나중에';
-	@override String get submit => '보내기';
-	@override String get confirm => '확인';
-	@override String get retry => '재시도';
-	@override String get logout => '로그아웃';
-	@override String get unknown => '알 수 없는';
-	@override String get refresh => '새로고침';
-	@override String get yes => '예';
-	@override String get no => '아니오';
-	@override String get delete => '삭제';
-	@override String get shuffle => '무작위 재생';
-	@override String get addTo => '추가하기...';
-	@override String get createNew => '새로 만들기';
-	@override String get remove => '삭제';
-	@override String get paste => '붙여넣기';
-	@override String get connect => '연결';
-	@override String get disconnect => '연결 해제';
-	@override String get play => '재생';
-	@override String get pause => '일시정지';
-	@override String get resume => '재개';
-	@override String get error => '오류';
-	@override String get search => '검색';
-	@override String get home => '홈';
-	@override String get back => '뒤로';
-	@override String get settings => '설정';
-	@override String get mute => '음소거';
-	@override String get ok => '확인';
-	@override String get loading => '로딩 중...';
-	@override String get reconnect => '다시 연결';
-	@override String get exitConfirmTitle => '앱을 종료하시겠습니까?';
-	@override String get exitConfirmMessage => '정말 종료하시겠습니까?';
-	@override String get dontAskAgain => '다시 묻지 않기';
-	@override String get exit => '종료';
-	@override String get viewAll => '모두 보기';
-	@override String get checkingNetwork => '네트워크 확인 중...';
-	@override String get refreshingServers => '서버 새로고침 중...';
-	@override String get loadingServers => '서버 로딩 중...';
-	@override String get connectingToServers => '서버 연결 중...';
-	@override String get startingOfflineMode => '오프라인 모드 시작 중...';
+	@override String get cancel => 'ì·¨ì†Œ';
+	@override String get save => 'ì €ìž¥';
+	@override String get close => 'ë‹«ê¸°';
+	@override String get clear => 'ì§€ìš°ê¸°';
+	@override String get reset => 'ì´ˆê¸°í™”';
+	@override String get later => 'ë‚˜ì¤‘ì—';
+	@override String get submit => 'ë³´ë‚´ê¸°';
+	@override String get confirm => 'í™•ì¸';
+	@override String get retry => 'ìž¬ì‹œë„';
+	@override String get logout => 'ë¡œê·¸ì•„ì›ƒ';
+	@override String get unknown => 'ì•Œ ìˆ˜ ì—†ëŠ”';
+	@override String get refresh => 'ìƒˆë¡œê³ ì¹¨';
+	@override String get yes => 'ì˜ˆ';
+	@override String get no => 'ì•„ë‹ˆì˜¤';
+	@override String get delete => 'ì‚­ì œ';
+	@override String get shuffle => 'ë¬´ìž‘ìœ„ ìž¬ìƒ';
+	@override String get addTo => 'ì¶”ê°€í•˜ê¸°...';
+	@override String get createNew => 'ìƒˆë¡œ ë§Œë“¤ê¸°';
+	@override String get remove => 'ì‚­ì œ';
+	@override String get paste => 'ë¶™ì—¬ë„£ê¸°';
+	@override String get connect => 'ì—°ê²°';
+	@override String get disconnect => 'ì—°ê²° í•´ì œ';
+	@override String get play => 'ìž¬ìƒ';
+	@override String get pause => 'ì¼ì‹œì •ì§€';
+	@override String get resume => 'ìž¬ê°œ';
+	@override String get error => 'ì˜¤ë¥˜';
+	@override String get search => 'ê²€ìƒ‰';
+	@override String get home => 'í™ˆ';
+	@override String get back => 'ë’¤ë¡œ';
+	@override String get settings => 'ì„¤ì •';
+	@override String get mute => 'ìŒì†Œê±°';
+	@override String get ok => 'í™•ì¸';
+	@override String get loading => 'ë¡œë”© ì¤‘...';
+	@override String get reconnect => 'ë‹¤ì‹œ ì—°ê²°';
+	@override String get exitConfirmTitle => 'ì•±ì„ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get exitConfirmMessage => 'ì •ë§ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get dontAskAgain => 'ë‹¤ì‹œ ë¬»ì§€ ì•Šê¸°';
+	@override String get exit => 'ì¢…ë£Œ';
+	@override String get viewAll => 'ëª¨ë‘ ë³´ê¸°';
+	@override String get checkingNetwork => 'ë„¤íŠ¸ì›Œí¬ í™•ì¸ ì¤‘...';
+	@override String get refreshingServers => 'ì„œë²„ ìƒˆë¡œê³ ì¹¨ ì¤‘...';
+	@override String get loadingServers => 'ì„œë²„ ë¡œë”© ì¤‘...';
+	@override String get connectingToServers => 'ì„œë²„ ì—°ê²° ì¤‘...';
+	@override String get startingOfflineMode => 'ì˜¤í”„ë¼ì¸ ëª¨ë“œ ì‹œìž‘ ì¤‘...';
 }
 
 // Path: screens
@@ -166,11 +166,11 @@ class _TranslationsScreensKo implements TranslationsScreensEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get licenses => '라이선스';
-	@override String get switchProfile => '프로필 전환';
-	@override String get subtitleStyling => '자막 스타일 설정';
+	@override String get licenses => 'ë¼ì´ì„ ìŠ¤';
+	@override String get switchProfile => 'í”„ë¡œí•„ ì „í™˜';
+	@override String get subtitleStyling => 'ìžë§‰ ìŠ¤íƒ€ì¼ ì„¤ì •';
 	@override String get mpvConfig => 'mpv.conf';
-	@override String get logs => '로그';
+	@override String get logs => 'ë¡œê·¸';
 }
 
 // Path: update
@@ -180,13 +180,13 @@ class _TranslationsUpdateKo implements TranslationsUpdateEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => '사용 가능한 업데이트';
-	@override String versionAvailable({required Object version}) => '버전 ${version} 출시됨';
-	@override String currentVersion({required Object version}) => '현재 버전: ${version}';
-	@override String get skipVersion => '이 버전 건너뛰기';
-	@override String get viewRelease => '릴리스 정보 보기';
-	@override String get latestVersion => '최신 버전을 사용 중입니다';
-	@override String get checkFailed => '업데이트 확인 실패';
+	@override String get available => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì—…ë°ì´íŠ¸';
+	@override String versionAvailable({required Object version}) => 'ë²„ì „ ${version} ì¶œì‹œë¨';
+	@override String currentVersion({required Object version}) => 'í˜„ìž¬ ë²„ì „: ${version}';
+	@override String get skipVersion => 'ì´ ë²„ì „ ê±´ë„ˆë›°ê¸°';
+	@override String get viewRelease => 'ë¦´ë¦¬ìŠ¤ ì •ë³´ ë³´ê¸°';
+	@override String get latestVersion => 'ìµœì‹  ë²„ì „ì„ ì‚¬ìš© ì¤‘ìž…ë‹ˆë‹¤';
+	@override String get checkFailed => 'ì—…ë°ì´íŠ¸ í™•ì¸ ì‹¤íŒ¨';
 }
 
 // Path: settings
@@ -196,141 +196,141 @@ class _TranslationsSettingsKo implements TranslationsSettingsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '설정';
-	@override String get language => '언어';
-	@override String get theme => '테마';
-	@override String get appearance => '외관';
-	@override String get videoPlayback => '비디오 재생';
-	@override String get advanced => '고급';
-	@override String get episodePosterMode => '에피소드 포스터 스타일';
-	@override String get seriesPoster => '시리즈 포스터';
-	@override String get seriesPosterDescription => '모든 에피소드에 시리즈 포스터 표시';
-	@override String get seasonPoster => '시즌 포스터';
-	@override String get seasonPosterDescription => '에피소드에 시즌별 포스터 표시';
-	@override String get episodeThumbnail => '에피소드 썸네일';
-	@override String get episodeThumbnailDescription => '16:9 에피소드 스크린샷 썸네일 표시';
-	@override String get showHeroSectionDescription => '홈 화면에 주요 콘텐츠 캐러셀(슬라이드) 표시';
-	@override String get secondsLabel => '초';
-	@override String get minutesLabel => '분';
-	@override String get secondsShort => '초';
-	@override String get minutesShort => '분';
-	@override String durationHint({required Object min, required Object max}) => '기간 입력 (${min}-${max})';
-	@override String get systemTheme => '시스템 설정';
-	@override String get systemThemeDescription => '시스템 설정에 따름';
-	@override String get lightTheme => '라이트 모드';
-	@override String get darkTheme => '다크 모드';
+	@override String get title => 'ì„¤ì •';
+	@override String get language => 'ì–¸ì–´';
+	@override String get theme => 'í…Œë§ˆ';
+	@override String get appearance => 'ì™¸ê´€';
+	@override String get videoPlayback => 'ë¹„ë””ì˜¤ ìž¬ìƒ';
+	@override String get advanced => 'ê³ ê¸‰';
+	@override String get episodePosterMode => 'ì—í”¼ì†Œë“œ í¬ìŠ¤í„° ìŠ¤íƒ€ì¼';
+	@override String get seriesPoster => 'ì‹œë¦¬ì¦ˆ í¬ìŠ¤í„°';
+	@override String get seriesPosterDescription => 'ëª¨ë“  ì—í”¼ì†Œë“œì— ì‹œë¦¬ì¦ˆ í¬ìŠ¤í„° í‘œì‹œ';
+	@override String get seasonPoster => 'ì‹œì¦Œ í¬ìŠ¤í„°';
+	@override String get seasonPosterDescription => 'ì—í”¼ì†Œë“œì— ì‹œì¦Œë³„ í¬ìŠ¤í„° í‘œì‹œ';
+	@override String get episodeThumbnail => 'ì—í”¼ì†Œë“œ ì¸ë„¤ì¼';
+	@override String get episodeThumbnailDescription => '16:9 ì—í”¼ì†Œë“œ ìŠ¤í¬ë¦°ìƒ· ì¸ë„¤ì¼ í‘œì‹œ';
+	@override String get showHeroSectionDescription => 'í™ˆ í™”ë©´ì— ì£¼ìš” ì½˜í…ì¸  ìºëŸ¬ì…€(ìŠ¬ë¼ì´ë“œ) í‘œì‹œ';
+	@override String get secondsLabel => 'ì´ˆ';
+	@override String get minutesLabel => 'ë¶„';
+	@override String get secondsShort => 'ì´ˆ';
+	@override String get minutesShort => 'ë¶„';
+	@override String durationHint({required Object min, required Object max}) => 'ê¸°ê°„ ìž…ë ¥ (${min}-${max})';
+	@override String get systemTheme => 'ì‹œìŠ¤í…œ ì„¤ì •';
+	@override String get systemThemeDescription => 'ì‹œìŠ¤í…œ ì„¤ì •ì— ë”°ë¦„';
+	@override String get lightTheme => 'ë¼ì´íŠ¸ ëª¨ë“œ';
+	@override String get darkTheme => 'ë‹¤í¬ ëª¨ë“œ';
 	@override String get oledTheme => 'OLED';
-	@override String get oledThemeDescription => 'OLED 화면을 위한 순수 검정';
-	@override String get libraryDensity => '라이브러리 표시 밀도';
-	@override String get compact => '좁게';
-	@override String get compactDescription => '카드를 작게 표시하여 더 많은 항목을 보여줍니다.';
-	@override String get normal => '보통';
-	@override String get normalDescription => '기본 크기';
-	@override String get comfortable => '넓게';
-	@override String get comfortableDescription => '카드를 크게 표시하여 더 적은 항목을 보여줍니다.';
-	@override String get viewMode => '보기 모드';
-	@override String get gridView => '그리드 보기';
-	@override String get gridViewDescription => '항목을 그리드 레이아웃으로 표시합니다';
-	@override String get listView => '목록 보기';
-	@override String get listViewDescription => '항목을 목록 레이아웃으로 표시합니다';
-	@override String get showHeroSection => '주요 추천 영역 표시';
-	@override String get useGlobalHubs => 'Plex 홈 레이아웃 사용';
-	@override String get useGlobalHubsDescription => '공식 Plex 클라이언트처럼 홈 페이지 허브를 표시합니다. 끄면 라이브러리별 추천이 대신 표시됩니다.';
-	@override String get showServerNameOnHubs => '허브에 서버 이름 표시';
-	@override String get showServerNameOnHubsDescription => '허브 제목에 항상 서버 이름을 표시합니다. 끄면 중복된 허브 이름에만 표시됩니다.';
-	@override String get alwaysKeepSidebarOpen => '사이드바 항상 열어두기';
-	@override String get alwaysKeepSidebarOpenDescription => '사이드바가 확장된 상태로 유지되고 콘텐츠 영역이 맞춰집니다';
-	@override String get showUnwatchedCount => '미시청 수 표시';
-	@override String get showUnwatchedCountDescription => '시리즈 및 시즌에 미시청 에피소드 수 표시';
-	@override String get hideSpoilers => '미시청 에피소드 스포일러 숨기기';
-	@override String get hideSpoilersDescription => '아직 시청하지 않은 에피소드의 썸네일을 흐리게 하고 설명을 숨깁니다';
-	@override String get playerBackend => '플레이어 백엔드';
-	@override String get exoPlayer => 'ExoPlayer (권장)';
-	@override String get exoPlayerDescription => '더 나은 하드웨어 지원을 제공하는 Android 네이티브 플레이어';
+	@override String get oledThemeDescription => 'OLED í™”ë©´ì„ ìœ„í•œ ìˆœìˆ˜ ê²€ì •';
+	@override String get libraryDensity => 'ë¼ì´ë¸ŒëŸ¬ë¦¬ í‘œì‹œ ë°€ë„';
+	@override String get compact => 'ì¢ê²Œ';
+	@override String get compactDescription => 'ì¹´ë“œë¥¼ ìž‘ê²Œ í‘œì‹œí•˜ì—¬ ë” ë§Žì€ í•­ëª©ì„ ë³´ì—¬ì¤ë‹ˆë‹¤.';
+	@override String get normal => 'ë³´í†µ';
+	@override String get normalDescription => 'ê¸°ë³¸ í¬ê¸°';
+	@override String get comfortable => 'ë„“ê²Œ';
+	@override String get comfortableDescription => 'ì¹´ë“œë¥¼ í¬ê²Œ í‘œì‹œí•˜ì—¬ ë” ì ì€ í•­ëª©ì„ ë³´ì—¬ì¤ë‹ˆë‹¤.';
+	@override String get viewMode => 'ë³´ê¸° ëª¨ë“œ';
+	@override String get gridView => 'ê·¸ë¦¬ë“œ ë³´ê¸°';
+	@override String get gridViewDescription => 'í•­ëª©ì„ ê·¸ë¦¬ë“œ ë ˆì´ì•„ì›ƒìœ¼ë¡œ í‘œì‹œí•©ë‹ˆë‹¤';
+	@override String get listView => 'ëª©ë¡ ë³´ê¸°';
+	@override String get listViewDescription => 'í•­ëª©ì„ ëª©ë¡ ë ˆì´ì•„ì›ƒìœ¼ë¡œ í‘œì‹œí•©ë‹ˆë‹¤';
+	@override String get showHeroSection => 'ì£¼ìš” ì¶”ì²œ ì˜ì—­ í‘œì‹œ';
+	@override String get useGlobalHubs => 'Plex í™ˆ ë ˆì´ì•„ì›ƒ ì‚¬ìš©';
+	@override String get useGlobalHubsDescription => 'ê³µì‹ Plex í´ë¼ì´ì–¸íŠ¸ì²˜ëŸ¼ í™ˆ íŽ˜ì´ì§€ í—ˆë¸Œë¥¼ í‘œì‹œí•©ë‹ˆë‹¤. ë„ë©´ ë¼ì´ë¸ŒëŸ¬ë¦¬ë³„ ì¶”ì²œì´ ëŒ€ì‹  í‘œì‹œë©ë‹ˆë‹¤.';
+	@override String get showServerNameOnHubs => 'í—ˆë¸Œì— ì„œë²„ ì´ë¦„ í‘œì‹œ';
+	@override String get showServerNameOnHubsDescription => 'í—ˆë¸Œ ì œëª©ì— í•­ìƒ ì„œë²„ ì´ë¦„ì„ í‘œì‹œí•©ë‹ˆë‹¤. ë„ë©´ ì¤‘ë³µëœ í—ˆë¸Œ ì´ë¦„ì—ë§Œ í‘œì‹œë©ë‹ˆë‹¤.';
+	@override String get alwaysKeepSidebarOpen => 'ì‚¬ì´ë“œë°” í•­ìƒ ì—´ì–´ë‘ê¸°';
+	@override String get alwaysKeepSidebarOpenDescription => 'ì‚¬ì´ë“œë°”ê°€ í™•ìž¥ëœ ìƒíƒœë¡œ ìœ ì§€ë˜ê³  ì½˜í…ì¸  ì˜ì—­ì´ ë§žì¶°ì§‘ë‹ˆë‹¤';
+	@override String get showUnwatchedCount => 'ë¯¸ì‹œì²­ ìˆ˜ í‘œì‹œ';
+	@override String get showUnwatchedCountDescription => 'ì‹œë¦¬ì¦ˆ ë° ì‹œì¦Œì— ë¯¸ì‹œì²­ ì—í”¼ì†Œë“œ ìˆ˜ í‘œì‹œ';
+	@override String get hideSpoilers => 'ë¯¸ì‹œì²­ ì—í”¼ì†Œë“œ ìŠ¤í¬ì¼ëŸ¬ ìˆ¨ê¸°ê¸°';
+	@override String get hideSpoilersDescription => 'ì•„ì§ ì‹œì²­í•˜ì§€ ì•Šì€ ì—í”¼ì†Œë“œì˜ ì¸ë„¤ì¼ì„ íë¦¬ê²Œ í•˜ê³  ì„¤ëª…ì„ ìˆ¨ê¹ë‹ˆë‹¤';
+	@override String get playerBackend => 'í”Œë ˆì´ì–´ ë°±ì—”ë“œ';
+	@override String get exoPlayer => 'ExoPlayer (ê¶Œìž¥)';
+	@override String get exoPlayerDescription => 'ë” ë‚˜ì€ í•˜ë“œì›¨ì–´ ì§€ì›ì„ ì œê³µí•˜ëŠ” Android ë„¤ì´í‹°ë¸Œ í”Œë ˆì´ì–´';
 	@override String get mpv => 'mpv';
-	@override String get mpvDescription => '더 많은 기능과 ASS 자막을 지원하는 고급 플레이어';
-	@override String get hardwareDecoding => '하드웨어 디코딩';
-	@override String get hardwareDecodingDescription => '가능한 경우 하드웨어 가속을 사용합니다';
-	@override String get bufferSize => '버퍼 크기';
+	@override String get mpvDescription => 'ë” ë§Žì€ ê¸°ëŠ¥ê³¼ ASS ìžë§‰ì„ ì§€ì›í•˜ëŠ” ê³ ê¸‰ í”Œë ˆì´ì–´';
+	@override String get hardwareDecoding => 'í•˜ë“œì›¨ì–´ ë””ì½”ë”©';
+	@override String get hardwareDecodingDescription => 'ê°€ëŠ¥í•œ ê²½ìš° í•˜ë“œì›¨ì–´ ê°€ì†ì„ ì‚¬ìš©í•©ë‹ˆë‹¤';
+	@override String get bufferSize => 'ë²„í¼ í¬ê¸°';
 	@override String bufferSizeMB({required Object size}) => '${size}MB';
-	@override String get bufferSizeAuto => '자동 (권장)';
-	@override String bufferSizeWarning({required Object heap, required Object size}) => '기기 메모리가 ${heap}MB입니다. ${size}MB 버퍼는 재생 문제를 일으킬 수 있습니다.';
-	@override String get subtitleStyling => '자막 스타일';
-	@override String get subtitleStylingDescription => '자막의 외형을 사용자 설정';
-	@override String get smallSkipDuration => '짧은 건너뛰기 시간';
-	@override String get largeSkipDuration => '긴 건너뛰기 시간';
-	@override String secondsUnit({required Object seconds}) => '${seconds}초';
-	@override String get defaultSleepTimer => '기본 취침 타이머';
-	@override String minutesUnit({required Object minutes}) => '${minutes}분';
-	@override String get rememberTrackSelections => '에피소드/영화별 트랙 선택 기억';
-	@override String get rememberTrackSelectionsDescription => '재생 중 트랙을 변경할 때 오디오 및 자막 언어 설정을 자동으로 저장합니다';
-	@override String get clickVideoTogglesPlayback => '비디오를 클릭하여 재생/일시정지를 전환하세요.';
-	@override String get clickVideoTogglesPlaybackDescription => '이 옵션이 활성화되어 있으면 비디오 플레이어를 클릭할 때 재생 또는 일시정지가 됩니다. 그렇지 않으면 클릭 시 재생 컨트롤이 표시되거나 숨겨집니다.';
-	@override String get videoPlayerControls => '비디오 플레이어 컨트롤';
-	@override String get keyboardShortcuts => '키보드 단축키';
-	@override String get keyboardShortcutsDescription => '사용자 정의 키보드 단축키';
-	@override String get videoPlayerNavigation => '비디오 플레이어 탐색';
-	@override String get videoPlayerNavigationDescription => '방향 키를 사용하여 비디오 플레이어 컨트롤 탐색';
-	@override String get crashReporting => '충돌 보고';
-	@override String get crashReportingDescription => '앱 개선을 위해 충돌 보고서 전송';
-	@override String get debugLogging => '디버그 로깅';
-	@override String get debugLoggingDescription => '문제 해결을 위해 상세 로깅 활성화';
-	@override String get viewLogs => '로그 보기';
-	@override String get viewLogsDescription => '애플리케이션 로그 확인';
-	@override String get clearCache => '캐시 삭제';
-	@override String get clearCacheDescription => '모든 캐시된 이미지와 데이터를 지웁니다. 캐시를 지우면 애플리케이션 콘텐츠 로딩 속도가 느려질 수 있습니다.';
-	@override String get clearCacheSuccess => '캐시 삭제 성공';
-	@override String get resetSettings => '설정 재설정';
-	@override String get resetSettingsDescription => '모든 설정을 기본값으로 재설정합니다. 이 작업은 되돌릴 수 없습니다.';
-	@override String get resetSettingsSuccess => '설정 재설정 성공';
-	@override String get shortcutsReset => '단축키가 기본값으로 재설정되었습니다';
-	@override String get about => '정보';
-	@override String get aboutDescription => '응용 프로그램 정보 및 라이선스';
-	@override String get updates => '업데이트';
-	@override String get updateAvailable => '사용 가능한 업데이트 있음';
-	@override String get checkForUpdates => '업데이트 확인';
-	@override String get validationErrorEnterNumber => '유효한 숫자를 입력하세요';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => '기간은 ${min}과 ${max} ${unit} 사이여야 합니다';
-	@override String shortcutAlreadyAssigned({required Object action}) => '단축키가 이미 ${action}에 할당 되었습니다';
-	@override String shortcutUpdated({required Object action}) => '단축키가 ${action}에 대해 업데이트 되었습니다';
-	@override String get autoSkip => '자동 건너뛰기';
-	@override String get autoSkipIntro => '자동으로 오프닝 건너뛰기';
-	@override String get autoSkipIntroDescription => '몇 초 후 오프닝을 자동으로 건너뛰기';
-	@override String get autoSkipCredits => '자동으로 엔딩 건너뛰기';
-	@override String get autoSkipCreditsDescription => '엔딩 크레딧 자동 건너뛰기 후 다음 에피소드 재생';
-	@override String get autoSkipDelay => '자동 건너뛰기 지연';
-	@override String autoSkipDelayDescription({required Object seconds}) => '자동 건너뛰기 전 ${seconds} 초 대기';
-	@override String get downloads => '다운로드';
-	@override String get downloadLocationDescription => '다운로드 콘텐츠 저장 위치 선택';
-	@override String get downloadLocationDefault => '기본값 (앱 저장소)';
-	@override String get downloadLocationCustom => '사용자 지정 위치';
-	@override String get selectFolder => '폴더 선택';
-	@override String get resetToDefault => '기본값으로 재설정';
-	@override String currentPath({required Object path}) => '현재: ${path}';
-	@override String get downloadLocationChanged => '다운로드 위치가 변경 되었습니다';
-	@override String get downloadLocationReset => '다운로드 위치가 기본값으로 재설정 되었습니다';
-	@override String get downloadLocationInvalid => '선택한 폴더에 쓰기 권한이 없습니다';
-	@override String get downloadLocationSelectError => '폴더 선택 실패';
-	@override String get downloadOnWifiOnly => 'WiFi 연결 시에만 다운로드';
-	@override String get downloadOnWifiOnlyDescription => '셀룰러 데이터 사용 시 다운로드 불가';
-	@override String get cellularDownloadBlocked => '셀룰러 데이터에서 다운로드가 차단 되었습니다. WiFi에 연결하거나 설정을 변경하세요.';
-	@override String get maxVolume => '최대 볼륨';
-	@override String get maxVolumeDescription => '조용한 미디어를 위해 100% 이상의 볼륨 허용';
+	@override String get bufferSizeAuto => 'ìžë™ (ê¶Œìž¥)';
+	@override String bufferSizeWarning({required Object heap, required Object size}) => 'ê¸°ê¸° ë©”ëª¨ë¦¬ê°€ ${heap}MBìž…ë‹ˆë‹¤. ${size}MB ë²„í¼ëŠ” ìž¬ìƒ ë¬¸ì œë¥¼ ì¼ìœ¼í‚¬ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
+	@override String get subtitleStyling => 'ìžë§‰ ìŠ¤íƒ€ì¼';
+	@override String get subtitleStylingDescription => 'ìžë§‰ì˜ ì™¸í˜•ì„ ì‚¬ìš©ìž ì„¤ì •';
+	@override String get smallSkipDuration => 'ì§§ì€ ê±´ë„ˆë›°ê¸° ì‹œê°„';
+	@override String get largeSkipDuration => 'ê¸´ ê±´ë„ˆë›°ê¸° ì‹œê°„';
+	@override String secondsUnit({required Object seconds}) => '${seconds}ì´ˆ';
+	@override String get defaultSleepTimer => 'ê¸°ë³¸ ì·¨ì¹¨ íƒ€ì´ë¨¸';
+	@override String minutesUnit({required Object minutes}) => '${minutes}ë¶„';
+	@override String get rememberTrackSelections => 'ì—í”¼ì†Œë“œ/ì˜í™”ë³„ íŠ¸ëž™ ì„ íƒ ê¸°ì–µ';
+	@override String get rememberTrackSelectionsDescription => 'ìž¬ìƒ ì¤‘ íŠ¸ëž™ì„ ë³€ê²½í•  ë•Œ ì˜¤ë””ì˜¤ ë° ìžë§‰ ì–¸ì–´ ì„¤ì •ì„ ìžë™ìœ¼ë¡œ ì €ìž¥í•©ë‹ˆë‹¤';
+	@override String get clickVideoTogglesPlayback => 'ë¹„ë””ì˜¤ë¥¼ í´ë¦­í•˜ì—¬ ìž¬ìƒ/ì¼ì‹œì •ì§€ë¥¼ ì „í™˜í•˜ì„¸ìš”.';
+	@override String get clickVideoTogglesPlaybackDescription => 'ì´ ì˜µì…˜ì´ í™œì„±í™”ë˜ì–´ ìžˆìœ¼ë©´ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ë¥¼ í´ë¦­í•  ë•Œ ìž¬ìƒ ë˜ëŠ” ì¼ì‹œì •ì§€ê°€ ë©ë‹ˆë‹¤. ê·¸ë ‡ì§€ ì•Šìœ¼ë©´ í´ë¦­ ì‹œ ìž¬ìƒ ì»¨íŠ¸ë¡¤ì´ í‘œì‹œë˜ê±°ë‚˜ ìˆ¨ê²¨ì§‘ë‹ˆë‹¤.';
+	@override String get videoPlayerControls => 'ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì»¨íŠ¸ë¡¤';
+	@override String get keyboardShortcuts => 'í‚¤ë³´ë“œ ë‹¨ì¶•í‚¤';
+	@override String get keyboardShortcutsDescription => 'ì‚¬ìš©ìž ì •ì˜ í‚¤ë³´ë“œ ë‹¨ì¶•í‚¤';
+	@override String get videoPlayerNavigation => 'ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ íƒìƒ‰';
+	@override String get videoPlayerNavigationDescription => 'ë°©í–¥ í‚¤ë¥¼ ì‚¬ìš©í•˜ì—¬ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì»¨íŠ¸ë¡¤ íƒìƒ‰';
+	@override String get crashReporting => 'ì¶©ëŒ ë³´ê³ ';
+	@override String get crashReportingDescription => 'ì•± ê°œì„ ì„ ìœ„í•´ ì¶©ëŒ ë³´ê³ ì„œ ì „ì†¡';
+	@override String get debugLogging => 'ë””ë²„ê·¸ ë¡œê¹…';
+	@override String get debugLoggingDescription => 'ë¬¸ì œ í•´ê²°ì„ ìœ„í•´ ìƒì„¸ ë¡œê¹… í™œì„±í™”';
+	@override String get viewLogs => 'ë¡œê·¸ ë³´ê¸°';
+	@override String get viewLogsDescription => 'ì• í”Œë¦¬ì¼€ì´ì…˜ ë¡œê·¸ í™•ì¸';
+	@override String get clearCache => 'ìºì‹œ ì‚­ì œ';
+	@override String get clearCacheDescription => 'ëª¨ë“  ìºì‹œëœ ì´ë¯¸ì§€ì™€ ë°ì´í„°ë¥¼ ì§€ì›ë‹ˆë‹¤. ìºì‹œë¥¼ ì§€ìš°ë©´ ì• í”Œë¦¬ì¼€ì´ì…˜ ì½˜í…ì¸  ë¡œë”© ì†ë„ê°€ ëŠë ¤ì§ˆ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
+	@override String get clearCacheSuccess => 'ìºì‹œ ì‚­ì œ ì„±ê³µ';
+	@override String get resetSettings => 'ì„¤ì • ìž¬ì„¤ì •';
+	@override String get resetSettingsDescription => 'ëª¨ë“  ì„¤ì •ì„ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •í•©ë‹ˆë‹¤. ì´ ìž‘ì—…ì€ ë˜ëŒë¦´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
+	@override String get resetSettingsSuccess => 'ì„¤ì • ìž¬ì„¤ì • ì„±ê³µ';
+	@override String get shortcutsReset => 'ë‹¨ì¶•í‚¤ê°€ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get about => 'ì •ë³´';
+	@override String get aboutDescription => 'ì‘ìš© í”„ë¡œê·¸ëž¨ ì •ë³´ ë° ë¼ì´ì„ ìŠ¤';
+	@override String get updates => 'ì—…ë°ì´íŠ¸';
+	@override String get updateAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì—…ë°ì´íŠ¸ ìžˆìŒ';
+	@override String get checkForUpdates => 'ì—…ë°ì´íŠ¸ í™•ì¸';
+	@override String get validationErrorEnterNumber => 'ìœ íš¨í•œ ìˆ«ìžë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'ê¸°ê°„ì€ ${min}ê³¼ ${max} ${unit} ì‚¬ì´ì—¬ì•¼ í•©ë‹ˆë‹¤';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'ë‹¨ì¶•í‚¤ê°€ ì´ë¯¸ ${action}ì— í• ë‹¹ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String shortcutUpdated({required Object action}) => 'ë‹¨ì¶•í‚¤ê°€ ${action}ì— ëŒ€í•´ ì—…ë°ì´íŠ¸ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get autoSkip => 'ìžë™ ê±´ë„ˆë›°ê¸°';
+	@override String get autoSkipIntro => 'ìžë™ìœ¼ë¡œ ì˜¤í”„ë‹ ê±´ë„ˆë›°ê¸°';
+	@override String get autoSkipIntroDescription => 'ëª‡ ì´ˆ í›„ ì˜¤í”„ë‹ì„ ìžë™ìœ¼ë¡œ ê±´ë„ˆë›°ê¸°';
+	@override String get autoSkipCredits => 'ìžë™ìœ¼ë¡œ ì—”ë”© ê±´ë„ˆë›°ê¸°';
+	@override String get autoSkipCreditsDescription => 'ì—”ë”© í¬ë ˆë”§ ìžë™ ê±´ë„ˆë›°ê¸° í›„ ë‹¤ìŒ ì—í”¼ì†Œë“œ ìž¬ìƒ';
+	@override String get autoSkipDelay => 'ìžë™ ê±´ë„ˆë›°ê¸° ì§€ì—°';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'ìžë™ ê±´ë„ˆë›°ê¸° ì „ ${seconds} ì´ˆ ëŒ€ê¸°';
+	@override String get downloads => 'ë‹¤ìš´ë¡œë“œ';
+	@override String get downloadLocationDescription => 'ë‹¤ìš´ë¡œë“œ ì½˜í…ì¸  ì €ìž¥ ìœ„ì¹˜ ì„ íƒ';
+	@override String get downloadLocationDefault => 'ê¸°ë³¸ê°’ (ì•± ì €ìž¥ì†Œ)';
+	@override String get downloadLocationCustom => 'ì‚¬ìš©ìž ì§€ì • ìœ„ì¹˜';
+	@override String get selectFolder => 'í´ë” ì„ íƒ';
+	@override String get resetToDefault => 'ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •';
+	@override String currentPath({required Object path}) => 'í˜„ìž¬: ${path}';
+	@override String get downloadLocationChanged => 'ë‹¤ìš´ë¡œë“œ ìœ„ì¹˜ê°€ ë³€ê²½ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get downloadLocationReset => 'ë‹¤ìš´ë¡œë“œ ìœ„ì¹˜ê°€ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì • ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get downloadLocationInvalid => 'ì„ íƒí•œ í´ë”ì— ì“°ê¸° ê¶Œí•œì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get downloadLocationSelectError => 'í´ë” ì„ íƒ ì‹¤íŒ¨';
+	@override String get downloadOnWifiOnly => 'WiFi ì—°ê²° ì‹œì—ë§Œ ë‹¤ìš´ë¡œë“œ';
+	@override String get downloadOnWifiOnlyDescription => 'ì…€ë£°ëŸ¬ ë°ì´í„° ì‚¬ìš© ì‹œ ë‹¤ìš´ë¡œë“œ ë¶ˆê°€';
+	@override String get cellularDownloadBlocked => 'ì…€ë£°ëŸ¬ ë°ì´í„°ì—ì„œ ë‹¤ìš´ë¡œë“œê°€ ì°¨ë‹¨ ë˜ì—ˆìŠµë‹ˆë‹¤. WiFiì— ì—°ê²°í•˜ê±°ë‚˜ ì„¤ì •ì„ ë³€ê²½í•˜ì„¸ìš”.';
+	@override String get maxVolume => 'ìµœëŒ€ ë³¼ë¥¨';
+	@override String get maxVolumeDescription => 'ì¡°ìš©í•œ ë¯¸ë””ì–´ë¥¼ ìœ„í•´ 100% ì´ìƒì˜ ë³¼ë¥¨ í—ˆìš©';
 	@override String maxVolumePercent({required Object percent}) => '${percent}%';
 	@override String get discordRichPresence => 'Discord Rich Presence';
-	@override String get discordRichPresenceDescription => 'Discord에서 시청 중인 콘텐츠 표시';
-	@override String get autoPip => '자동 PIP 모드';
-	@override String get autoPipDescription => '재생 중 앱을 나갈 때 자동으로 PIP 모드로 전환';
-	@override String get matchContentFrameRate => '콘텐츠 프레임 레이트 맞춤';
-	@override String get matchContentFrameRateDescription => '비디오 콘텐츠에 맞게 디스플레이 주사율을 조정하여 떨림을 줄이고 배터리를 절약합니다';
+	@override String get discordRichPresenceDescription => 'Discordì—ì„œ ì‹œì²­ ì¤‘ì¸ ì½˜í…ì¸  í‘œì‹œ';
+	@override String get autoPip => 'ìžë™ PIP ëª¨ë“œ';
+	@override String get autoPipDescription => 'ìž¬ìƒ ì¤‘ ì•±ì„ ë‚˜ê°ˆ ë•Œ ìžë™ìœ¼ë¡œ PIP ëª¨ë“œë¡œ ì „í™˜';
+	@override String get matchContentFrameRate => 'ì½˜í…ì¸  í”„ë ˆìž„ ë ˆì´íŠ¸ ë§žì¶¤';
+	@override String get matchContentFrameRateDescription => 'ë¹„ë””ì˜¤ ì½˜í…ì¸ ì— ë§žê²Œ ë””ìŠ¤í”Œë ˆì´ ì£¼ì‚¬ìœ¨ì„ ì¡°ì •í•˜ì—¬ ë–¨ë¦¼ì„ ì¤„ì´ê³  ë°°í„°ë¦¬ë¥¼ ì ˆì•½í•©ë‹ˆë‹¤';
 	@override String get tunneledPlayback => 'Tunneled Playback';
 	@override String get tunneledPlaybackDescription => 'Use hardware-accelerated video tunneling. Disable if you see a black screen with audio on HDR content';
-	@override String get requireProfileSelectionOnOpen => '앱 실행 시 프로필 선택';
-	@override String get requireProfileSelectionOnOpenDescription => '앱을 열 때마다 프로필 선택 화면을 표시합니다';
-	@override String get confirmExitOnBack => '종료 전 확인';
-	@override String get confirmExitOnBackDescription => '뒤로 버튼을 눌러 앱을 종료할 때 확인 대화상자를 표시합니다';
-	@override String get showNavBarLabels => '내비게이션 바 라벨 표시';
-	@override String get showNavBarLabelsDescription => '내비게이션 바 아이콘 아래에 텍스트 라벨을 표시합니다';
+	@override String get requireProfileSelectionOnOpen => 'ì•± ì‹¤í–‰ ì‹œ í”„ë¡œí•„ ì„ íƒ';
+	@override String get requireProfileSelectionOnOpenDescription => 'ì•±ì„ ì—´ ë•Œë§ˆë‹¤ í”„ë¡œí•„ ì„ íƒ í™”ë©´ì„ í‘œì‹œí•©ë‹ˆë‹¤';
+	@override String get confirmExitOnBack => 'ì¢…ë£Œ ì „ í™•ì¸';
+	@override String get confirmExitOnBackDescription => 'ë’¤ë¡œ ë²„íŠ¼ì„ ëˆŒëŸ¬ ì•±ì„ ì¢…ë£Œí•  ë•Œ í™•ì¸ ëŒ€í™”ìƒìžë¥¼ í‘œì‹œí•©ë‹ˆë‹¤';
+	@override String get showNavBarLabels => 'ë‚´ë¹„ê²Œì´ì…˜ ë°” ë¼ë²¨ í‘œì‹œ';
+	@override String get showNavBarLabelsDescription => 'ë‚´ë¹„ê²Œì´ì…˜ ë°” ì•„ì´ì½˜ ì•„ëž˜ì— í…ìŠ¤íŠ¸ ë¼ë²¨ì„ í‘œì‹œí•©ë‹ˆë‹¤';
 }
 
 // Path: search
@@ -340,10 +340,10 @@ class _TranslationsSearchKo implements TranslationsSearchEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => '영화, 시리즈, 음악 등을 검색하세요...';
-	@override String get tryDifferentTerm => '다른 검색어를 시도해 보세요';
-	@override String get searchYourMedia => '미디어 검색';
-	@override String get enterTitleActorOrKeyword => '제목, 배우 또는 키워드를 입력하세요';
+	@override String get hint => 'ì˜í™”, ì‹œë¦¬ì¦ˆ, ìŒì•… ë“±ì„ ê²€ìƒ‰í•˜ì„¸ìš”...';
+	@override String get tryDifferentTerm => 'ë‹¤ë¥¸ ê²€ìƒ‰ì–´ë¥¼ ì‹œë„í•´ ë³´ì„¸ìš”';
+	@override String get searchYourMedia => 'ë¯¸ë””ì–´ ê²€ìƒ‰';
+	@override String get enterTitleActorOrKeyword => 'ì œëª©, ë°°ìš° ë˜ëŠ” í‚¤ì›Œë“œë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
 }
 
 // Path: hotkeys
@@ -353,8 +353,8 @@ class _TranslationsHotkeysKo implements TranslationsHotkeysEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => '${actionName}에 대한 단축키 설정';
-	@override String get clearShortcut => '단축키 삭제';
+	@override String setShortcutFor({required Object actionName}) => '${actionName}ì— ëŒ€í•œ ë‹¨ì¶•í‚¤ ì„¤ì •';
+	@override String get clearShortcut => 'ë‹¨ì¶•í‚¤ ì‚­ì œ';
 	@override late final _TranslationsHotkeysActionsKo actions = _TranslationsHotkeysActionsKo._(_root);
 }
 
@@ -365,9 +365,9 @@ class _TranslationsPinEntryKo implements TranslationsPinEntryEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get enterPin => 'PIN 입력';
-	@override String get showPin => 'PIN 표시';
-	@override String get hidePin => 'PIN 숨기기';
+	@override String get enterPin => 'PIN ìž…ë ¥';
+	@override String get showPin => 'PIN í‘œì‹œ';
+	@override String get hidePin => 'PIN ìˆ¨ê¸°ê¸°';
 }
 
 // Path: fileInfo
@@ -377,29 +377,29 @@ class _TranslationsFileInfoKo implements TranslationsFileInfoEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '파일 정보';
-	@override String get video => '비디오';
-	@override String get audio => '오디오';
-	@override String get file => '파일';
-	@override String get advanced => '고급';
-	@override String get codec => '코덱';
-	@override String get resolution => '해상도';
-	@override String get bitrate => '비트레이트';
-	@override String get frameRate => '프레임 속도';
-	@override String get aspectRatio => '종횡비';
-	@override String get profile => '프로파일';
-	@override String get bitDepth => '비트 심도';
-	@override String get colorSpace => '색 공간';
-	@override String get colorRange => '색 범위';
-	@override String get colorPrimaries => '색상 원색';
-	@override String get chromaSubsampling => '채도 서브샘플링';
-	@override String get channels => '채널';
-	@override String get path => '경로';
-	@override String get size => '크기';
-	@override String get container => '컨테이너';
-	@override String get duration => '재생 시간';
-	@override String get optimizedForStreaming => '스트리밍 최적화';
-	@override String get has64bitOffsets => '64비트 오프셋';
+	@override String get title => 'íŒŒì¼ ì •ë³´';
+	@override String get video => 'ë¹„ë””ì˜¤';
+	@override String get audio => 'ì˜¤ë””ì˜¤';
+	@override String get file => 'íŒŒì¼';
+	@override String get advanced => 'ê³ ê¸‰';
+	@override String get codec => 'ì½”ë±';
+	@override String get resolution => 'í•´ìƒë„';
+	@override String get bitrate => 'ë¹„íŠ¸ë ˆì´íŠ¸';
+	@override String get frameRate => 'í”„ë ˆìž„ ì†ë„';
+	@override String get aspectRatio => 'ì¢…íš¡ë¹„';
+	@override String get profile => 'í”„ë¡œíŒŒì¼';
+	@override String get bitDepth => 'ë¹„íŠ¸ ì‹¬ë„';
+	@override String get colorSpace => 'ìƒ‰ ê³µê°„';
+	@override String get colorRange => 'ìƒ‰ ë²”ìœ„';
+	@override String get colorPrimaries => 'ìƒ‰ìƒ ì›ìƒ‰';
+	@override String get chromaSubsampling => 'ì±„ë„ ì„œë¸Œìƒ˜í”Œë§';
+	@override String get channels => 'ì±„ë„';
+	@override String get path => 'ê²½ë¡œ';
+	@override String get size => 'í¬ê¸°';
+	@override String get container => 'ì»¨í…Œì´ë„ˆ';
+	@override String get duration => 'ìž¬ìƒ ì‹œê°„';
+	@override String get optimizedForStreaming => 'ìŠ¤íŠ¸ë¦¬ë° ìµœì í™”';
+	@override String get has64bitOffsets => '64ë¹„íŠ¸ ì˜¤í”„ì…‹';
 }
 
 // Path: mediaMenu
@@ -409,19 +409,19 @@ class _TranslationsMediaMenuKo implements TranslationsMediaMenuEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => '시청 완료로 표시';
-	@override String get markAsUnwatched => '시청 안 함으로 표시';
-	@override String get removeFromContinueWatching => '계속 보기에서 제거';
-	@override String get goToSeries => '시리즈로 이동';
-	@override String get goToSeason => '시즌으로 이동';
-	@override String get shufflePlay => '무작위 재생';
-	@override String get fileInfo => '파일 정보';
-	@override String get deleteFromServer => '서버에서 삭제';
-	@override String get confirmDelete => '이 미디어와 파일이 서버에서 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.';
-	@override String get deleteMultipleWarning => '모든 에피소드와 파일이 포함됩니다.';
-	@override String get mediaDeletedSuccessfully => '미디어 항목이 성공적으로 삭제되었습니다';
-	@override String get mediaFailedToDelete => '미디어 항목 삭제 실패';
-	@override String get rate => '평가';
+	@override String get markAsWatched => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œ';
+	@override String get markAsUnwatched => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œ';
+	@override String get removeFromContinueWatching => 'ê³„ì† ë³´ê¸°ì—ì„œ ì œê±°';
+	@override String get goToSeries => 'ì‹œë¦¬ì¦ˆë¡œ ì´ë™';
+	@override String get goToSeason => 'ì‹œì¦Œìœ¼ë¡œ ì´ë™';
+	@override String get shufflePlay => 'ë¬´ìž‘ìœ„ ìž¬ìƒ';
+	@override String get fileInfo => 'íŒŒì¼ ì •ë³´';
+	@override String get deleteFromServer => 'ì„œë²„ì—ì„œ ì‚­ì œ';
+	@override String get confirmDelete => 'ì´ ë¯¸ë””ì–´ì™€ íŒŒì¼ì´ ì„œë²„ì—ì„œ ì˜êµ¬ì ìœ¼ë¡œ ì‚­ì œë©ë‹ˆë‹¤. ì´ ìž‘ì—…ì€ ì·¨ì†Œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
+	@override String get deleteMultipleWarning => 'ëª¨ë“  ì—í”¼ì†Œë“œì™€ íŒŒì¼ì´ í¬í•¨ë©ë‹ˆë‹¤.';
+	@override String get mediaDeletedSuccessfully => 'ë¯¸ë””ì–´ í•­ëª©ì´ ì„±ê³µì ìœ¼ë¡œ ì‚­ì œë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get mediaFailedToDelete => 'ë¯¸ë””ì–´ í•­ëª© ì‚­ì œ ì‹¤íŒ¨';
+	@override String get rate => 'í‰ê°€';
 }
 
 // Path: accessibility
@@ -431,14 +431,14 @@ class _TranslationsAccessibilityKo implements TranslationsAccessibilityEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String mediaCardMovie({required Object title}) => '${title}, 영화';
-	@override String mediaCardShow({required Object title}) => '${title}, TV 프로그램';
+	@override String mediaCardMovie({required Object title}) => '${title}, ì˜í™”';
+	@override String mediaCardShow({required Object title}) => '${title}, TV í”„ë¡œê·¸ëž¨';
 	@override String mediaCardEpisode({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}';
 	@override String mediaCardSeason({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}';
-	@override String get mediaCardWatched => '시청 완료';
-	@override String mediaCardPartiallyWatched({required Object percent}) => '${percent} 퍼센트 시청 완료';
-	@override String get mediaCardUnwatched => '미시청';
-	@override String get tapToPlay => '터치 하여 재생';
+	@override String get mediaCardWatched => 'ì‹œì²­ ì™„ë£Œ';
+	@override String mediaCardPartiallyWatched({required Object percent}) => '${percent} í¼ì„¼íŠ¸ ì‹œì²­ ì™„ë£Œ';
+	@override String get mediaCardUnwatched => 'ë¯¸ì‹œì²­';
+	@override String get tapToPlay => 'í„°ì¹˜ í•˜ì—¬ ìž¬ìƒ';
 }
 
 // Path: tooltips
@@ -448,10 +448,10 @@ class _TranslationsTooltipsKo implements TranslationsTooltipsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => '무작위 재생';
-	@override String get playTrailer => '예고편 재생';
-	@override String get markAsWatched => '시청 완료로 표시';
-	@override String get markAsUnwatched => '시청 안 함으로 표시';
+	@override String get shufflePlay => 'ë¬´ìž‘ìœ„ ìž¬ìƒ';
+	@override String get playTrailer => 'ì˜ˆê³ íŽ¸ ìž¬ìƒ';
+	@override String get markAsWatched => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œ';
+	@override String get markAsUnwatched => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œ';
 }
 
 // Path: videoControls
@@ -461,60 +461,60 @@ class _TranslationsVideoControlsKo implements TranslationsVideoControlsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioLabel => '오디오';
-	@override String get subtitlesLabel => '자막';
-	@override String get resetToZero => '0ms로 재설정';
+	@override String get audioLabel => 'ì˜¤ë””ì˜¤';
+	@override String get subtitlesLabel => 'ìžë§‰';
+	@override String get resetToZero => '0msë¡œ ìž¬ì„¤ì •';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
 	@override String minusTime({required Object amount, required Object unit}) => '-${amount}${unit}';
-	@override String playsLater({required Object label}) => '${label} 나중에 재생됨';
-	@override String playsEarlier({required Object label}) => '${label} 더 먼저 재생됨';
-	@override String get noOffset => '오프셋 없음';
-	@override String get letterbox => '레터박스 모드';
-	@override String get fillScreen => '화면 채우기';
-	@override String get stretch => '확장';
-	@override String get lockRotation => '회전 잠금';
-	@override String get unlockRotation => '회전 잠금 해제';
-	@override String get timerActive => '타이머 활성화됨';
-	@override String playbackWillPauseIn({required Object duration}) => '재생이 ${duration} 후에 일시 중지 됩니다';
-	@override String get sleepTimerCompleted => '수면 타이머 완료됨 - 재생이 일시 중지되었습니다';
-	@override String get stillWatching => '아직 시청 중이신가요?';
-	@override String pausingIn({required Object seconds}) => '${seconds}초 후 일시 정지';
-	@override String get continueWatching => '계속';
-	@override String get autoPlayNext => '다음 자동 재생';
-	@override String get playNext => '다음 재생';
-	@override String get playButton => '재생';
-	@override String get pauseButton => '일시정지';
-	@override String seekBackwardButton({required Object seconds}) => '${seconds} 초 뒤로';
-	@override String seekForwardButton({required Object seconds}) => '${seconds} 초 앞으로';
-	@override String get previousButton => '이전 에피소드';
-	@override String get nextButton => '다음 에피소드';
-	@override String get previousChapterButton => '이전 챕터';
-	@override String get nextChapterButton => '다음 챕터';
-	@override String get muteButton => '음소거';
-	@override String get unmuteButton => '음소거 해제';
-	@override String get settingsButton => '동영상 설정';
-	@override String get audioTrackButton => '음원 트랙';
-	@override String get subtitlesButton => '자막';
-	@override String get tracksButton => '오디오 및 자막';
-	@override String get chaptersButton => '챕터';
-	@override String get versionsButton => '동영상 버전';
-	@override String get pipButton => '픽처 인 픽처 모드';
-	@override String get aspectRatioButton => '화면비율';
-	@override String get ambientLighting => '주변 조명';
-	@override String get ambientLightingOn => '주변 조명 켜기';
-	@override String get ambientLightingOff => '주변 조명 끄기';
-	@override String get fullscreenButton => '전체화면';
-	@override String get exitFullscreenButton => '전체화면 종료';
-	@override String get alwaysOnTopButton => '창 최상위 고정';
-	@override String get rotationLockButton => '회전 잠금';
-	@override String get timelineSlider => '타임라인';
-	@override String get volumeSlider => '볼륨 조절';
-	@override String endsAt({required Object time}) => '${time}에 종료';
-	@override String get pipActive => '화면 속 화면으로 재생 중';
-	@override String get pipFailed => '화면 속 화면 모드를 시작할 수 없습니다';
+	@override String playsLater({required Object label}) => '${label} ë‚˜ì¤‘ì— ìž¬ìƒë¨';
+	@override String playsEarlier({required Object label}) => '${label} ë” ë¨¼ì € ìž¬ìƒë¨';
+	@override String get noOffset => 'ì˜¤í”„ì…‹ ì—†ìŒ';
+	@override String get letterbox => 'ë ˆí„°ë°•ìŠ¤ ëª¨ë“œ';
+	@override String get fillScreen => 'í™”ë©´ ì±„ìš°ê¸°';
+	@override String get stretch => 'í™•ìž¥';
+	@override String get lockRotation => 'íšŒì „ ìž ê¸ˆ';
+	@override String get unlockRotation => 'íšŒì „ ìž ê¸ˆ í•´ì œ';
+	@override String get timerActive => 'íƒ€ì´ë¨¸ í™œì„±í™”ë¨';
+	@override String playbackWillPauseIn({required Object duration}) => 'ìž¬ìƒì´ ${duration} í›„ì— ì¼ì‹œ ì¤‘ì§€ ë©ë‹ˆë‹¤';
+	@override String get sleepTimerCompleted => 'ìˆ˜ë©´ íƒ€ì´ë¨¸ ì™„ë£Œë¨ - ìž¬ìƒì´ ì¼ì‹œ ì¤‘ì§€ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get stillWatching => 'ì•„ì§ ì‹œì²­ ì¤‘ì´ì‹ ê°€ìš”?';
+	@override String pausingIn({required Object seconds}) => '${seconds}ì´ˆ í›„ ì¼ì‹œ ì •ì§€';
+	@override String get continueWatching => 'ê³„ì†';
+	@override String get autoPlayNext => 'ë‹¤ìŒ ìžë™ ìž¬ìƒ';
+	@override String get playNext => 'ë‹¤ìŒ ìž¬ìƒ';
+	@override String get playButton => 'ìž¬ìƒ';
+	@override String get pauseButton => 'ì¼ì‹œì •ì§€';
+	@override String seekBackwardButton({required Object seconds}) => '${seconds} ì´ˆ ë’¤ë¡œ';
+	@override String seekForwardButton({required Object seconds}) => '${seconds} ì´ˆ ì•žìœ¼ë¡œ';
+	@override String get previousButton => 'ì´ì „ ì—í”¼ì†Œë“œ';
+	@override String get nextButton => 'ë‹¤ìŒ ì—í”¼ì†Œë“œ';
+	@override String get previousChapterButton => 'ì´ì „ ì±•í„°';
+	@override String get nextChapterButton => 'ë‹¤ìŒ ì±•í„°';
+	@override String get muteButton => 'ìŒì†Œê±°';
+	@override String get unmuteButton => 'ìŒì†Œê±° í•´ì œ';
+	@override String get settingsButton => 'ë™ì˜ìƒ ì„¤ì •';
+	@override String get audioTrackButton => 'ìŒì› íŠ¸ëž™';
+	@override String get subtitlesButton => 'ìžë§‰';
+	@override String get tracksButton => 'ì˜¤ë””ì˜¤ ë° ìžë§‰';
+	@override String get chaptersButton => 'ì±•í„°';
+	@override String get versionsButton => 'ë™ì˜ìƒ ë²„ì „';
+	@override String get pipButton => 'í”½ì²˜ ì¸ í”½ì²˜ ëª¨ë“œ';
+	@override String get aspectRatioButton => 'í™”ë©´ë¹„ìœ¨';
+	@override String get ambientLighting => 'ì£¼ë³€ ì¡°ëª…';
+	@override String get ambientLightingOn => 'ì£¼ë³€ ì¡°ëª… ì¼œê¸°';
+	@override String get ambientLightingOff => 'ì£¼ë³€ ì¡°ëª… ë„ê¸°';
+	@override String get fullscreenButton => 'ì „ì²´í™”ë©´';
+	@override String get exitFullscreenButton => 'ì „ì²´í™”ë©´ ì¢…ë£Œ';
+	@override String get alwaysOnTopButton => 'ì°½ ìµœìƒìœ„ ê³ ì •';
+	@override String get rotationLockButton => 'íšŒì „ ìž ê¸ˆ';
+	@override String get timelineSlider => 'íƒ€ìž„ë¼ì¸';
+	@override String get volumeSlider => 'ë³¼ë¥¨ ì¡°ì ˆ';
+	@override String endsAt({required Object time}) => '${time}ì— ì¢…ë£Œ';
+	@override String get pipActive => 'í™”ë©´ ì† í™”ë©´ìœ¼ë¡œ ìž¬ìƒ ì¤‘';
+	@override String get pipFailed => 'í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 	@override late final _TranslationsVideoControlsPipErrorsKo pipErrors = _TranslationsVideoControlsPipErrorsKo._(_root);
-	@override String get chapters => '챕터';
-	@override String get noChaptersAvailable => '사용 가능한 챕터가 없습니다';
+	@override String get chapters => 'ì±•í„°';
+	@override String get noChaptersAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì±•í„°ê°€ ì—†ìŠµë‹ˆë‹¤';
 	@override String get queue => 'Queue';
 	@override String get noQueueItems => 'No items in queue';
 }
@@ -526,10 +526,10 @@ class _TranslationsUserStatusKo implements TranslationsUserStatusEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get admin => '관리자';
-	@override String get restricted => '제한됨';
-	@override String get protected => '보호됨';
-	@override String get current => '현재';
+	@override String get admin => 'ê´€ë¦¬ìž';
+	@override String get restricted => 'ì œí•œë¨';
+	@override String get protected => 'ë³´í˜¸ë¨';
+	@override String get current => 'í˜„ìž¬';
 }
 
 // Path: messages
@@ -539,36 +539,36 @@ class _TranslationsMessagesKo implements TranslationsMessagesEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => '시청 완료로 표시됨';
-	@override String get markedAsUnwatched => '시청 안 함으로 표시됨';
-	@override String get markedAsWatchedOffline => '시청 완료로 표시됨 (연결 시 동기화됨)';
-	@override String get markedAsUnwatchedOffline => '미시청으로 표시됨 (연결 시 동기화됨)';
-	@override String get removedFromContinueWatching => '계속 시청 목록에서 제거됨';
-	@override String errorLoading({required Object error}) => '오류: ${error}';
-	@override String get fileInfoNotAvailable => '파일 정보가 없습니다';
-	@override String errorLoadingFileInfo({required Object error}) => '파일 정보 로딩 중 오류: ${error}';
-	@override String get errorLoadingSeries => '시리즈 로딩 중 오류';
-	@override String get errorLoadingSeason => '시즌 로딩 중 오류';
-	@override String get musicNotSupported => '음악 재생 미지원';
-	@override String get logsCleared => '로그가 삭제 되었습니다';
-	@override String get logsCopied => '로그가 클립보드에 복사 되었습니다';
-	@override String get noLogsAvailable => '사용 가능한 로그가 없습니다';
-	@override String libraryScanning({required Object title}) => '"${title}"을(를) 스캔 중입니다...';
-	@override String libraryScanStarted({required Object title}) => '"${title}" 미디어 라이브러리 스캔 시작';
-	@override String libraryScanFailed({required Object error}) => '미디어 라이브러리 스캔 실패: ${error}';
-	@override String metadataRefreshing({required Object title}) => '"${title}" 메타데이터 새로고침 중...';
-	@override String metadataRefreshStarted({required Object title}) => '"${title}" 메타데이터 새로고침 시작됨';
-	@override String metadataRefreshFailed({required Object error}) => '메타데이터 새로고침 실패: ${error}';
-	@override String get logoutConfirm => '로그아웃 하시겠습니까?';
-	@override String get noSeasonsFound => '시즌을 찾을 수 없음';
-	@override String get noEpisodesFound => '시즌 1에서 에피소드를 찾을 수 없습니다';
-	@override String get noEpisodesFoundGeneral => '에피소드를 찾을 수 없습니다';
-	@override String get noResultsFound => '결과를 찾을 수 없습니다';
-	@override String sleepTimerSet({required Object label}) => '수면 타이머가 ${label}로 설정 되었습니다';
-	@override String get noItemsAvailable => '사용 가능한 항목이 없습니다';
-	@override String get failedToCreatePlayQueueNoItems => '재생 대기열 생성 실패 - 항목 없음';
-	@override String failedPlayback({required Object action, required Object error}) => '${action}을(를) 수행할 수 없습니다: ${error}';
-	@override String get switchingToCompatiblePlayer => '호환되는 플레이어로 전환 중...';
+	@override String get markedAsWatched => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œë¨';
+	@override String get markedAsUnwatched => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œë¨';
+	@override String get markedAsWatchedOffline => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œë¨ (ì—°ê²° ì‹œ ë™ê¸°í™”ë¨)';
+	@override String get markedAsUnwatchedOffline => 'ë¯¸ì‹œì²­ìœ¼ë¡œ í‘œì‹œë¨ (ì—°ê²° ì‹œ ë™ê¸°í™”ë¨)';
+	@override String get removedFromContinueWatching => 'ê³„ì† ì‹œì²­ ëª©ë¡ì—ì„œ ì œê±°ë¨';
+	@override String errorLoading({required Object error}) => 'ì˜¤ë¥˜: ${error}';
+	@override String get fileInfoNotAvailable => 'íŒŒì¼ ì •ë³´ê°€ ì—†ìŠµë‹ˆë‹¤';
+	@override String errorLoadingFileInfo({required Object error}) => 'íŒŒì¼ ì •ë³´ ë¡œë”© ì¤‘ ì˜¤ë¥˜: ${error}';
+	@override String get errorLoadingSeries => 'ì‹œë¦¬ì¦ˆ ë¡œë”© ì¤‘ ì˜¤ë¥˜';
+	@override String get errorLoadingSeason => 'ì‹œì¦Œ ë¡œë”© ì¤‘ ì˜¤ë¥˜';
+	@override String get musicNotSupported => 'ìŒì•… ìž¬ìƒ ë¯¸ì§€ì›';
+	@override String get logsCleared => 'ë¡œê·¸ê°€ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get logsCopied => 'ë¡œê·¸ê°€ í´ë¦½ë³´ë“œì— ë³µì‚¬ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get noLogsAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ ë¡œê·¸ê°€ ì—†ìŠµë‹ˆë‹¤';
+	@override String libraryScanning({required Object title}) => '"${title}"ì„(ë¥¼) ìŠ¤ìº” ì¤‘ìž…ë‹ˆë‹¤...';
+	@override String libraryScanStarted({required Object title}) => '"${title}" ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº” ì‹œìž‘';
+	@override String libraryScanFailed({required Object error}) => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº” ì‹¤íŒ¨: ${error}';
+	@override String metadataRefreshing({required Object title}) => '"${title}" ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì¤‘...';
+	@override String metadataRefreshStarted({required Object title}) => '"${title}" ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì‹œìž‘ë¨';
+	@override String metadataRefreshFailed({required Object error}) => 'ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì‹¤íŒ¨: ${error}';
+	@override String get logoutConfirm => 'ë¡œê·¸ì•„ì›ƒ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get noSeasonsFound => 'ì‹œì¦Œì„ ì°¾ì„ ìˆ˜ ì—†ìŒ';
+	@override String get noEpisodesFound => 'ì‹œì¦Œ 1ì—ì„œ ì—í”¼ì†Œë“œë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String get noEpisodesFoundGeneral => 'ì—í”¼ì†Œë“œë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String get noResultsFound => 'ê²°ê³¼ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String sleepTimerSet({required Object label}) => 'ìˆ˜ë©´ íƒ€ì´ë¨¸ê°€ ${label}ë¡œ ì„¤ì • ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get noItemsAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ í•­ëª©ì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get failedToCreatePlayQueueNoItems => 'ìž¬ìƒ ëŒ€ê¸°ì—´ ìƒì„± ì‹¤íŒ¨ - í•­ëª© ì—†ìŒ';
+	@override String failedPlayback({required Object action, required Object error}) => '${action}ì„(ë¥¼) ìˆ˜í–‰í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}';
+	@override String get switchingToCompatiblePlayer => 'í˜¸í™˜ë˜ëŠ” í”Œë ˆì´ì–´ë¡œ ì „í™˜ ì¤‘...';
 	@override String get logsUploaded => 'Logs uploaded';
 	@override String get logsUploadFailed => 'Failed to upload logs';
 	@override String get logId => 'Log ID';
@@ -581,13 +581,13 @@ class _TranslationsSubtitlingStylingKo implements TranslationsSubtitlingStylingE
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get stylingOptions => '스타일 옵션';
-	@override String get fontSize => '글자 크기';
-	@override String get textColor => '텍스트 색상';
-	@override String get borderSize => '테두리 크기';
-	@override String get borderColor => '테두리 색상';
-	@override String get backgroundOpacity => '배경 불투명도';
-	@override String get backgroundColor => '배경색';
+	@override String get stylingOptions => 'ìŠ¤íƒ€ì¼ ì˜µì…˜';
+	@override String get fontSize => 'ê¸€ìž í¬ê¸°';
+	@override String get textColor => 'í…ìŠ¤íŠ¸ ìƒ‰ìƒ';
+	@override String get borderSize => 'í…Œë‘ë¦¬ í¬ê¸°';
+	@override String get borderColor => 'í…Œë‘ë¦¬ ìƒ‰ìƒ';
+	@override String get backgroundOpacity => 'ë°°ê²½ ë¶ˆíˆ¬ëª…ë„';
+	@override String get backgroundColor => 'ë°°ê²½ìƒ‰';
 	@override String get position => 'Position';
 }
 
@@ -598,19 +598,19 @@ class _TranslationsMpvConfigKo implements TranslationsMpvConfigEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'mpv 설정';
-	@override String get description => '고급 비디오 플레이어 설정';
-	@override String get presets => '사전 설정';
-	@override String get noPresets => '저장된 사전 설정이 없습니다';
-	@override String get saveAsPreset => '프리셋으로 저장...';
-	@override String get presetName => '프리셋 이름';
-	@override String get presetNameHint => '이 프리셋의 이름을 입력하세요';
-	@override String get loadPreset => '로드';
-	@override String get deletePreset => '삭제';
-	@override String get presetSaved => '프리셋이 저장 되었습니다';
-	@override String get presetLoaded => '프리셋이 로드 되었습니다';
-	@override String get presetDeleted => '프리셋이 삭제 되었습니다';
-	@override String get confirmDeletePreset => '이 프리셋을 삭제 하시겠습니까?';
+	@override String get title => 'mpv ì„¤ì •';
+	@override String get description => 'ê³ ê¸‰ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì„¤ì •';
+	@override String get presets => 'ì‚¬ì „ ì„¤ì •';
+	@override String get noPresets => 'ì €ìž¥ëœ ì‚¬ì „ ì„¤ì •ì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get saveAsPreset => 'í”„ë¦¬ì…‹ìœ¼ë¡œ ì €ìž¥...';
+	@override String get presetName => 'í”„ë¦¬ì…‹ ì´ë¦„';
+	@override String get presetNameHint => 'ì´ í”„ë¦¬ì…‹ì˜ ì´ë¦„ì„ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get loadPreset => 'ë¡œë“œ';
+	@override String get deletePreset => 'ì‚­ì œ';
+	@override String get presetSaved => 'í”„ë¦¬ì…‹ì´ ì €ìž¥ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get presetLoaded => 'í”„ë¦¬ì…‹ì´ ë¡œë“œ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get presetDeleted => 'í”„ë¦¬ì…‹ì´ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get confirmDeletePreset => 'ì´ í”„ë¦¬ì…‹ì„ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
 	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# comment';
 }
 
@@ -621,7 +621,7 @@ class _TranslationsDialogKo implements TranslationsDialogEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => '확인';
+	@override String get confirmAction => 'í™•ì¸';
 }
 
 // Path: discover
@@ -631,23 +631,23 @@ class _TranslationsDiscoverKo implements TranslationsDiscoverEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '발견';
-	@override String get switchProfile => '사용자 전환';
-	@override String get noContentAvailable => '사용 가능한 콘텐츠가 없습니다';
-	@override String get addMediaToLibraries => '미디어 라이브러리에 미디어를 추가해 주세요';
-	@override String get continueWatching => '계속 시청';
+	@override String get title => 'ë°œê²¬';
+	@override String get switchProfile => 'ì‚¬ìš©ìž ì „í™˜';
+	@override String get noContentAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì½˜í…ì¸ ê°€ ì—†ìŠµë‹ˆë‹¤';
+	@override String get addMediaToLibraries => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ì— ë¯¸ë””ì–´ë¥¼ ì¶”ê°€í•´ ì£¼ì„¸ìš”';
+	@override String get continueWatching => 'ê³„ì† ì‹œì²­';
 	@override String playEpisode({required Object season, required Object episode}) => 'S${season}E${episode}';
-	@override String get overview => '개요';
-	@override String get cast => '출연진';
-	@override String get extras => '예고편 및 부가영상';
-	@override String get seasons => '시즌 수';
-	@override String get studio => '제작사';
-	@override String get rating => '연령 등급';
-	@override String episodeCount({required Object count}) => '${count} 편';
-	@override String watchedProgress({required Object watched, required Object total}) => '${watched}/${total} 편 시청 완료';
-	@override String get movie => '영화';
-	@override String get tvShow => 'TV 시리즈';
-	@override String minutesLeft({required Object minutes}) => '${minutes}분 남음';
+	@override String get overview => 'ê°œìš”';
+	@override String get cast => 'ì¶œì—°ì§„';
+	@override String get extras => 'ì˜ˆê³ íŽ¸ ë° ë¶€ê°€ì˜ìƒ';
+	@override String get seasons => 'ì‹œì¦Œ ìˆ˜';
+	@override String get studio => 'ì œìž‘ì‚¬';
+	@override String get rating => 'ì—°ë ¹ ë“±ê¸‰';
+	@override String episodeCount({required Object count}) => '${count} íŽ¸';
+	@override String watchedProgress({required Object watched, required Object total}) => '${watched}/${total} íŽ¸ ì‹œì²­ ì™„ë£Œ';
+	@override String get movie => 'ì˜í™”';
+	@override String get tvShow => 'TV ì‹œë¦¬ì¦ˆ';
+	@override String minutesLeft({required Object minutes}) => '${minutes}ë¶„ ë‚¨ìŒ';
 }
 
 // Path: errors
@@ -657,17 +657,17 @@ class _TranslationsErrorsKo implements TranslationsErrorsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => '검색 실패: ${error}';
-	@override String connectionTimeout({required Object context}) => '${context} 로드 중 연결 시간 초과';
-	@override String get connectionFailed => 'Plex 서버에 연결할 수 없음';
-	@override String failedToLoad({required Object context, required Object error}) => '${context} 로드 실패: ${error}';
-	@override String get noClientAvailable => '사용 가능한 클라이언트가 없습니다';
-	@override String authenticationFailed({required Object error}) => '인증 실패: ${error}';
-	@override String get couldNotLaunchUrl => '인증 URL을 열 수 없습니다';
-	@override String get pleaseEnterToken => '토큰을 입력해 주세요';
-	@override String get invalidToken => '토큰이 유효하지 않습니다';
-	@override String failedToVerifyToken({required Object error}) => '토큰을 확인할 수 없습니다: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => '${displayName}으로 전환할 수 없습니다';
+	@override String searchFailed({required Object error}) => 'ê²€ìƒ‰ ì‹¤íŒ¨: ${error}';
+	@override String connectionTimeout({required Object context}) => '${context} ë¡œë“œ ì¤‘ ì—°ê²° ì‹œê°„ ì´ˆê³¼';
+	@override String get connectionFailed => 'Plex ì„œë²„ì— ì—°ê²°í•  ìˆ˜ ì—†ìŒ';
+	@override String failedToLoad({required Object context, required Object error}) => '${context} ë¡œë“œ ì‹¤íŒ¨: ${error}';
+	@override String get noClientAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ í´ë¼ì´ì–¸íŠ¸ê°€ ì—†ìŠµë‹ˆë‹¤';
+	@override String authenticationFailed({required Object error}) => 'ì¸ì¦ ì‹¤íŒ¨: ${error}';
+	@override String get couldNotLaunchUrl => 'ì¸ì¦ URLì„ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String get pleaseEnterToken => 'í† í°ì„ ìž…ë ¥í•´ ì£¼ì„¸ìš”';
+	@override String get invalidToken => 'í† í°ì´ ìœ íš¨í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤';
+	@override String failedToVerifyToken({required Object error}) => 'í† í°ì„ í™•ì¸í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => '${displayName}ìœ¼ë¡œ ì „í™˜í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
 }
 
 // Path: libraries
@@ -677,42 +677,42 @@ class _TranslationsLibrariesKo implements TranslationsLibrariesEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '미디어 라이브러리';
-	@override String get scanLibraryFiles => '미디어 라이브러리 파일 스캔';
-	@override String get scanLibrary => '미디어 라이브러리 스캔';
-	@override String get analyze => '분석';
-	@override String get analyzeLibrary => '미디어 라이브러리 분석';
-	@override String get refreshMetadata => '메타데이터 새로 고침';
-	@override String get emptyTrash => '휴지통 비우기';
-	@override String emptyingTrash({required Object title}) => '「${title}」의 휴지통을 비우고 있습니다...';
-	@override String trashEmptied({required Object title}) => '「${title}」의 휴지통을 비웠습니다';
-	@override String failedToEmptyTrash({required Object error}) => '휴지통 비우기 실패: ${error}';
-	@override String analyzing({required Object title}) => '"${title}" 분석 중...';
-	@override String analysisStarted({required Object title}) => '"${title}" 분석 시작됨';
-	@override String failedToAnalyze({required Object error}) => '미디어 라이브러리 분석 실패: ${error}';
-	@override String get noLibrariesFound => '미디어 라이브러리 없음';
-	@override String get thisLibraryIsEmpty => '이 미디어 라이브러리는 비어 있습니다';
-	@override String get all => '전체';
-	@override String get clearAll => '모두 삭제';
-	@override String scanLibraryConfirm({required Object title}) => '「${title}」를 스캔 하시겠습니까?';
-	@override String analyzeLibraryConfirm({required Object title}) => '「${title}」를 분석 하시겠습니까?';
-	@override String refreshMetadataConfirm({required Object title}) => '「${title}」의 메타데이터를 새로고침 하시겠습니까?';
-	@override String emptyTrashConfirm({required Object title}) => '${title}의 휴지통을 비우시겠습니까?';
-	@override String get manageLibraries => '미디어 라이브러리 관리';
-	@override String get sort => '정렬';
-	@override String get sortBy => '정렬 기준';
-	@override String get filters => '필터';
-	@override String get confirmActionMessage => '이 작업을 실행 하시겠습니까?';
-	@override String get showLibrary => '미디어 라이브러리 표시';
-	@override String get hideLibrary => '미디어 라이브러리 숨기기';
-	@override String get libraryOptions => '미디어 라이브러리 옵션';
-	@override String get content => '미디어 라이브러리 콘텐츠';
-	@override String get selectLibrary => '미디어 라이브러리 선택';
-	@override String filtersWithCount({required Object count}) => '필터 (${count})';
-	@override String get noRecommendations => '추천 없음';
-	@override String get noCollections => '이 미디어 라이브러리에는 컬렉션이 없습니다';
-	@override String get noFoldersFound => '폴더를 찾을 수 없습니다';
-	@override String get folders => '폴더';
+	@override String get title => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬';
+	@override String get scanLibraryFiles => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ íŒŒì¼ ìŠ¤ìº”';
+	@override String get scanLibrary => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº”';
+	@override String get analyze => 'ë¶„ì„';
+	@override String get analyzeLibrary => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¶„ì„';
+	@override String get refreshMetadata => 'ë©”íƒ€ë°ì´í„° ìƒˆë¡œ ê³ ì¹¨';
+	@override String get emptyTrash => 'íœ´ì§€í†µ ë¹„ìš°ê¸°';
+	@override String emptyingTrash({required Object title}) => 'ã€Œ${title}ã€ì˜ íœ´ì§€í†µì„ ë¹„ìš°ê³  ìžˆìŠµë‹ˆë‹¤...';
+	@override String trashEmptied({required Object title}) => 'ã€Œ${title}ã€ì˜ íœ´ì§€í†µì„ ë¹„ì› ìŠµë‹ˆë‹¤';
+	@override String failedToEmptyTrash({required Object error}) => 'íœ´ì§€í†µ ë¹„ìš°ê¸° ì‹¤íŒ¨: ${error}';
+	@override String analyzing({required Object title}) => '"${title}" ë¶„ì„ ì¤‘...';
+	@override String analysisStarted({required Object title}) => '"${title}" ë¶„ì„ ì‹œìž‘ë¨';
+	@override String failedToAnalyze({required Object error}) => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¶„ì„ ì‹¤íŒ¨: ${error}';
+	@override String get noLibrariesFound => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì—†ìŒ';
+	@override String get thisLibraryIsEmpty => 'ì´ ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ëŠ” ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤';
+	@override String get all => 'ì „ì²´';
+	@override String get clearAll => 'ëª¨ë‘ ì‚­ì œ';
+	@override String scanLibraryConfirm({required Object title}) => 'ã€Œ${title}ã€ë¥¼ ìŠ¤ìº” í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String analyzeLibraryConfirm({required Object title}) => 'ã€Œ${title}ã€ë¥¼ ë¶„ì„ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String refreshMetadataConfirm({required Object title}) => 'ã€Œ${title}ã€ì˜ ë©”íƒ€ë°ì´í„°ë¥¼ ìƒˆë¡œê³ ì¹¨ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String emptyTrashConfirm({required Object title}) => '${title}ì˜ íœ´ì§€í†µì„ ë¹„ìš°ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get manageLibraries => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ê´€ë¦¬';
+	@override String get sort => 'ì •ë ¬';
+	@override String get sortBy => 'ì •ë ¬ ê¸°ì¤€';
+	@override String get filters => 'í•„í„°';
+	@override String get confirmActionMessage => 'ì´ ìž‘ì—…ì„ ì‹¤í–‰ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get showLibrary => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ í‘œì‹œ';
+	@override String get hideLibrary => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìˆ¨ê¸°ê¸°';
+	@override String get libraryOptions => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì˜µì…˜';
+	@override String get content => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì½˜í…ì¸ ';
+	@override String get selectLibrary => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì„ íƒ';
+	@override String filtersWithCount({required Object count}) => 'í•„í„° (${count})';
+	@override String get noRecommendations => 'ì¶”ì²œ ì—†ìŒ';
+	@override String get noCollections => 'ì´ ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ì—ëŠ” ì»¬ë ‰ì…˜ì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get noFoldersFound => 'í´ë”ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String get folders => 'í´ë”';
 	@override late final _TranslationsLibrariesTabsKo tabs = _TranslationsLibrariesTabsKo._(_root);
 	@override late final _TranslationsLibrariesGroupingsKo groupings = _TranslationsLibrariesGroupingsKo._(_root);
 }
@@ -724,11 +724,11 @@ class _TranslationsAboutKo implements TranslationsAboutEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '소개';
-	@override String get openSourceLicenses => '오픈소스 라이선스';
-	@override String versionLabel({required Object version}) => '버전 ${version}';
-	@override String get appDescription => '아름다운 Flutter Plex 클라이언트';
-	@override String get viewLicensesDescription => '타사 라이브러리 라이선스 보기';
+	@override String get title => 'ì†Œê°œ';
+	@override String get openSourceLicenses => 'ì˜¤í”ˆì†ŒìŠ¤ ë¼ì´ì„ ìŠ¤';
+	@override String versionLabel({required Object version}) => 'ë²„ì „ ${version}';
+	@override String get appDescription => 'ì•„ë¦„ë‹¤ìš´ Flutter Plex í´ë¼ì´ì–¸íŠ¸';
+	@override String get viewLicensesDescription => 'íƒ€ì‚¬ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¼ì´ì„ ìŠ¤ ë³´ê¸°';
 }
 
 // Path: serverSelection
@@ -738,9 +738,9 @@ class _TranslationsServerSelectionKo implements TranslationsServerSelectionEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get allServerConnectionsFailed => '어떤 서버에도 연결할 수 없습니다. 네트워크를 확인하고 다시 시도하세요.';
-	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email})의 서버를 찾을 수 없습니다.';
-	@override String failedToLoadServers({required Object error}) => '서버를 로드할 수 없습니다: ${error}';
+	@override String get allServerConnectionsFailed => 'ì–´ë–¤ ì„œë²„ì—ë„ ì—°ê²°í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ë„¤íŠ¸ì›Œí¬ë¥¼ í™•ì¸í•˜ê³  ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”.';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => '${username} (${email})ì˜ ì„œë²„ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
+	@override String failedToLoadServers({required Object error}) => 'ì„œë²„ë¥¼ ë¡œë“œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}';
 }
 
 // Path: hubDetail
@@ -750,11 +750,11 @@ class _TranslationsHubDetailKo implements TranslationsHubDetailEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '제목';
-	@override String get releaseYear => '출시 연도';
-	@override String get dateAdded => '추가 날짜';
-	@override String get rating => '평점';
-	@override String get noItemsFound => '항목이 없습니다';
+	@override String get title => 'ì œëª©';
+	@override String get releaseYear => 'ì¶œì‹œ ì—°ë„';
+	@override String get dateAdded => 'ì¶”ê°€ ë‚ ì§œ';
+	@override String get rating => 'í‰ì ';
+	@override String get noItemsFound => 'í•­ëª©ì´ ì—†ìŠµë‹ˆë‹¤';
 }
 
 // Path: logs
@@ -764,11 +764,11 @@ class _TranslationsLogsKo implements TranslationsLogsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => '로그 지우기';
-	@override String get copyLogs => '로그 복사';
+	@override String get clearLogs => 'ë¡œê·¸ ì§€ìš°ê¸°';
+	@override String get copyLogs => 'ë¡œê·¸ ë³µì‚¬';
 	@override String get uploadLogs => 'Upload Logs';
-	@override String get error => '오류:';
-	@override String get stackTrace => '스택 추적 (Stack Trace):';
+	@override String get error => 'ì˜¤ë¥˜:';
+	@override String get stackTrace => 'ìŠ¤íƒ ì¶”ì  (Stack Trace):';
 }
 
 // Path: licenses
@@ -778,10 +778,10 @@ class _TranslationsLicensesKo implements TranslationsLicensesEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => '관련 소프트웨어 패키지';
-	@override String get license => '라이선스';
-	@override String licenseNumber({required Object number}) => '라이선스 ${number}';
-	@override String licensesCount({required Object count}) => '${count} 개의 라이선스';
+	@override String get relatedPackages => 'ê´€ë ¨ ì†Œí”„íŠ¸ì›¨ì–´ íŒ¨í‚¤ì§€';
+	@override String get license => 'ë¼ì´ì„ ìŠ¤';
+	@override String licenseNumber({required Object number}) => 'ë¼ì´ì„ ìŠ¤ ${number}';
+	@override String licensesCount({required Object count}) => '${count} ê°œì˜ ë¼ì´ì„ ìŠ¤';
 }
 
 // Path: navigation
@@ -791,9 +791,9 @@ class _TranslationsNavigationKo implements TranslationsNavigationEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get libraries => '미디어 라이브러리';
-	@override String get downloads => '다운로드';
-	@override String get liveTv => '실시간 TV';
+	@override String get libraries => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬';
+	@override String get downloads => 'ë‹¤ìš´ë¡œë“œ';
+	@override String get liveTv => 'ì‹¤ì‹œê°„ TV';
 }
 
 // Path: liveTv
@@ -803,31 +803,31 @@ class _TranslationsLiveTvKo implements TranslationsLiveTvEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '실시간 TV';
-	@override String get channels => '채널';
-	@override String get guide => '편성표';
-	@override String get noChannels => '사용 가능한 채널이 없습니다';
-	@override String get noDvr => '서버에 DVR이 구성되어 있지 않습니다';
-	@override String get tuneFailed => '채널 튜닝에 실패했습니다';
-	@override String get loading => '채널 로딩 중...';
-	@override String get nowPlaying => '현재 재생 중';
-	@override String get noPrograms => '프로그램 데이터가 없습니다';
-	@override String channelNumber({required Object number}) => '채널 ${number}';
-	@override String get live => '실시간';
+	@override String get title => 'ì‹¤ì‹œê°„ TV';
+	@override String get channels => 'ì±„ë„';
+	@override String get guide => 'íŽ¸ì„±í‘œ';
+	@override String get noChannels => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì±„ë„ì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get noDvr => 'ì„œë²„ì— DVRì´ êµ¬ì„±ë˜ì–´ ìžˆì§€ ì•ŠìŠµë‹ˆë‹¤';
+	@override String get tuneFailed => 'ì±„ë„ íŠœë‹ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤';
+	@override String get loading => 'ì±„ë„ ë¡œë”© ì¤‘...';
+	@override String get nowPlaying => 'í˜„ìž¬ ìž¬ìƒ ì¤‘';
+	@override String get noPrograms => 'í”„ë¡œê·¸ëž¨ ë°ì´í„°ê°€ ì—†ìŠµë‹ˆë‹¤';
+	@override String channelNumber({required Object number}) => 'ì±„ë„ ${number}';
+	@override String get live => 'ì‹¤ì‹œê°„';
 	@override String get hd => 'HD';
-	@override String get premiere => '신규';
-	@override String get reloadGuide => '편성표 새로고침';
-	@override String get allChannels => '전체 채널';
-	@override String get now => '지금';
-	@override String get today => '오늘';
-	@override String get midnight => '자정';
-	@override String get overnight => '심야';
-	@override String get morning => '아침';
-	@override String get daytime => '낮';
-	@override String get evening => '저녁';
-	@override String get lateNight => '심야 방송';
-	@override String get whatsOn => '지금 방송 중';
-	@override String get watchChannel => '채널 시청';
+	@override String get premiere => 'ì‹ ê·œ';
+	@override String get reloadGuide => 'íŽ¸ì„±í‘œ ìƒˆë¡œê³ ì¹¨';
+	@override String get allChannels => 'ì „ì²´ ì±„ë„';
+	@override String get now => 'ì§€ê¸ˆ';
+	@override String get today => 'ì˜¤ëŠ˜';
+	@override String get midnight => 'ìžì •';
+	@override String get overnight => 'ì‹¬ì•¼';
+	@override String get morning => 'ì•„ì¹¨';
+	@override String get daytime => 'ë‚®';
+	@override String get evening => 'ì €ë…';
+	@override String get lateNight => 'ì‹¬ì•¼ ë°©ì†¡';
+	@override String get whatsOn => 'ì§€ê¸ˆ ë°©ì†¡ ì¤‘';
+	@override String get watchChannel => 'ì±„ë„ ì‹œì²­';
 }
 
 // Path: collections
@@ -837,27 +837,27 @@ class _TranslationsCollectionsKo implements TranslationsCollectionsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '컬렉션';
-	@override String get collection => '컬렉션';
-	@override String get empty => '컬렉션이 비어 있습니다';
-	@override String get unknownLibrarySection => '삭제할 수 없습니다: 알 수 없는 미디어 라이브러리 섹션입니다';
-	@override String get deleteCollection => '컬렉션 삭제';
-	@override String deleteConfirm({required Object title}) => '"${title}"을(를) 삭제 하시겠습니까? 이 작업은 되돌릴 수 없습니다.';
-	@override String get deleted => '컬렉션 삭제됨';
-	@override String get deleteFailed => '컬렉션 삭제 실패';
-	@override String deleteFailedWithError({required Object error}) => '컬렉션 삭제 실패: ${error}';
-	@override String failedToLoadItems({required Object error}) => '컬렉션 항목 로드 실패: ${error}';
-	@override String get selectCollection => '컬렉션 선택';
-	@override String get collectionName => '컬렉션 이름';
-	@override String get enterCollectionName => '컬렉션 이름 입력';
-	@override String get addedToCollection => '컬렉션에 추가됨';
-	@override String get errorAddingToCollection => '컬렉션에 추가 실패';
-	@override String get created => '컬렉션 생성됨';
-	@override String get removeFromCollection => '컬렉션에서 제거';
-	@override String removeFromCollectionConfirm({required Object title}) => '${title}을/를 이 컬렉션에서 제거 하시겠습니까?';
-	@override String get removedFromCollection => '컬렉션에서 제거됨';
-	@override String get removeFromCollectionFailed => '컬렉션에서 제거 실패';
-	@override String removeFromCollectionError({required Object error}) => '컬렉션에서 제거 중 오류 발생: ${error}';
+	@override String get title => 'ì»¬ë ‰ì…˜';
+	@override String get collection => 'ì»¬ë ‰ì…˜';
+	@override String get empty => 'ì»¬ë ‰ì…˜ì´ ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤';
+	@override String get unknownLibrarySection => 'ì‚­ì œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ì•Œ ìˆ˜ ì—†ëŠ” ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì„¹ì…˜ìž…ë‹ˆë‹¤';
+	@override String get deleteCollection => 'ì»¬ë ‰ì…˜ ì‚­ì œ';
+	@override String deleteConfirm({required Object title}) => '"${title}"ì„(ë¥¼) ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ? ì´ ìž‘ì—…ì€ ë˜ëŒë¦´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.';
+	@override String get deleted => 'ì»¬ë ‰ì…˜ ì‚­ì œë¨';
+	@override String get deleteFailed => 'ì»¬ë ‰ì…˜ ì‚­ì œ ì‹¤íŒ¨';
+	@override String deleteFailedWithError({required Object error}) => 'ì»¬ë ‰ì…˜ ì‚­ì œ ì‹¤íŒ¨: ${error}';
+	@override String failedToLoadItems({required Object error}) => 'ì»¬ë ‰ì…˜ í•­ëª© ë¡œë“œ ì‹¤íŒ¨: ${error}';
+	@override String get selectCollection => 'ì»¬ë ‰ì…˜ ì„ íƒ';
+	@override String get collectionName => 'ì»¬ë ‰ì…˜ ì´ë¦„';
+	@override String get enterCollectionName => 'ì»¬ë ‰ì…˜ ì´ë¦„ ìž…ë ¥';
+	@override String get addedToCollection => 'ì»¬ë ‰ì…˜ì— ì¶”ê°€ë¨';
+	@override String get errorAddingToCollection => 'ì»¬ë ‰ì…˜ì— ì¶”ê°€ ì‹¤íŒ¨';
+	@override String get created => 'ì»¬ë ‰ì…˜ ìƒì„±ë¨';
+	@override String get removeFromCollection => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±°';
+	@override String removeFromCollectionConfirm({required Object title}) => '${title}ì„/ë¥¼ ì´ ì»¬ë ‰ì…˜ì—ì„œ ì œê±° í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get removedFromCollection => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±°ë¨';
+	@override String get removeFromCollectionFailed => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±° ì‹¤íŒ¨';
+	@override String removeFromCollectionError({required Object error}) => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±° ì¤‘ ì˜¤ë¥˜ ë°œìƒ: ${error}';
 }
 
 // Path: playlists
@@ -867,31 +867,31 @@ class _TranslationsPlaylistsKo implements TranslationsPlaylistsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '플레이리스트';
-	@override String get playlist => '재생 목록';
-	@override String get noPlaylists => '재생 목록을 찾을 수 없습니다';
-	@override String get create => '재생 목록 생성';
-	@override String get playlistName => '재생 목록 이름';
-	@override String get enterPlaylistName => '재생 목록 이름 입력';
-	@override String get delete => '재생 목록 삭제';
-	@override String get removeItem => '재생 목록에서 항목 제거';
-	@override String get smartPlaylist => '스마트 재생 목록';
-	@override String itemCount({required Object count}) => '${count}개 항목';
-	@override String get oneItem => '1개 항목';
-	@override String get emptyPlaylist => '이 재생 목록은 비어 있습니다';
-	@override String get deleteConfirm => '재생 목록을 삭제 하시겠습니까?';
-	@override String deleteMessage({required Object name}) => '"${name}"을(를) 삭제 하시겠습니까?';
-	@override String get created => '재생 목록이 생성 되었습니다';
-	@override String get deleted => '재생 목록이 삭제 되었습니다';
-	@override String get itemAdded => '재생 목록에 추가 되었습니다';
-	@override String get itemRemoved => '재생 목록에서 제거됨';
-	@override String get selectPlaylist => '재생 목록 선택';
-	@override String get errorCreating => '재생 목록 생성 실패';
-	@override String get errorDeleting => '재생 목록 삭제 실패';
-	@override String get errorLoading => '재생 목록 로드 실패';
-	@override String get errorAdding => '재생 목록에 추가 실패';
-	@override String get errorReordering => '재생 목록 항목 재정렬 실패';
-	@override String get errorRemoving => '재생 목록에서 제거 실패';
+	@override String get title => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸';
+	@override String get playlist => 'ìž¬ìƒ ëª©ë¡';
+	@override String get noPlaylists => 'ìž¬ìƒ ëª©ë¡ì„ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String get create => 'ìž¬ìƒ ëª©ë¡ ìƒì„±';
+	@override String get playlistName => 'ìž¬ìƒ ëª©ë¡ ì´ë¦„';
+	@override String get enterPlaylistName => 'ìž¬ìƒ ëª©ë¡ ì´ë¦„ ìž…ë ¥';
+	@override String get delete => 'ìž¬ìƒ ëª©ë¡ ì‚­ì œ';
+	@override String get removeItem => 'ìž¬ìƒ ëª©ë¡ì—ì„œ í•­ëª© ì œê±°';
+	@override String get smartPlaylist => 'ìŠ¤ë§ˆíŠ¸ ìž¬ìƒ ëª©ë¡';
+	@override String itemCount({required Object count}) => '${count}ê°œ í•­ëª©';
+	@override String get oneItem => '1ê°œ í•­ëª©';
+	@override String get emptyPlaylist => 'ì´ ìž¬ìƒ ëª©ë¡ì€ ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤';
+	@override String get deleteConfirm => 'ìž¬ìƒ ëª©ë¡ì„ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String deleteMessage({required Object name}) => '"${name}"ì„(ë¥¼) ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get created => 'ìž¬ìƒ ëª©ë¡ì´ ìƒì„± ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get deleted => 'ìž¬ìƒ ëª©ë¡ì´ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get itemAdded => 'ìž¬ìƒ ëª©ë¡ì— ì¶”ê°€ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get itemRemoved => 'ìž¬ìƒ ëª©ë¡ì—ì„œ ì œê±°ë¨';
+	@override String get selectPlaylist => 'ìž¬ìƒ ëª©ë¡ ì„ íƒ';
+	@override String get errorCreating => 'ìž¬ìƒ ëª©ë¡ ìƒì„± ì‹¤íŒ¨';
+	@override String get errorDeleting => 'ìž¬ìƒ ëª©ë¡ ì‚­ì œ ì‹¤íŒ¨';
+	@override String get errorLoading => 'ìž¬ìƒ ëª©ë¡ ë¡œë“œ ì‹¤íŒ¨';
+	@override String get errorAdding => 'ìž¬ìƒ ëª©ë¡ì— ì¶”ê°€ ì‹¤íŒ¨';
+	@override String get errorReordering => 'ìž¬ìƒ ëª©ë¡ í•­ëª© ìž¬ì •ë ¬ ì‹¤íŒ¨';
+	@override String get errorRemoving => 'ìž¬ìƒ ëª©ë¡ì—ì„œ ì œê±° ì‹¤íŒ¨';
 }
 
 // Path: watchTogether
@@ -901,52 +901,53 @@ class _TranslationsWatchTogetherKo implements TranslationsWatchTogetherEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '함께 보기';
-	@override String get description => '친구 및 가족과 콘텐츠를 동시에 시청하세요';
-	@override String get createSession => '세션 생성';
-	@override String get creating => '생성 중...';
-	@override String get joinSession => '세션 참여';
-	@override String get joining => '참가 중...';
-	@override String get controlMode => '제어 모드';
-	@override String get controlModeQuestion => '누가 재생을 제어할 수 있나요?';
-	@override String get hostOnly => '호스트만';
-	@override String get anyone => '누구나';
-	@override String get hostingSession => '세션 호스팅';
-	@override String get inSession => '세션 중';
-	@override String get sessionCode => '세션 코드';
-	@override String get hostControlsPlayback => '호스트 재생 제어';
-	@override String get anyoneCanControl => '누구나 재생 제어 가능';
-	@override String get hostControls => '호스트 제어';
-	@override String get anyoneControls => '누구나 제어';
-	@override String get participants => '참가자';
-	@override String get host => '호스트';
-	@override String get hostBadge => '호스트';
-	@override String get youAreHost => '당신은 호스트 입니다';
-	@override String get watchingWithOthers => '다른 사람과 함께 시청 중';
-	@override String get endSession => '세션 종료';
-	@override String get leaveSession => '세션 탈퇴';
-	@override String get endSessionQuestion => '세션을 종료 하시겠습니까?';
-	@override String get leaveSessionQuestion => '세션을 탈퇴 하시겠습니까?';
-	@override String get endSessionConfirm => '이 작업은 모든 참가자의 세션을 종료합니다.';
-	@override String get leaveSessionConfirm => '당신은 세션에서 제거됩니다.';
-	@override String get endSessionConfirmOverlay => '이것은 모든 참가자의 시청 세션을 종료합니다.';
-	@override String get leaveSessionConfirmOverlay => '시청 세션 연결이 끊어집니다.';
-	@override String get end => '종료';
-	@override String get leave => '이탈';
-	@override String get syncing => '동기화 중...';
-	@override String get joinWatchSession => '시청 세션에 참여';
-	@override String get enterCodeHint => '8자리 코드 입력';
-	@override String get pasteFromClipboard => '클립보드에서 붙여넣기';
-	@override String get pleaseEnterCode => '세션 코드를 입력하세요';
-	@override String get codeMustBe8Chars => '세션 코드는 반드시 8자리여야 합니다';
-	@override String get joinInstructions => '호스트가 공유한 세션 코드를 입력하여 시청 세션에 참여하세요.';
-	@override String get failedToCreate => '세션 생성 실패';
-	@override String get failedToJoin => '세션 참여 실패';
-	@override String get sessionCodeCopied => '세션 코드가 클립보드에 복사되었습니다';
-	@override String get relayUnreachable => '릴레이 서버에 연결할 수 없습니다. 인터넷 제공업체가 연결을 차단하고 있을 수 있습니다. 시도해 볼 수 있지만 함께 보기가 작동하지 않을 수 있습니다.';
-	@override String get reconnectingToHost => '호스트에 재연결 중...';
-	@override String participantJoined({required Object name}) => '${name}님이 참여했습니다';
-	@override String participantLeft({required Object name}) => '${name}님이 나갔습니다';
+	@override String get title => 'í•¨ê»˜ ë³´ê¸°';
+	@override String get description => 'ì¹œêµ¬ ë° ê°€ì¡±ê³¼ ì½˜í…ì¸ ë¥¼ ë™ì‹œì— ì‹œì²­í•˜ì„¸ìš”';
+	@override String get createSession => 'ì„¸ì…˜ ìƒì„±';
+	@override String get creating => 'ìƒì„± ì¤‘...';
+	@override String get joinSession => 'ì„¸ì…˜ ì°¸ì—¬';
+	@override String get joining => 'ì°¸ê°€ ì¤‘...';
+	@override String get controlMode => 'ì œì–´ ëª¨ë“œ';
+	@override String get controlModeQuestion => 'ëˆ„ê°€ ìž¬ìƒì„ ì œì–´í•  ìˆ˜ ìžˆë‚˜ìš”?';
+	@override String get hostOnly => 'í˜¸ìŠ¤íŠ¸ë§Œ';
+	@override String get anyone => 'ëˆ„êµ¬ë‚˜';
+	@override String get hostingSession => 'ì„¸ì…˜ í˜¸ìŠ¤íŒ…';
+	@override String get inSession => 'ì„¸ì…˜ ì¤‘';
+	@override String get sessionCode => 'ì„¸ì…˜ ì½”ë“œ';
+	@override String get hostControlsPlayback => 'í˜¸ìŠ¤íŠ¸ ìž¬ìƒ ì œì–´';
+	@override String get anyoneCanControl => 'ëˆ„êµ¬ë‚˜ ìž¬ìƒ ì œì–´ ê°€ëŠ¥';
+	@override String get hostControls => 'í˜¸ìŠ¤íŠ¸ ì œì–´';
+	@override String get anyoneControls => 'ëˆ„êµ¬ë‚˜ ì œì–´';
+	@override String get participants => 'ì°¸ê°€ìž';
+	@override String get host => 'í˜¸ìŠ¤íŠ¸';
+	@override String get hostBadge => 'í˜¸ìŠ¤íŠ¸';
+	@override String get youAreHost => 'ë‹¹ì‹ ì€ í˜¸ìŠ¤íŠ¸ ìž…ë‹ˆë‹¤';
+	@override String get watchingWithOthers => 'ë‹¤ë¥¸ ì‚¬ëžŒê³¼ í•¨ê»˜ ì‹œì²­ ì¤‘';
+	@override String get endSession => 'ì„¸ì…˜ ì¢…ë£Œ';
+	@override String get leaveSession => 'ì„¸ì…˜ íƒˆí‡´';
+	@override String get endSessionQuestion => 'ì„¸ì…˜ì„ ì¢…ë£Œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get leaveSessionQuestion => 'ì„¸ì…˜ì„ íƒˆí‡´ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get endSessionConfirm => 'ì´ ìž‘ì—…ì€ ëª¨ë“  ì°¸ê°€ìžì˜ ì„¸ì…˜ì„ ì¢…ë£Œí•©ë‹ˆë‹¤.';
+	@override String get leaveSessionConfirm => 'ë‹¹ì‹ ì€ ì„¸ì…˜ì—ì„œ ì œê±°ë©ë‹ˆë‹¤.';
+	@override String get endSessionConfirmOverlay => 'ì´ê²ƒì€ ëª¨ë“  ì°¸ê°€ìžì˜ ì‹œì²­ ì„¸ì…˜ì„ ì¢…ë£Œí•©ë‹ˆë‹¤.';
+	@override String get leaveSessionConfirmOverlay => 'ì‹œì²­ ì„¸ì…˜ ì—°ê²°ì´ ëŠì–´ì§‘ë‹ˆë‹¤.';
+	@override String get end => 'ì¢…ë£Œ';
+	@override String get leave => 'ì´íƒˆ';
+	@override String get syncing => 'ë™ê¸°í™” ì¤‘...';
+	@override String get joinWatchSession => 'ì‹œì²­ ì„¸ì…˜ì— ì°¸ì—¬';
+	@override String get enterCodeHint => '8ìžë¦¬ ì½”ë“œ ìž…ë ¥';
+	@override String get pasteFromClipboard => 'í´ë¦½ë³´ë“œì—ì„œ ë¶™ì—¬ë„£ê¸°';
+	@override String get pleaseEnterCode => 'ì„¸ì…˜ ì½”ë“œë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get codeMustBe8Chars => 'ì„¸ì…˜ ì½”ë“œëŠ” ë°˜ë“œì‹œ 8ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤';
+	@override String get joinInstructions => 'í˜¸ìŠ¤íŠ¸ê°€ ê³µìœ í•œ ì„¸ì…˜ ì½”ë“œë¥¼ ìž…ë ¥í•˜ì—¬ ì‹œì²­ ì„¸ì…˜ì— ì°¸ì—¬í•˜ì„¸ìš”.';
+	@override String get failedToCreate => 'ì„¸ì…˜ ìƒì„± ì‹¤íŒ¨';
+	@override String get failedToJoin => 'ì„¸ì…˜ ì°¸ì—¬ ì‹¤íŒ¨';
+	@override String get sessionCodeCopied => 'ì„¸ì…˜ ì½”ë“œê°€ í´ë¦½ë³´ë“œì— ë³µì‚¬ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get relayUnreachable => 'ë¦´ë ˆì´ ì„œë²„ì— ì—°ê²°í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ì¸í„°ë„· ì œê³µì—…ì²´ê°€ ì—°ê²°ì„ ì°¨ë‹¨í•˜ê³  ìžˆì„ ìˆ˜ ìžˆìŠµë‹ˆë‹¤. ì‹œë„í•´ ë³¼ ìˆ˜ ìžˆì§€ë§Œ í•¨ê»˜ ë³´ê¸°ê°€ ìž‘ë™í•˜ì§€ ì•Šì„ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.';
+	@override String get reconnectingToHost => 'í˜¸ìŠ¤íŠ¸ì— ìž¬ì—°ê²° ì¤‘...';
+	@override String participantJoined({required Object name}) => '${name}ë‹˜ì´ ì°¸ì—¬í–ˆìŠµë‹ˆë‹¤';
+	@override String participantLeft({required Object name}) => '${name} left';
+	@override late final _TranslationsWatchTogetherInvitationsKo invitations = _TranslationsWatchTogetherInvitationsKo._(_root);
 }
 
 // Path: downloads
@@ -956,24 +957,24 @@ class _TranslationsDownloadsKo implements TranslationsDownloadsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '다운로드';
-	@override String get manage => '관리';
-	@override String get tvShows => 'TV 프로그램';
-	@override String get movies => '영화';
-	@override String get noDownloads => '다운로드 없음';
-	@override String get noDownloadsDescription => '다운로드한 콘텐츠는 오프라인 시청을 위해 여기에 표시됩니다';
-	@override String get downloadNow => '다운로드';
-	@override String get deleteDownload => '다운로드 삭제';
-	@override String get retryDownload => '다운로드 재시도';
-	@override String get downloadQueued => '다운로드 대기 중';
-	@override String episodesQueued({required Object count}) => '${count} 에피소드가 다운로드 대기열에 추가 되었습니다';
-	@override String get downloadDeleted => '다운로드 삭제됨';
-	@override String deleteConfirm({required Object title}) => '"${title}"를 삭제 하시겠습니까? 다운로드한 파일이 기기에서 삭제됩니다.';
-	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} 삭제 중... (${current}/${total})';
-	@override String get noDownloadsTree => '다운로드 없음';
-	@override String get pauseAll => '모두 일시정지';
-	@override String get resumeAll => '모두 재개';
-	@override String get deleteAll => '모두 삭제';
+	@override String get title => 'ë‹¤ìš´ë¡œë“œ';
+	@override String get manage => 'ê´€ë¦¬';
+	@override String get tvShows => 'TV í”„ë¡œê·¸ëž¨';
+	@override String get movies => 'ì˜í™”';
+	@override String get noDownloads => 'ë‹¤ìš´ë¡œë“œ ì—†ìŒ';
+	@override String get noDownloadsDescription => 'ë‹¤ìš´ë¡œë“œí•œ ì½˜í…ì¸ ëŠ” ì˜¤í”„ë¼ì¸ ì‹œì²­ì„ ìœ„í•´ ì—¬ê¸°ì— í‘œì‹œë©ë‹ˆë‹¤';
+	@override String get downloadNow => 'ë‹¤ìš´ë¡œë“œ';
+	@override String get deleteDownload => 'ë‹¤ìš´ë¡œë“œ ì‚­ì œ';
+	@override String get retryDownload => 'ë‹¤ìš´ë¡œë“œ ìž¬ì‹œë„';
+	@override String get downloadQueued => 'ë‹¤ìš´ë¡œë“œ ëŒ€ê¸° ì¤‘';
+	@override String episodesQueued({required Object count}) => '${count} ì—í”¼ì†Œë“œê°€ ë‹¤ìš´ë¡œë“œ ëŒ€ê¸°ì—´ì— ì¶”ê°€ ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get downloadDeleted => 'ë‹¤ìš´ë¡œë“œ ì‚­ì œë¨';
+	@override String deleteConfirm({required Object title}) => '"${title}"ë¥¼ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ? ë‹¤ìš´ë¡œë“œí•œ íŒŒì¼ì´ ê¸°ê¸°ì—ì„œ ì‚­ì œë©ë‹ˆë‹¤.';
+	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '${title} ì‚­ì œ ì¤‘... (${current}/${total})';
+	@override String get noDownloadsTree => 'ë‹¤ìš´ë¡œë“œ ì—†ìŒ';
+	@override String get pauseAll => 'ëª¨ë‘ ì¼ì‹œì •ì§€';
+	@override String get resumeAll => 'ëª¨ë‘ ìž¬ê°œ';
+	@override String get deleteAll => 'ëª¨ë‘ ì‚­ì œ';
 }
 
 // Path: shaders
@@ -983,12 +984,12 @@ class _TranslationsShadersKo implements TranslationsShadersEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '셰이더';
-	@override String get noShaderDescription => '비디오 향상 없음';
-	@override String get nvscalerDescription => '더 선명한 비디오를 위한 NVIDIA 이미지 스케일링';
-	@override String get qualityFast => '빠름';
-	@override String get qualityHQ => '고품질';
-	@override String get mode => '모드';
+	@override String get title => 'ì…°ì´ë”';
+	@override String get noShaderDescription => 'ë¹„ë””ì˜¤ í–¥ìƒ ì—†ìŒ';
+	@override String get nvscalerDescription => 'ë” ì„ ëª…í•œ ë¹„ë””ì˜¤ë¥¼ ìœ„í•œ NVIDIA ì´ë¯¸ì§€ ìŠ¤ì¼€ì¼ë§';
+	@override String get qualityFast => 'ë¹ ë¦„';
+	@override String get qualityHQ => 'ê³ í’ˆì§ˆ';
+	@override String get mode => 'ëª¨ë“œ';
 	@override String get importShader => 'Import Shader';
 	@override String get customShaderDescription => 'Custom GLSL shader';
 	@override String get shaderImported => 'Shader imported';
@@ -1005,12 +1006,12 @@ class _TranslationsCompanionRemoteKo implements TranslationsCompanionRemoteEn {
 
 	// Translations
 	@override String get title => 'Companion Remote';
-	@override String get connectToDevice => '기기에 연결';
-	@override String get hostRemoteSession => '원격 세션 호스트';
-	@override String get controlThisDevice => '휴대폰으로 이 기기를 제어하세요';
-	@override String get remoteControl => '원격 제어';
-	@override String get controlDesktop => '데스크톱 기기 제어';
-	@override String connectedTo({required Object name}) => '${name}에 연결됨';
+	@override String get connectToDevice => 'ê¸°ê¸°ì— ì—°ê²°';
+	@override String get hostRemoteSession => 'ì›ê²© ì„¸ì…˜ í˜¸ìŠ¤íŠ¸';
+	@override String get controlThisDevice => 'íœ´ëŒ€í°ìœ¼ë¡œ ì´ ê¸°ê¸°ë¥¼ ì œì–´í•˜ì„¸ìš”';
+	@override String get remoteControl => 'ì›ê²© ì œì–´';
+	@override String get controlDesktop => 'ë°ìŠ¤í¬í†± ê¸°ê¸° ì œì–´';
+	@override String connectedTo({required Object name}) => '${name}ì— ì—°ê²°ë¨';
 	@override late final _TranslationsCompanionRemoteSessionKo session = _TranslationsCompanionRemoteSessionKo._(_root);
 	@override late final _TranslationsCompanionRemotePairingKo pairing = _TranslationsCompanionRemotePairingKo._(_root);
 	@override late final _TranslationsCompanionRemoteRemoteKo remote = _TranslationsCompanionRemoteRemoteKo._(_root);
@@ -1023,16 +1024,16 @@ class _TranslationsVideoSettingsKo implements TranslationsVideoSettingsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSettings => '재생 설정';
-	@override String get playbackSpeed => '재생 속도';
-	@override String get sleepTimer => '취침 타이머';
-	@override String get audioSync => '오디오 동기화';
-	@override String get subtitleSync => '자막 동기화';
+	@override String get playbackSettings => 'ìž¬ìƒ ì„¤ì •';
+	@override String get playbackSpeed => 'ìž¬ìƒ ì†ë„';
+	@override String get sleepTimer => 'ì·¨ì¹¨ íƒ€ì´ë¨¸';
+	@override String get audioSync => 'ì˜¤ë””ì˜¤ ë™ê¸°í™”';
+	@override String get subtitleSync => 'ìžë§‰ ë™ê¸°í™”';
 	@override String get hdr => 'HDR';
-	@override String get audioOutput => '오디오 출력';
-	@override String get performanceOverlay => '성능 오버레이';
-	@override String get audioPassthrough => '오디오 패스스루';
-	@override String get audioNormalization => '오디오 정규화';
+	@override String get audioOutput => 'ì˜¤ë””ì˜¤ ì¶œë ¥';
+	@override String get performanceOverlay => 'ì„±ëŠ¥ ì˜¤ë²„ë ˆì´';
+	@override String get audioPassthrough => 'ì˜¤ë””ì˜¤ íŒ¨ìŠ¤ìŠ¤ë£¨';
+	@override String get audioNormalization => 'ì˜¤ë””ì˜¤ ì •ê·œí™”';
 }
 
 // Path: externalPlayer
@@ -1042,21 +1043,21 @@ class _TranslationsExternalPlayerKo implements TranslationsExternalPlayerEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '외부 플레이어';
-	@override String get useExternalPlayer => '외부 플레이어 사용';
-	@override String get useExternalPlayerDescription => '내장 플레이어 대신 외부 앱에서 동영상 열기';
-	@override String get selectPlayer => '플레이어 선택';
-	@override String get systemDefault => '시스템 기본값';
-	@override String get addCustomPlayer => '사용자 정의 플레이어 추가';
-	@override String get playerName => '플레이어 이름';
-	@override String get playerCommand => '명령어';
-	@override String get playerPackage => '패키지 이름';
-	@override String get playerUrlScheme => 'URL 스킴';
-	@override String get customPlayer => '사용자 정의 플레이어';
-	@override String get off => '꺼짐';
-	@override String get launchFailed => '외부 플레이어를 열 수 없습니다';
-	@override String appNotInstalled({required Object name}) => '${name}이(가) 설치되어 있지 않습니다';
-	@override String get playInExternalPlayer => '외부 플레이어에서 재생';
+	@override String get title => 'ì™¸ë¶€ í”Œë ˆì´ì–´';
+	@override String get useExternalPlayer => 'ì™¸ë¶€ í”Œë ˆì´ì–´ ì‚¬ìš©';
+	@override String get useExternalPlayerDescription => 'ë‚´ìž¥ í”Œë ˆì´ì–´ ëŒ€ì‹  ì™¸ë¶€ ì•±ì—ì„œ ë™ì˜ìƒ ì—´ê¸°';
+	@override String get selectPlayer => 'í”Œë ˆì´ì–´ ì„ íƒ';
+	@override String get systemDefault => 'ì‹œìŠ¤í…œ ê¸°ë³¸ê°’';
+	@override String get addCustomPlayer => 'ì‚¬ìš©ìž ì •ì˜ í”Œë ˆì´ì–´ ì¶”ê°€';
+	@override String get playerName => 'í”Œë ˆì´ì–´ ì´ë¦„';
+	@override String get playerCommand => 'ëª…ë ¹ì–´';
+	@override String get playerPackage => 'íŒ¨í‚¤ì§€ ì´ë¦„';
+	@override String get playerUrlScheme => 'URL ìŠ¤í‚´';
+	@override String get customPlayer => 'ì‚¬ìš©ìž ì •ì˜ í”Œë ˆì´ì–´';
+	@override String get off => 'êº¼ì§';
+	@override String get launchFailed => 'ì™¸ë¶€ í”Œë ˆì´ì–´ë¥¼ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String appNotInstalled({required Object name}) => '${name}ì´(ê°€) ì„¤ì¹˜ë˜ì–´ ìžˆì§€ ì•ŠìŠµë‹ˆë‹¤';
+	@override String get playInExternalPlayer => 'ì™¸ë¶€ í”Œë ˆì´ì–´ì—ì„œ ìž¬ìƒ';
 }
 
 // Path: metadataEdit
@@ -1066,65 +1067,65 @@ class _TranslationsMetadataEditKo implements TranslationsMetadataEditEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => '편집...';
-	@override String get screenTitle => '메타데이터 편집';
-	@override String get basicInfo => '기본 정보';
-	@override String get artwork => '아트워크';
-	@override String get advancedSettings => '고급 설정';
-	@override String get title => '제목';
-	@override String get sortTitle => '정렬 제목';
-	@override String get originalTitle => '원제';
-	@override String get releaseDate => '출시일';
-	@override String get contentRating => '콘텐츠 등급';
-	@override String get studio => '스튜디오';
-	@override String get tagline => '태그라인';
-	@override String get summary => '줄거리';
-	@override String get poster => '포스터';
-	@override String get background => '배경';
-	@override String get selectPoster => '포스터 선택';
-	@override String get selectBackground => '배경 선택';
-	@override String get fromUrl => 'URL에서';
-	@override String get uploadFile => '파일 업로드';
-	@override String get enterImageUrl => '이미지 URL 입력';
-	@override String get imageUrl => '이미지 URL';
-	@override String get metadataUpdated => '메타데이터가 업데이트되었습니다';
-	@override String get metadataUpdateFailed => '메타데이터 업데이트 실패';
-	@override String get artworkUpdated => '아트워크가 업데이트되었습니다';
-	@override String get artworkUpdateFailed => '아트워크 업데이트 실패';
-	@override String get noArtworkAvailable => '사용 가능한 아트워크 없음';
-	@override String get notSet => '설정되지 않음';
-	@override String get libraryDefault => '라이브러리 기본값';
-	@override String get accountDefault => '계정 기본값';
-	@override String get seriesDefault => '시리즈 기본값';
-	@override String get episodeSorting => '에피소드 정렬';
-	@override String get oldestFirst => '오래된 순';
-	@override String get newestFirst => '최신 순';
-	@override String get keep => '유지';
-	@override String get allEpisodes => '모든 에피소드';
-	@override String latestEpisodes({required Object count}) => '최신 에피소드 ${count}개';
-	@override String get latestEpisode => '최신 에피소드';
-	@override String episodesAddedPastDays({required Object count}) => '최근 ${count}일 내 추가된 에피소드';
-	@override String get deleteAfterPlaying => '재생 후 에피소드 삭제';
-	@override String get never => '안 함';
-	@override String get afterADay => '하루 후';
-	@override String get afterAWeek => '일주일 후';
-	@override String get afterAMonth => '한 달 후';
-	@override String get onNextRefresh => '다음 새로고침 시';
-	@override String get seasons => '시즌';
-	@override String get show => '표시';
-	@override String get hide => '숨기기';
-	@override String get episodeOrdering => '에피소드 순서';
-	@override String get tmdbAiring => 'The Movie Database (방영순)';
-	@override String get tvdbAiring => 'TheTVDB (방영순)';
-	@override String get tvdbAbsolute => 'TheTVDB (절대순)';
-	@override String get metadataLanguage => '메타데이터 언어';
-	@override String get useOriginalTitle => '원제 사용';
-	@override String get preferredAudioLanguage => '선호 오디오 언어';
-	@override String get preferredSubtitleLanguage => '선호 자막 언어';
-	@override String get subtitleMode => '자막 자동 선택 모드';
-	@override String get manuallySelected => '수동 선택';
-	@override String get shownWithForeignAudio => '외국어 오디오 시 표시';
-	@override String get alwaysEnabled => '항상 활성화';
+	@override String get editMetadata => 'íŽ¸ì§‘...';
+	@override String get screenTitle => 'ë©”íƒ€ë°ì´í„° íŽ¸ì§‘';
+	@override String get basicInfo => 'ê¸°ë³¸ ì •ë³´';
+	@override String get artwork => 'ì•„íŠ¸ì›Œí¬';
+	@override String get advancedSettings => 'ê³ ê¸‰ ì„¤ì •';
+	@override String get title => 'ì œëª©';
+	@override String get sortTitle => 'ì •ë ¬ ì œëª©';
+	@override String get originalTitle => 'ì›ì œ';
+	@override String get releaseDate => 'ì¶œì‹œì¼';
+	@override String get contentRating => 'ì½˜í…ì¸  ë“±ê¸‰';
+	@override String get studio => 'ìŠ¤íŠœë””ì˜¤';
+	@override String get tagline => 'íƒœê·¸ë¼ì¸';
+	@override String get summary => 'ì¤„ê±°ë¦¬';
+	@override String get poster => 'í¬ìŠ¤í„°';
+	@override String get background => 'ë°°ê²½';
+	@override String get selectPoster => 'í¬ìŠ¤í„° ì„ íƒ';
+	@override String get selectBackground => 'ë°°ê²½ ì„ íƒ';
+	@override String get fromUrl => 'URLì—ì„œ';
+	@override String get uploadFile => 'íŒŒì¼ ì—…ë¡œë“œ';
+	@override String get enterImageUrl => 'ì´ë¯¸ì§€ URL ìž…ë ¥';
+	@override String get imageUrl => 'ì´ë¯¸ì§€ URL';
+	@override String get metadataUpdated => 'ë©”íƒ€ë°ì´í„°ê°€ ì—…ë°ì´íŠ¸ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get metadataUpdateFailed => 'ë©”íƒ€ë°ì´í„° ì—…ë°ì´íŠ¸ ì‹¤íŒ¨';
+	@override String get artworkUpdated => 'ì•„íŠ¸ì›Œí¬ê°€ ì—…ë°ì´íŠ¸ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get artworkUpdateFailed => 'ì•„íŠ¸ì›Œí¬ ì—…ë°ì´íŠ¸ ì‹¤íŒ¨';
+	@override String get noArtworkAvailable => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì•„íŠ¸ì›Œí¬ ì—†ìŒ';
+	@override String get notSet => 'ì„¤ì •ë˜ì§€ ì•ŠìŒ';
+	@override String get libraryDefault => 'ë¼ì´ë¸ŒëŸ¬ë¦¬ ê¸°ë³¸ê°’';
+	@override String get accountDefault => 'ê³„ì • ê¸°ë³¸ê°’';
+	@override String get seriesDefault => 'ì‹œë¦¬ì¦ˆ ê¸°ë³¸ê°’';
+	@override String get episodeSorting => 'ì—í”¼ì†Œë“œ ì •ë ¬';
+	@override String get oldestFirst => 'ì˜¤ëž˜ëœ ìˆœ';
+	@override String get newestFirst => 'ìµœì‹  ìˆœ';
+	@override String get keep => 'ìœ ì§€';
+	@override String get allEpisodes => 'ëª¨ë“  ì—í”¼ì†Œë“œ';
+	@override String latestEpisodes({required Object count}) => 'ìµœì‹  ì—í”¼ì†Œë“œ ${count}ê°œ';
+	@override String get latestEpisode => 'ìµœì‹  ì—í”¼ì†Œë“œ';
+	@override String episodesAddedPastDays({required Object count}) => 'ìµœê·¼ ${count}ì¼ ë‚´ ì¶”ê°€ëœ ì—í”¼ì†Œë“œ';
+	@override String get deleteAfterPlaying => 'ìž¬ìƒ í›„ ì—í”¼ì†Œë“œ ì‚­ì œ';
+	@override String get never => 'ì•ˆ í•¨';
+	@override String get afterADay => 'í•˜ë£¨ í›„';
+	@override String get afterAWeek => 'ì¼ì£¼ì¼ í›„';
+	@override String get afterAMonth => 'í•œ ë‹¬ í›„';
+	@override String get onNextRefresh => 'ë‹¤ìŒ ìƒˆë¡œê³ ì¹¨ ì‹œ';
+	@override String get seasons => 'ì‹œì¦Œ';
+	@override String get show => 'í‘œì‹œ';
+	@override String get hide => 'ìˆ¨ê¸°ê¸°';
+	@override String get episodeOrdering => 'ì—í”¼ì†Œë“œ ìˆœì„œ';
+	@override String get tmdbAiring => 'The Movie Database (ë°©ì˜ìˆœ)';
+	@override String get tvdbAiring => 'TheTVDB (ë°©ì˜ìˆœ)';
+	@override String get tvdbAbsolute => 'TheTVDB (ì ˆëŒ€ìˆœ)';
+	@override String get metadataLanguage => 'ë©”íƒ€ë°ì´í„° ì–¸ì–´';
+	@override String get useOriginalTitle => 'ì›ì œ ì‚¬ìš©';
+	@override String get preferredAudioLanguage => 'ì„ í˜¸ ì˜¤ë””ì˜¤ ì–¸ì–´';
+	@override String get preferredSubtitleLanguage => 'ì„ í˜¸ ìžë§‰ ì–¸ì–´';
+	@override String get subtitleMode => 'ìžë§‰ ìžë™ ì„ íƒ ëª¨ë“œ';
+	@override String get manuallySelected => 'ìˆ˜ë™ ì„ íƒ';
+	@override String get shownWithForeignAudio => 'ì™¸êµ­ì–´ ì˜¤ë””ì˜¤ ì‹œ í‘œì‹œ';
+	@override String get alwaysEnabled => 'í•­ìƒ í™œì„±í™”';
 }
 
 // Path: hotkeys.actions
@@ -1134,25 +1135,25 @@ class _TranslationsHotkeysActionsKo implements TranslationsHotkeysActionsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get playPause => '재생/일시정지';
-	@override String get volumeUp => '볼륨 높이기';
-	@override String get volumeDown => '볼륨 낮추기';
-	@override String seekForward({required Object seconds}) => '앞으로 이동 (${seconds}초)';
-	@override String seekBackward({required Object seconds}) => '뒤로 이동 (${seconds}초)';
-	@override String get fullscreenToggle => '전체 화면 전환';
-	@override String get muteToggle => '음소거 전환';
-	@override String get subtitleToggle => '자막 전환';
-	@override String get audioTrackNext => '다음 오디오 트랙';
-	@override String get subtitleTrackNext => '다음 자막 트랙';
-	@override String get chapterNext => '다음 챕터';
-	@override String get chapterPrevious => '이전 챕터';
-	@override String get speedIncrease => '속도 높이기';
-	@override String get speedDecrease => '속도 낮추기';
-	@override String get speedReset => '속도 초기화';
-	@override String get subSeekNext => '다음 자막으로 이동';
-	@override String get subSeekPrev => '이전 자막으로 이동';
-	@override String get shaderToggle => '셰이더 전환';
-	@override String get skipMarker => '인트로/크레딧 건너뛰기';
+	@override String get playPause => 'ìž¬ìƒ/ì¼ì‹œì •ì§€';
+	@override String get volumeUp => 'ë³¼ë¥¨ ë†’ì´ê¸°';
+	@override String get volumeDown => 'ë³¼ë¥¨ ë‚®ì¶”ê¸°';
+	@override String seekForward({required Object seconds}) => 'ì•žìœ¼ë¡œ ì´ë™ (${seconds}ì´ˆ)';
+	@override String seekBackward({required Object seconds}) => 'ë’¤ë¡œ ì´ë™ (${seconds}ì´ˆ)';
+	@override String get fullscreenToggle => 'ì „ì²´ í™”ë©´ ì „í™˜';
+	@override String get muteToggle => 'ìŒì†Œê±° ì „í™˜';
+	@override String get subtitleToggle => 'ìžë§‰ ì „í™˜';
+	@override String get audioTrackNext => 'ë‹¤ìŒ ì˜¤ë””ì˜¤ íŠ¸ëž™';
+	@override String get subtitleTrackNext => 'ë‹¤ìŒ ìžë§‰ íŠ¸ëž™';
+	@override String get chapterNext => 'ë‹¤ìŒ ì±•í„°';
+	@override String get chapterPrevious => 'ì´ì „ ì±•í„°';
+	@override String get speedIncrease => 'ì†ë„ ë†’ì´ê¸°';
+	@override String get speedDecrease => 'ì†ë„ ë‚®ì¶”ê¸°';
+	@override String get speedReset => 'ì†ë„ ì´ˆê¸°í™”';
+	@override String get subSeekNext => 'ë‹¤ìŒ ìžë§‰ìœ¼ë¡œ ì´ë™';
+	@override String get subSeekPrev => 'ì´ì „ ìžë§‰ìœ¼ë¡œ ì´ë™';
+	@override String get shaderToggle => 'ì…°ì´ë” ì „í™˜';
+	@override String get skipMarker => 'ì¸íŠ¸ë¡œ/í¬ë ˆë”§ ê±´ë„ˆë›°ê¸°';
 }
 
 // Path: videoControls.pipErrors
@@ -1162,13 +1163,13 @@ class _TranslationsVideoControlsPipErrorsKo implements TranslationsVideoControls
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => 'Android 8.0 이상이 필요합니다';
-	@override String get iosVersion => 'iOS 15.0 이상이 필요합니다';
-	@override String get permissionDisabled => '화면 속 화면 권한이 비활성화되어 있습니다. 설정 > 앱 > Plezy > 화면 속 화면에서 활성화하세요';
-	@override String get notSupported => '이 기기는 화면 속 화면 모드를 지원하지 않습니다';
-	@override String get voSwitchFailed => '화면 속 화면을 위한 비디오 출력 전환에 실패했습니다';
-	@override String get failed => '화면 속 화면 모드를 시작할 수 없습니다';
-	@override String unknown({required Object error}) => '오류가 발생했습니다: ${error}';
+	@override String get androidVersion => 'Android 8.0 ì´ìƒì´ í•„ìš”í•©ë‹ˆë‹¤';
+	@override String get iosVersion => 'iOS 15.0 ì´ìƒì´ í•„ìš”í•©ë‹ˆë‹¤';
+	@override String get permissionDisabled => 'í™”ë©´ ì† í™”ë©´ ê¶Œí•œì´ ë¹„í™œì„±í™”ë˜ì–´ ìžˆìŠµë‹ˆë‹¤. ì„¤ì • > ì•± > Plezy > í™”ë©´ ì† í™”ë©´ì—ì„œ í™œì„±í™”í•˜ì„¸ìš”';
+	@override String get notSupported => 'ì´ ê¸°ê¸°ëŠ” í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì§€ì›í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤';
+	@override String get voSwitchFailed => 'í™”ë©´ ì† í™”ë©´ì„ ìœ„í•œ ë¹„ë””ì˜¤ ì¶œë ¥ ì „í™˜ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤';
+	@override String get failed => 'í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤';
+	@override String unknown({required Object error}) => 'ì˜¤ë¥˜ê°€ ë°œìƒí–ˆìŠµë‹ˆë‹¤: ${error}';
 }
 
 // Path: libraries.tabs
@@ -1178,10 +1179,10 @@ class _TranslationsLibrariesTabsKo implements TranslationsLibrariesTabsEn {
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => '추천';
-	@override String get browse => '찾아보기';
-	@override String get collections => '컬렉션';
-	@override String get playlists => '재생 목록';
+	@override String get recommended => 'ì¶”ì²œ';
+	@override String get browse => 'ì°¾ì•„ë³´ê¸°';
+	@override String get collections => 'ì»¬ë ‰ì…˜';
+	@override String get playlists => 'ìž¬ìƒ ëª©ë¡';
 }
 
 // Path: libraries.groupings
@@ -1191,12 +1192,41 @@ class _TranslationsLibrariesGroupingsKo implements TranslationsLibrariesGrouping
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get all => '전체';
-	@override String get movies => '영화';
-	@override String get shows => 'TV 프로그램';
-	@override String get seasons => '시즌';
-	@override String get episodes => '화';
-	@override String get folders => '폴더';
+	@override String get all => 'ì „ì²´';
+	@override String get movies => 'ì˜í™”';
+	@override String get shows => 'TV í”„ë¡œê·¸ëž¨';
+	@override String get seasons => 'ì‹œì¦Œ';
+	@override String get episodes => 'í™”';
+	@override String get folders => 'í´ë”';
+}
+
+// Path: watchTogether.invitations
+class _TranslationsWatchTogetherInvitationsKo implements TranslationsWatchTogetherInvitationsEn {
+	_TranslationsWatchTogetherInvitationsKo._(this._root);
+
+	final TranslationsKo _root; // ignore: unused_field
+
+	// Translations
+	@override String get button => 'Invitations';
+	@override String buttonWithCount({required Object count}) => 'Invitations (${count})';
+	@override String get inviteFriend => 'Invite friend';
+	@override String get invitationSent => 'Invitation sent';
+	@override String get searchFriends => 'Search friends';
+	@override String get searchHint => 'Type a name';
+	@override String get noFriendsFound => 'No friends found for this account';
+	@override String get homeBadge => 'Home';
+	@override String get friendBadge => 'Friend';
+	@override String get inboxTitle => 'Session invitations';
+	@override String get noPending => 'No pending invitations';
+	@override String sessionLine({required Object sessionId}) => 'Session: ${sessionId}';
+	@override String mediaLine({required Object mediaTitle}) => 'Media: ${mediaTitle}';
+	@override String get incomingTitle => 'Watch Together invitation';
+	@override String incomingBodyWithMedia({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"';
+	@override String incomingBodyWithoutMedia({required Object fromName}) => '${fromName} invited you to a Watch Together session';
+	@override String get later => 'Later';
+	@override String get decline => 'Decline';
+	@override String get join => 'Join';
+	@override String get close => 'Close';
 }
 
 // Path: companionRemote.session
@@ -1206,21 +1236,21 @@ class _TranslationsCompanionRemoteSessionKo implements TranslationsCompanionRemo
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get creatingSession => '원격 세션 생성 중...';
-	@override String get failedToCreate => '원격 세션 생성 실패:';
-	@override String get noSession => '사용 가능한 세션이 없습니다';
-	@override String get scanQrCode => 'QR 코드 스캔';
-	@override String get orEnterManually => '또는 수동으로 입력';
-	@override String get hostAddress => '호스트 주소';
-	@override String get sessionId => '세션 ID';
+	@override String get creatingSession => 'ì›ê²© ì„¸ì…˜ ìƒì„± ì¤‘...';
+	@override String get failedToCreate => 'ì›ê²© ì„¸ì…˜ ìƒì„± ì‹¤íŒ¨:';
+	@override String get noSession => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì„¸ì…˜ì´ ì—†ìŠµë‹ˆë‹¤';
+	@override String get scanQrCode => 'QR ì½”ë“œ ìŠ¤ìº”';
+	@override String get orEnterManually => 'ë˜ëŠ” ìˆ˜ë™ìœ¼ë¡œ ìž…ë ¥';
+	@override String get hostAddress => 'í˜¸ìŠ¤íŠ¸ ì£¼ì†Œ';
+	@override String get sessionId => 'ì„¸ì…˜ ID';
 	@override String get pin => 'PIN';
-	@override String get connected => '연결됨';
-	@override String get waitingForConnection => '연결 대기 중...';
-	@override String get usePhoneToControl => '모바일 기기로 이 앱을 제어하세요';
-	@override String copiedToClipboard({required Object label}) => '${label}이(가) 클립보드에 복사되었습니다';
-	@override String get copyToClipboard => '클립보드에 복사';
-	@override String get newSession => '새 세션';
-	@override String get minimize => '최소화';
+	@override String get connected => 'ì—°ê²°ë¨';
+	@override String get waitingForConnection => 'ì—°ê²° ëŒ€ê¸° ì¤‘...';
+	@override String get usePhoneToControl => 'ëª¨ë°”ì¼ ê¸°ê¸°ë¡œ ì´ ì•±ì„ ì œì–´í•˜ì„¸ìš”';
+	@override String copiedToClipboard({required Object label}) => '${label}ì´(ê°€) í´ë¦½ë³´ë“œì— ë³µì‚¬ë˜ì—ˆìŠµë‹ˆë‹¤';
+	@override String get copyToClipboard => 'í´ë¦½ë³´ë“œì— ë³µì‚¬';
+	@override String get newSession => 'ìƒˆ ì„¸ì…˜';
+	@override String get minimize => 'ìµœì†Œí™”';
 }
 
 // Path: companionRemote.pairing
@@ -1230,31 +1260,31 @@ class _TranslationsCompanionRemotePairingKo implements TranslationsCompanionRemo
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get scan => '스캔';
-	@override String get manual => '수동';
-	@override String get pairWithDesktop => '데스크톱과 페어링';
-	@override String get enterSessionDetails => '데스크톱 기기에 표시된 세션 정보를 입력하세요';
+	@override String get scan => 'ìŠ¤ìº”';
+	@override String get manual => 'ìˆ˜ë™';
+	@override String get pairWithDesktop => 'ë°ìŠ¤í¬í†±ê³¼ íŽ˜ì–´ë§';
+	@override String get enterSessionDetails => 'ë°ìŠ¤í¬í†± ê¸°ê¸°ì— í‘œì‹œëœ ì„¸ì…˜ ì •ë³´ë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get sessionIdHint => '8자리 세션 ID 입력';
-	@override String get pinHint => '6자리 PIN 입력';
-	@override String get connecting => '연결 중...';
-	@override String get tips => '팁';
-	@override String get tipDesktop => '데스크톱에서 Plezy를 열고 설정 또는 메뉴에서 Companion Remote를 활성화하세요';
-	@override String get tipScan => '스캔 탭을 사용하여 데스크톱의 QR 코드를 스캔하면 빠르게 페어링할 수 있습니다';
-	@override String get tipWifi => '두 기기가 동일한 WiFi 네트워크에 연결되어 있는지 확인하세요';
-	@override String get cameraPermissionRequired => 'QR 코드를 스캔하려면 카메라 권한이 필요합니다.\n기기 설정에서 카메라 접근을 허용해 주세요.';
-	@override String cameraError({required Object error}) => '카메라를 시작할 수 없습니다: ${error}';
-	@override String get scanInstruction => '데스크톱에 표시된 QR 코드에 카메라를 향하세요';
-	@override String get invalidQrCode => '유효하지 않은 QR 코드 형식';
-	@override String get validationHostRequired => '호스트 주소를 입력하세요';
-	@override String get validationHostFormat => 'IP:포트 형식이어야 합니다 (예: 192.168.1.100:48632)';
-	@override String get validationSessionIdRequired => '세션 ID를 입력하세요';
-	@override String get validationSessionIdLength => '세션 ID는 8자리여야 합니다';
-	@override String get validationPinRequired => 'PIN을 입력하세요';
-	@override String get validationPinLength => 'PIN은 6자리여야 합니다';
-	@override String get connectionTimedOut => '연결 시간이 초과되었습니다. 세션 ID와 PIN을 확인하세요.';
-	@override String get sessionNotFound => '세션을 찾을 수 없습니다. 자격 증명을 확인하세요.';
-	@override String failedToConnect({required Object error}) => '연결 실패: ${error}';
+	@override String get sessionIdHint => '8ìžë¦¬ ì„¸ì…˜ ID ìž…ë ¥';
+	@override String get pinHint => '6ìžë¦¬ PIN ìž…ë ¥';
+	@override String get connecting => 'ì—°ê²° ì¤‘...';
+	@override String get tips => 'íŒ';
+	@override String get tipDesktop => 'ë°ìŠ¤í¬í†±ì—ì„œ Plezyë¥¼ ì—´ê³  ì„¤ì • ë˜ëŠ” ë©”ë‰´ì—ì„œ Companion Remoteë¥¼ í™œì„±í™”í•˜ì„¸ìš”';
+	@override String get tipScan => 'ìŠ¤ìº” íƒ­ì„ ì‚¬ìš©í•˜ì—¬ ë°ìŠ¤í¬í†±ì˜ QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ë©´ ë¹ ë¥´ê²Œ íŽ˜ì–´ë§í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤';
+	@override String get tipWifi => 'ë‘ ê¸°ê¸°ê°€ ë™ì¼í•œ WiFi ë„¤íŠ¸ì›Œí¬ì— ì—°ê²°ë˜ì–´ ìžˆëŠ”ì§€ í™•ì¸í•˜ì„¸ìš”';
+	@override String get cameraPermissionRequired => 'QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ë ¤ë©´ ì¹´ë©”ë¼ ê¶Œí•œì´ í•„ìš”í•©ë‹ˆë‹¤.\nê¸°ê¸° ì„¤ì •ì—ì„œ ì¹´ë©”ë¼ ì ‘ê·¼ì„ í—ˆìš©í•´ ì£¼ì„¸ìš”.';
+	@override String cameraError({required Object error}) => 'ì¹´ë©”ë¼ë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}';
+	@override String get scanInstruction => 'ë°ìŠ¤í¬í†±ì— í‘œì‹œëœ QR ì½”ë“œì— ì¹´ë©”ë¼ë¥¼ í–¥í•˜ì„¸ìš”';
+	@override String get invalidQrCode => 'ìœ íš¨í•˜ì§€ ì•Šì€ QR ì½”ë“œ í˜•ì‹';
+	@override String get validationHostRequired => 'í˜¸ìŠ¤íŠ¸ ì£¼ì†Œë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get validationHostFormat => 'IP:í¬íŠ¸ í˜•ì‹ì´ì–´ì•¼ í•©ë‹ˆë‹¤ (ì˜ˆ: 192.168.1.100:48632)';
+	@override String get validationSessionIdRequired => 'ì„¸ì…˜ IDë¥¼ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get validationSessionIdLength => 'ì„¸ì…˜ IDëŠ” 8ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤';
+	@override String get validationPinRequired => 'PINì„ ìž…ë ¥í•˜ì„¸ìš”';
+	@override String get validationPinLength => 'PINì€ 6ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤';
+	@override String get connectionTimedOut => 'ì—°ê²° ì‹œê°„ì´ ì´ˆê³¼ë˜ì—ˆìŠµë‹ˆë‹¤. ì„¸ì…˜ IDì™€ PINì„ í™•ì¸í•˜ì„¸ìš”.';
+	@override String get sessionNotFound => 'ì„¸ì…˜ì„ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ìžê²© ì¦ëª…ì„ í™•ì¸í•˜ì„¸ìš”.';
+	@override String failedToConnect({required Object error}) => 'ì—°ê²° ì‹¤íŒ¨: ${error}';
 }
 
 // Path: companionRemote.remote
@@ -1264,35 +1294,35 @@ class _TranslationsCompanionRemoteRemoteKo implements TranslationsCompanionRemot
 	final TranslationsKo _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => '원격 세션 연결을 해제하시겠습니까?';
-	@override String get reconnecting => '재연결 중...';
-	@override String attemptOf({required Object current}) => '${current}/5 시도 중';
-	@override String get retryNow => '지금 재시도';
-	@override String get connectionError => '연결 오류';
-	@override String get notConnected => '연결되지 않음';
-	@override String get tabRemote => '리모컨';
-	@override String get tabPlay => '재생';
-	@override String get tabMore => '더 보기';
-	@override String get menu => '메뉴';
-	@override String get tabNavigation => '탭 탐색';
-	@override String get tabDiscover => '발견';
-	@override String get tabLibraries => '미디어 라이브러리';
-	@override String get tabSearch => '검색';
-	@override String get tabDownloads => '다운로드';
-	@override String get tabSettings => '설정';
-	@override String get previous => '이전';
-	@override String get playPause => '재생/일시정지';
-	@override String get next => '다음';
-	@override String get seekBack => '되감기';
-	@override String get stop => '정지';
-	@override String get seekForward => '빨리감기';
-	@override String get volume => '볼륨';
-	@override String get volumeDown => '줄이기';
-	@override String get volumeUp => '높이기';
-	@override String get fullscreen => '전체 화면';
-	@override String get subtitles => '자막';
-	@override String get audio => '오디오';
-	@override String get searchHint => '데스크톱에서 검색...';
+	@override String get disconnectConfirm => 'ì›ê²© ì„¸ì…˜ ì—°ê²°ì„ í•´ì œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?';
+	@override String get reconnecting => 'ìž¬ì—°ê²° ì¤‘...';
+	@override String attemptOf({required Object current}) => '${current}/5 ì‹œë„ ì¤‘';
+	@override String get retryNow => 'ì§€ê¸ˆ ìž¬ì‹œë„';
+	@override String get connectionError => 'ì—°ê²° ì˜¤ë¥˜';
+	@override String get notConnected => 'ì—°ê²°ë˜ì§€ ì•ŠìŒ';
+	@override String get tabRemote => 'ë¦¬ëª¨ì»¨';
+	@override String get tabPlay => 'ìž¬ìƒ';
+	@override String get tabMore => 'ë” ë³´ê¸°';
+	@override String get menu => 'ë©”ë‰´';
+	@override String get tabNavigation => 'íƒ­ íƒìƒ‰';
+	@override String get tabDiscover => 'ë°œê²¬';
+	@override String get tabLibraries => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬';
+	@override String get tabSearch => 'ê²€ìƒ‰';
+	@override String get tabDownloads => 'ë‹¤ìš´ë¡œë“œ';
+	@override String get tabSettings => 'ì„¤ì •';
+	@override String get previous => 'ì´ì „';
+	@override String get playPause => 'ìž¬ìƒ/ì¼ì‹œì •ì§€';
+	@override String get next => 'ë‹¤ìŒ';
+	@override String get seekBack => 'ë˜ê°ê¸°';
+	@override String get stop => 'ì •ì§€';
+	@override String get seekForward => 'ë¹¨ë¦¬ê°ê¸°';
+	@override String get volume => 'ë³¼ë¥¨';
+	@override String get volumeDown => 'ì¤„ì´ê¸°';
+	@override String get volumeUp => 'ë†’ì´ê¸°';
+	@override String get fullscreen => 'ì „ì²´ í™”ë©´';
+	@override String get subtitles => 'ìžë§‰';
+	@override String get audio => 'ì˜¤ë””ì˜¤';
+	@override String get searchHint => 'ë°ìŠ¤í¬í†±ì—ì„œ ê²€ìƒ‰...';
 }
 
 /// The flat map containing all translations for locale <ko>.
@@ -1304,647 +1334,667 @@ extension on TranslationsKo {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
 			'app.title' => 'Plezy',
-			'auth.signInWithPlex' => 'Plex 계정으로 로그인',
-			'auth.showQRCode' => 'QR 코드',
-			'auth.authenticate' => '인증',
-			'auth.debugEnterToken' => '디버깅을 위해 Plex 토큰을 입력하세요.',
-			'auth.plexTokenLabel' => 'Plex 인증 토큰',
-			'auth.plexTokenHint' => 'Plex.tv 토큰을 입력하세요',
-			'auth.authenticationTimeout' => '인증 시간이 초과되었습니다. 다시 시도해 주세요.',
-			'auth.scanQRToSignIn' => 'QR 코드를 스캔하여 로그인',
-			'auth.waitingForAuth' => '인증 대기 중... 브라우저에서 로그인을 완료해 주세요.',
-			'auth.useBrowser' => '브라우저 사용',
-			'common.cancel' => '취소',
-			'common.save' => '저장',
-			'common.close' => '닫기',
-			'common.clear' => '지우기',
-			'common.reset' => '초기화',
-			'common.later' => '나중에',
-			'common.submit' => '보내기',
-			'common.confirm' => '확인',
-			'common.retry' => '재시도',
-			'common.logout' => '로그아웃',
-			'common.unknown' => '알 수 없는',
-			'common.refresh' => '새로고침',
-			'common.yes' => '예',
-			'common.no' => '아니오',
-			'common.delete' => '삭제',
-			'common.shuffle' => '무작위 재생',
-			'common.addTo' => '추가하기...',
-			'common.createNew' => '새로 만들기',
-			'common.remove' => '삭제',
-			'common.paste' => '붙여넣기',
-			'common.connect' => '연결',
-			'common.disconnect' => '연결 해제',
-			'common.play' => '재생',
-			'common.pause' => '일시정지',
-			'common.resume' => '재개',
-			'common.error' => '오류',
-			'common.search' => '검색',
-			'common.home' => '홈',
-			'common.back' => '뒤로',
-			'common.settings' => '설정',
-			'common.mute' => '음소거',
-			'common.ok' => '확인',
-			'common.loading' => '로딩 중...',
-			'common.reconnect' => '다시 연결',
-			'common.exitConfirmTitle' => '앱을 종료하시겠습니까?',
-			'common.exitConfirmMessage' => '정말 종료하시겠습니까?',
-			'common.dontAskAgain' => '다시 묻지 않기',
-			'common.exit' => '종료',
-			'common.viewAll' => '모두 보기',
-			'common.checkingNetwork' => '네트워크 확인 중...',
-			'common.refreshingServers' => '서버 새로고침 중...',
-			'common.loadingServers' => '서버 로딩 중...',
-			'common.connectingToServers' => '서버 연결 중...',
-			'common.startingOfflineMode' => '오프라인 모드 시작 중...',
-			'screens.licenses' => '라이선스',
-			'screens.switchProfile' => '프로필 전환',
-			'screens.subtitleStyling' => '자막 스타일 설정',
+			'auth.signInWithPlex' => 'Plex ê³„ì •ìœ¼ë¡œ ë¡œê·¸ì¸',
+			'auth.showQRCode' => 'QR ì½”ë“œ',
+			'auth.authenticate' => 'ì¸ì¦',
+			'auth.debugEnterToken' => 'ë””ë²„ê¹…ì„ ìœ„í•´ Plex í† í°ì„ ìž…ë ¥í•˜ì„¸ìš”.',
+			'auth.plexTokenLabel' => 'Plex ì¸ì¦ í† í°',
+			'auth.plexTokenHint' => 'Plex.tv í† í°ì„ ìž…ë ¥í•˜ì„¸ìš”',
+			'auth.authenticationTimeout' => 'ì¸ì¦ ì‹œê°„ì´ ì´ˆê³¼ë˜ì—ˆìŠµë‹ˆë‹¤. ë‹¤ì‹œ ì‹œë„í•´ ì£¼ì„¸ìš”.',
+			'auth.scanQRToSignIn' => 'QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ì—¬ ë¡œê·¸ì¸',
+			'auth.waitingForAuth' => 'ì¸ì¦ ëŒ€ê¸° ì¤‘... ë¸Œë¼ìš°ì €ì—ì„œ ë¡œê·¸ì¸ì„ ì™„ë£Œí•´ ì£¼ì„¸ìš”.',
+			'auth.useBrowser' => 'ë¸Œë¼ìš°ì € ì‚¬ìš©',
+			'common.cancel' => 'ì·¨ì†Œ',
+			'common.save' => 'ì €ìž¥',
+			'common.close' => 'ë‹«ê¸°',
+			'common.clear' => 'ì§€ìš°ê¸°',
+			'common.reset' => 'ì´ˆê¸°í™”',
+			'common.later' => 'ë‚˜ì¤‘ì—',
+			'common.submit' => 'ë³´ë‚´ê¸°',
+			'common.confirm' => 'í™•ì¸',
+			'common.retry' => 'ìž¬ì‹œë„',
+			'common.logout' => 'ë¡œê·¸ì•„ì›ƒ',
+			'common.unknown' => 'ì•Œ ìˆ˜ ì—†ëŠ”',
+			'common.refresh' => 'ìƒˆë¡œê³ ì¹¨',
+			'common.yes' => 'ì˜ˆ',
+			'common.no' => 'ì•„ë‹ˆì˜¤',
+			'common.delete' => 'ì‚­ì œ',
+			'common.shuffle' => 'ë¬´ìž‘ìœ„ ìž¬ìƒ',
+			'common.addTo' => 'ì¶”ê°€í•˜ê¸°...',
+			'common.createNew' => 'ìƒˆë¡œ ë§Œë“¤ê¸°',
+			'common.remove' => 'ì‚­ì œ',
+			'common.paste' => 'ë¶™ì—¬ë„£ê¸°',
+			'common.connect' => 'ì—°ê²°',
+			'common.disconnect' => 'ì—°ê²° í•´ì œ',
+			'common.play' => 'ìž¬ìƒ',
+			'common.pause' => 'ì¼ì‹œì •ì§€',
+			'common.resume' => 'ìž¬ê°œ',
+			'common.error' => 'ì˜¤ë¥˜',
+			'common.search' => 'ê²€ìƒ‰',
+			'common.home' => 'í™ˆ',
+			'common.back' => 'ë’¤ë¡œ',
+			'common.settings' => 'ì„¤ì •',
+			'common.mute' => 'ìŒì†Œê±°',
+			'common.ok' => 'í™•ì¸',
+			'common.loading' => 'ë¡œë”© ì¤‘...',
+			'common.reconnect' => 'ë‹¤ì‹œ ì—°ê²°',
+			'common.exitConfirmTitle' => 'ì•±ì„ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'common.exitConfirmMessage' => 'ì •ë§ ì¢…ë£Œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'common.dontAskAgain' => 'ë‹¤ì‹œ ë¬»ì§€ ì•Šê¸°',
+			'common.exit' => 'ì¢…ë£Œ',
+			'common.viewAll' => 'ëª¨ë‘ ë³´ê¸°',
+			'common.checkingNetwork' => 'ë„¤íŠ¸ì›Œí¬ í™•ì¸ ì¤‘...',
+			'common.refreshingServers' => 'ì„œë²„ ìƒˆë¡œê³ ì¹¨ ì¤‘...',
+			'common.loadingServers' => 'ì„œë²„ ë¡œë”© ì¤‘...',
+			'common.connectingToServers' => 'ì„œë²„ ì—°ê²° ì¤‘...',
+			'common.startingOfflineMode' => 'ì˜¤í”„ë¼ì¸ ëª¨ë“œ ì‹œìž‘ ì¤‘...',
+			'screens.licenses' => 'ë¼ì´ì„ ìŠ¤',
+			'screens.switchProfile' => 'í”„ë¡œí•„ ì „í™˜',
+			'screens.subtitleStyling' => 'ìžë§‰ ìŠ¤íƒ€ì¼ ì„¤ì •',
 			'screens.mpvConfig' => 'mpv.conf',
-			'screens.logs' => '로그',
-			'update.available' => '사용 가능한 업데이트',
-			'update.versionAvailable' => ({required Object version}) => '버전 ${version} 출시됨',
-			'update.currentVersion' => ({required Object version}) => '현재 버전: ${version}',
-			'update.skipVersion' => '이 버전 건너뛰기',
-			'update.viewRelease' => '릴리스 정보 보기',
-			'update.latestVersion' => '최신 버전을 사용 중입니다',
-			'update.checkFailed' => '업데이트 확인 실패',
-			'settings.title' => '설정',
-			'settings.language' => '언어',
-			'settings.theme' => '테마',
-			'settings.appearance' => '외관',
-			'settings.videoPlayback' => '비디오 재생',
-			'settings.advanced' => '고급',
-			'settings.episodePosterMode' => '에피소드 포스터 스타일',
-			'settings.seriesPoster' => '시리즈 포스터',
-			'settings.seriesPosterDescription' => '모든 에피소드에 시리즈 포스터 표시',
-			'settings.seasonPoster' => '시즌 포스터',
-			'settings.seasonPosterDescription' => '에피소드에 시즌별 포스터 표시',
-			'settings.episodeThumbnail' => '에피소드 썸네일',
-			'settings.episodeThumbnailDescription' => '16:9 에피소드 스크린샷 썸네일 표시',
-			'settings.showHeroSectionDescription' => '홈 화면에 주요 콘텐츠 캐러셀(슬라이드) 표시',
-			'settings.secondsLabel' => '초',
-			'settings.minutesLabel' => '분',
-			'settings.secondsShort' => '초',
-			'settings.minutesShort' => '분',
-			'settings.durationHint' => ({required Object min, required Object max}) => '기간 입력 (${min}-${max})',
-			'settings.systemTheme' => '시스템 설정',
-			'settings.systemThemeDescription' => '시스템 설정에 따름',
-			'settings.lightTheme' => '라이트 모드',
-			'settings.darkTheme' => '다크 모드',
+			'screens.logs' => 'ë¡œê·¸',
+			'update.available' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì—…ë°ì´íŠ¸',
+			'update.versionAvailable' => ({required Object version}) => 'ë²„ì „ ${version} ì¶œì‹œë¨',
+			'update.currentVersion' => ({required Object version}) => 'í˜„ìž¬ ë²„ì „: ${version}',
+			'update.skipVersion' => 'ì´ ë²„ì „ ê±´ë„ˆë›°ê¸°',
+			'update.viewRelease' => 'ë¦´ë¦¬ìŠ¤ ì •ë³´ ë³´ê¸°',
+			'update.latestVersion' => 'ìµœì‹  ë²„ì „ì„ ì‚¬ìš© ì¤‘ìž…ë‹ˆë‹¤',
+			'update.checkFailed' => 'ì—…ë°ì´íŠ¸ í™•ì¸ ì‹¤íŒ¨',
+			'settings.title' => 'ì„¤ì •',
+			'settings.language' => 'ì–¸ì–´',
+			'settings.theme' => 'í…Œë§ˆ',
+			'settings.appearance' => 'ì™¸ê´€',
+			'settings.videoPlayback' => 'ë¹„ë””ì˜¤ ìž¬ìƒ',
+			'settings.advanced' => 'ê³ ê¸‰',
+			'settings.episodePosterMode' => 'ì—í”¼ì†Œë“œ í¬ìŠ¤í„° ìŠ¤íƒ€ì¼',
+			'settings.seriesPoster' => 'ì‹œë¦¬ì¦ˆ í¬ìŠ¤í„°',
+			'settings.seriesPosterDescription' => 'ëª¨ë“  ì—í”¼ì†Œë“œì— ì‹œë¦¬ì¦ˆ í¬ìŠ¤í„° í‘œì‹œ',
+			'settings.seasonPoster' => 'ì‹œì¦Œ í¬ìŠ¤í„°',
+			'settings.seasonPosterDescription' => 'ì—í”¼ì†Œë“œì— ì‹œì¦Œë³„ í¬ìŠ¤í„° í‘œì‹œ',
+			'settings.episodeThumbnail' => 'ì—í”¼ì†Œë“œ ì¸ë„¤ì¼',
+			'settings.episodeThumbnailDescription' => '16:9 ì—í”¼ì†Œë“œ ìŠ¤í¬ë¦°ìƒ· ì¸ë„¤ì¼ í‘œì‹œ',
+			'settings.showHeroSectionDescription' => 'í™ˆ í™”ë©´ì— ì£¼ìš” ì½˜í…ì¸  ìºëŸ¬ì…€(ìŠ¬ë¼ì´ë“œ) í‘œì‹œ',
+			'settings.secondsLabel' => 'ì´ˆ',
+			'settings.minutesLabel' => 'ë¶„',
+			'settings.secondsShort' => 'ì´ˆ',
+			'settings.minutesShort' => 'ë¶„',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'ê¸°ê°„ ìž…ë ¥ (${min}-${max})',
+			'settings.systemTheme' => 'ì‹œìŠ¤í…œ ì„¤ì •',
+			'settings.systemThemeDescription' => 'ì‹œìŠ¤í…œ ì„¤ì •ì— ë”°ë¦„',
+			'settings.lightTheme' => 'ë¼ì´íŠ¸ ëª¨ë“œ',
+			'settings.darkTheme' => 'ë‹¤í¬ ëª¨ë“œ',
 			'settings.oledTheme' => 'OLED',
-			'settings.oledThemeDescription' => 'OLED 화면을 위한 순수 검정',
-			'settings.libraryDensity' => '라이브러리 표시 밀도',
-			'settings.compact' => '좁게',
-			'settings.compactDescription' => '카드를 작게 표시하여 더 많은 항목을 보여줍니다.',
-			'settings.normal' => '보통',
-			'settings.normalDescription' => '기본 크기',
-			'settings.comfortable' => '넓게',
-			'settings.comfortableDescription' => '카드를 크게 표시하여 더 적은 항목을 보여줍니다.',
-			'settings.viewMode' => '보기 모드',
-			'settings.gridView' => '그리드 보기',
-			'settings.gridViewDescription' => '항목을 그리드 레이아웃으로 표시합니다',
-			'settings.listView' => '목록 보기',
-			'settings.listViewDescription' => '항목을 목록 레이아웃으로 표시합니다',
-			'settings.showHeroSection' => '주요 추천 영역 표시',
-			'settings.useGlobalHubs' => 'Plex 홈 레이아웃 사용',
-			'settings.useGlobalHubsDescription' => '공식 Plex 클라이언트처럼 홈 페이지 허브를 표시합니다. 끄면 라이브러리별 추천이 대신 표시됩니다.',
-			'settings.showServerNameOnHubs' => '허브에 서버 이름 표시',
-			'settings.showServerNameOnHubsDescription' => '허브 제목에 항상 서버 이름을 표시합니다. 끄면 중복된 허브 이름에만 표시됩니다.',
-			'settings.alwaysKeepSidebarOpen' => '사이드바 항상 열어두기',
-			'settings.alwaysKeepSidebarOpenDescription' => '사이드바가 확장된 상태로 유지되고 콘텐츠 영역이 맞춰집니다',
-			'settings.showUnwatchedCount' => '미시청 수 표시',
-			'settings.showUnwatchedCountDescription' => '시리즈 및 시즌에 미시청 에피소드 수 표시',
-			'settings.hideSpoilers' => '미시청 에피소드 스포일러 숨기기',
-			'settings.hideSpoilersDescription' => '아직 시청하지 않은 에피소드의 썸네일을 흐리게 하고 설명을 숨깁니다',
-			'settings.playerBackend' => '플레이어 백엔드',
-			'settings.exoPlayer' => 'ExoPlayer (권장)',
-			'settings.exoPlayerDescription' => '더 나은 하드웨어 지원을 제공하는 Android 네이티브 플레이어',
+			'settings.oledThemeDescription' => 'OLED í™”ë©´ì„ ìœ„í•œ ìˆœìˆ˜ ê²€ì •',
+			'settings.libraryDensity' => 'ë¼ì´ë¸ŒëŸ¬ë¦¬ í‘œì‹œ ë°€ë„',
+			'settings.compact' => 'ì¢ê²Œ',
+			'settings.compactDescription' => 'ì¹´ë“œë¥¼ ìž‘ê²Œ í‘œì‹œí•˜ì—¬ ë” ë§Žì€ í•­ëª©ì„ ë³´ì—¬ì¤ë‹ˆë‹¤.',
+			'settings.normal' => 'ë³´í†µ',
+			'settings.normalDescription' => 'ê¸°ë³¸ í¬ê¸°',
+			'settings.comfortable' => 'ë„“ê²Œ',
+			'settings.comfortableDescription' => 'ì¹´ë“œë¥¼ í¬ê²Œ í‘œì‹œí•˜ì—¬ ë” ì ì€ í•­ëª©ì„ ë³´ì—¬ì¤ë‹ˆë‹¤.',
+			'settings.viewMode' => 'ë³´ê¸° ëª¨ë“œ',
+			'settings.gridView' => 'ê·¸ë¦¬ë“œ ë³´ê¸°',
+			'settings.gridViewDescription' => 'í•­ëª©ì„ ê·¸ë¦¬ë“œ ë ˆì´ì•„ì›ƒìœ¼ë¡œ í‘œì‹œí•©ë‹ˆë‹¤',
+			'settings.listView' => 'ëª©ë¡ ë³´ê¸°',
+			'settings.listViewDescription' => 'í•­ëª©ì„ ëª©ë¡ ë ˆì´ì•„ì›ƒìœ¼ë¡œ í‘œì‹œí•©ë‹ˆë‹¤',
+			'settings.showHeroSection' => 'ì£¼ìš” ì¶”ì²œ ì˜ì—­ í‘œì‹œ',
+			'settings.useGlobalHubs' => 'Plex í™ˆ ë ˆì´ì•„ì›ƒ ì‚¬ìš©',
+			'settings.useGlobalHubsDescription' => 'ê³µì‹ Plex í´ë¼ì´ì–¸íŠ¸ì²˜ëŸ¼ í™ˆ íŽ˜ì´ì§€ í—ˆë¸Œë¥¼ í‘œì‹œí•©ë‹ˆë‹¤. ë„ë©´ ë¼ì´ë¸ŒëŸ¬ë¦¬ë³„ ì¶”ì²œì´ ëŒ€ì‹  í‘œì‹œë©ë‹ˆë‹¤.',
+			'settings.showServerNameOnHubs' => 'í—ˆë¸Œì— ì„œë²„ ì´ë¦„ í‘œì‹œ',
+			'settings.showServerNameOnHubsDescription' => 'í—ˆë¸Œ ì œëª©ì— í•­ìƒ ì„œë²„ ì´ë¦„ì„ í‘œì‹œí•©ë‹ˆë‹¤. ë„ë©´ ì¤‘ë³µëœ í—ˆë¸Œ ì´ë¦„ì—ë§Œ í‘œì‹œë©ë‹ˆë‹¤.',
+			'settings.alwaysKeepSidebarOpen' => 'ì‚¬ì´ë“œë°” í•­ìƒ ì—´ì–´ë‘ê¸°',
+			'settings.alwaysKeepSidebarOpenDescription' => 'ì‚¬ì´ë“œë°”ê°€ í™•ìž¥ëœ ìƒíƒœë¡œ ìœ ì§€ë˜ê³  ì½˜í…ì¸  ì˜ì—­ì´ ë§žì¶°ì§‘ë‹ˆë‹¤',
+			'settings.showUnwatchedCount' => 'ë¯¸ì‹œì²­ ìˆ˜ í‘œì‹œ',
+			'settings.showUnwatchedCountDescription' => 'ì‹œë¦¬ì¦ˆ ë° ì‹œì¦Œì— ë¯¸ì‹œì²­ ì—í”¼ì†Œë“œ ìˆ˜ í‘œì‹œ',
+			'settings.hideSpoilers' => 'ë¯¸ì‹œì²­ ì—í”¼ì†Œë“œ ìŠ¤í¬ì¼ëŸ¬ ìˆ¨ê¸°ê¸°',
+			'settings.hideSpoilersDescription' => 'ì•„ì§ ì‹œì²­í•˜ì§€ ì•Šì€ ì—í”¼ì†Œë“œì˜ ì¸ë„¤ì¼ì„ íë¦¬ê²Œ í•˜ê³  ì„¤ëª…ì„ ìˆ¨ê¹ë‹ˆë‹¤',
+			'settings.playerBackend' => 'í”Œë ˆì´ì–´ ë°±ì—”ë“œ',
+			'settings.exoPlayer' => 'ExoPlayer (ê¶Œìž¥)',
+			'settings.exoPlayerDescription' => 'ë” ë‚˜ì€ í•˜ë“œì›¨ì–´ ì§€ì›ì„ ì œê³µí•˜ëŠ” Android ë„¤ì´í‹°ë¸Œ í”Œë ˆì´ì–´',
 			'settings.mpv' => 'mpv',
-			'settings.mpvDescription' => '더 많은 기능과 ASS 자막을 지원하는 고급 플레이어',
-			'settings.hardwareDecoding' => '하드웨어 디코딩',
-			'settings.hardwareDecodingDescription' => '가능한 경우 하드웨어 가속을 사용합니다',
-			'settings.bufferSize' => '버퍼 크기',
+			'settings.mpvDescription' => 'ë” ë§Žì€ ê¸°ëŠ¥ê³¼ ASS ìžë§‰ì„ ì§€ì›í•˜ëŠ” ê³ ê¸‰ í”Œë ˆì´ì–´',
+			'settings.hardwareDecoding' => 'í•˜ë“œì›¨ì–´ ë””ì½”ë”©',
+			'settings.hardwareDecodingDescription' => 'ê°€ëŠ¥í•œ ê²½ìš° í•˜ë“œì›¨ì–´ ê°€ì†ì„ ì‚¬ìš©í•©ë‹ˆë‹¤',
+			'settings.bufferSize' => 'ë²„í¼ í¬ê¸°',
 			'settings.bufferSizeMB' => ({required Object size}) => '${size}MB',
-			'settings.bufferSizeAuto' => '자동 (권장)',
-			'settings.bufferSizeWarning' => ({required Object heap, required Object size}) => '기기 메모리가 ${heap}MB입니다. ${size}MB 버퍼는 재생 문제를 일으킬 수 있습니다.',
-			'settings.subtitleStyling' => '자막 스타일',
-			'settings.subtitleStylingDescription' => '자막의 외형을 사용자 설정',
-			'settings.smallSkipDuration' => '짧은 건너뛰기 시간',
-			'settings.largeSkipDuration' => '긴 건너뛰기 시간',
-			'settings.secondsUnit' => ({required Object seconds}) => '${seconds}초',
-			'settings.defaultSleepTimer' => '기본 취침 타이머',
-			'settings.minutesUnit' => ({required Object minutes}) => '${minutes}분',
-			'settings.rememberTrackSelections' => '에피소드/영화별 트랙 선택 기억',
-			'settings.rememberTrackSelectionsDescription' => '재생 중 트랙을 변경할 때 오디오 및 자막 언어 설정을 자동으로 저장합니다',
-			'settings.clickVideoTogglesPlayback' => '비디오를 클릭하여 재생/일시정지를 전환하세요.',
-			'settings.clickVideoTogglesPlaybackDescription' => '이 옵션이 활성화되어 있으면 비디오 플레이어를 클릭할 때 재생 또는 일시정지가 됩니다. 그렇지 않으면 클릭 시 재생 컨트롤이 표시되거나 숨겨집니다.',
-			'settings.videoPlayerControls' => '비디오 플레이어 컨트롤',
-			'settings.keyboardShortcuts' => '키보드 단축키',
-			'settings.keyboardShortcutsDescription' => '사용자 정의 키보드 단축키',
-			'settings.videoPlayerNavigation' => '비디오 플레이어 탐색',
-			'settings.videoPlayerNavigationDescription' => '방향 키를 사용하여 비디오 플레이어 컨트롤 탐색',
-			'settings.crashReporting' => '충돌 보고',
-			'settings.crashReportingDescription' => '앱 개선을 위해 충돌 보고서 전송',
-			'settings.debugLogging' => '디버그 로깅',
-			'settings.debugLoggingDescription' => '문제 해결을 위해 상세 로깅 활성화',
-			'settings.viewLogs' => '로그 보기',
-			'settings.viewLogsDescription' => '애플리케이션 로그 확인',
-			'settings.clearCache' => '캐시 삭제',
-			'settings.clearCacheDescription' => '모든 캐시된 이미지와 데이터를 지웁니다. 캐시를 지우면 애플리케이션 콘텐츠 로딩 속도가 느려질 수 있습니다.',
-			'settings.clearCacheSuccess' => '캐시 삭제 성공',
-			'settings.resetSettings' => '설정 재설정',
-			'settings.resetSettingsDescription' => '모든 설정을 기본값으로 재설정합니다. 이 작업은 되돌릴 수 없습니다.',
-			'settings.resetSettingsSuccess' => '설정 재설정 성공',
-			'settings.shortcutsReset' => '단축키가 기본값으로 재설정되었습니다',
-			'settings.about' => '정보',
-			'settings.aboutDescription' => '응용 프로그램 정보 및 라이선스',
-			'settings.updates' => '업데이트',
-			'settings.updateAvailable' => '사용 가능한 업데이트 있음',
-			'settings.checkForUpdates' => '업데이트 확인',
-			'settings.validationErrorEnterNumber' => '유효한 숫자를 입력하세요',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => '기간은 ${min}과 ${max} ${unit} 사이여야 합니다',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => '단축키가 이미 ${action}에 할당 되었습니다',
-			'settings.shortcutUpdated' => ({required Object action}) => '단축키가 ${action}에 대해 업데이트 되었습니다',
-			'settings.autoSkip' => '자동 건너뛰기',
-			'settings.autoSkipIntro' => '자동으로 오프닝 건너뛰기',
-			'settings.autoSkipIntroDescription' => '몇 초 후 오프닝을 자동으로 건너뛰기',
-			'settings.autoSkipCredits' => '자동으로 엔딩 건너뛰기',
-			'settings.autoSkipCreditsDescription' => '엔딩 크레딧 자동 건너뛰기 후 다음 에피소드 재생',
-			'settings.autoSkipDelay' => '자동 건너뛰기 지연',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => '자동 건너뛰기 전 ${seconds} 초 대기',
-			'settings.downloads' => '다운로드',
-			'settings.downloadLocationDescription' => '다운로드 콘텐츠 저장 위치 선택',
-			'settings.downloadLocationDefault' => '기본값 (앱 저장소)',
-			'settings.downloadLocationCustom' => '사용자 지정 위치',
-			'settings.selectFolder' => '폴더 선택',
-			'settings.resetToDefault' => '기본값으로 재설정',
-			'settings.currentPath' => ({required Object path}) => '현재: ${path}',
-			'settings.downloadLocationChanged' => '다운로드 위치가 변경 되었습니다',
-			'settings.downloadLocationReset' => '다운로드 위치가 기본값으로 재설정 되었습니다',
-			'settings.downloadLocationInvalid' => '선택한 폴더에 쓰기 권한이 없습니다',
-			'settings.downloadLocationSelectError' => '폴더 선택 실패',
-			'settings.downloadOnWifiOnly' => 'WiFi 연결 시에만 다운로드',
-			'settings.downloadOnWifiOnlyDescription' => '셀룰러 데이터 사용 시 다운로드 불가',
-			'settings.cellularDownloadBlocked' => '셀룰러 데이터에서 다운로드가 차단 되었습니다. WiFi에 연결하거나 설정을 변경하세요.',
-			'settings.maxVolume' => '최대 볼륨',
-			'settings.maxVolumeDescription' => '조용한 미디어를 위해 100% 이상의 볼륨 허용',
+			'settings.bufferSizeAuto' => 'ìžë™ (ê¶Œìž¥)',
+			'settings.bufferSizeWarning' => ({required Object heap, required Object size}) => 'ê¸°ê¸° ë©”ëª¨ë¦¬ê°€ ${heap}MBìž…ë‹ˆë‹¤. ${size}MB ë²„í¼ëŠ” ìž¬ìƒ ë¬¸ì œë¥¼ ì¼ìœ¼í‚¬ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.',
+			'settings.subtitleStyling' => 'ìžë§‰ ìŠ¤íƒ€ì¼',
+			'settings.subtitleStylingDescription' => 'ìžë§‰ì˜ ì™¸í˜•ì„ ì‚¬ìš©ìž ì„¤ì •',
+			'settings.smallSkipDuration' => 'ì§§ì€ ê±´ë„ˆë›°ê¸° ì‹œê°„',
+			'settings.largeSkipDuration' => 'ê¸´ ê±´ë„ˆë›°ê¸° ì‹œê°„',
+			'settings.secondsUnit' => ({required Object seconds}) => '${seconds}ì´ˆ',
+			'settings.defaultSleepTimer' => 'ê¸°ë³¸ ì·¨ì¹¨ íƒ€ì´ë¨¸',
+			'settings.minutesUnit' => ({required Object minutes}) => '${minutes}ë¶„',
+			'settings.rememberTrackSelections' => 'ì—í”¼ì†Œë“œ/ì˜í™”ë³„ íŠ¸ëž™ ì„ íƒ ê¸°ì–µ',
+			'settings.rememberTrackSelectionsDescription' => 'ìž¬ìƒ ì¤‘ íŠ¸ëž™ì„ ë³€ê²½í•  ë•Œ ì˜¤ë””ì˜¤ ë° ìžë§‰ ì–¸ì–´ ì„¤ì •ì„ ìžë™ìœ¼ë¡œ ì €ìž¥í•©ë‹ˆë‹¤',
+			'settings.clickVideoTogglesPlayback' => 'ë¹„ë””ì˜¤ë¥¼ í´ë¦­í•˜ì—¬ ìž¬ìƒ/ì¼ì‹œì •ì§€ë¥¼ ì „í™˜í•˜ì„¸ìš”.',
+			'settings.clickVideoTogglesPlaybackDescription' => 'ì´ ì˜µì…˜ì´ í™œì„±í™”ë˜ì–´ ìžˆìœ¼ë©´ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ë¥¼ í´ë¦­í•  ë•Œ ìž¬ìƒ ë˜ëŠ” ì¼ì‹œì •ì§€ê°€ ë©ë‹ˆë‹¤. ê·¸ë ‡ì§€ ì•Šìœ¼ë©´ í´ë¦­ ì‹œ ìž¬ìƒ ì»¨íŠ¸ë¡¤ì´ í‘œì‹œë˜ê±°ë‚˜ ìˆ¨ê²¨ì§‘ë‹ˆë‹¤.',
+			'settings.videoPlayerControls' => 'ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì»¨íŠ¸ë¡¤',
+			'settings.keyboardShortcuts' => 'í‚¤ë³´ë“œ ë‹¨ì¶•í‚¤',
+			'settings.keyboardShortcutsDescription' => 'ì‚¬ìš©ìž ì •ì˜ í‚¤ë³´ë“œ ë‹¨ì¶•í‚¤',
+			'settings.videoPlayerNavigation' => 'ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ íƒìƒ‰',
+			'settings.videoPlayerNavigationDescription' => 'ë°©í–¥ í‚¤ë¥¼ ì‚¬ìš©í•˜ì—¬ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì»¨íŠ¸ë¡¤ íƒìƒ‰',
+			'settings.crashReporting' => 'ì¶©ëŒ ë³´ê³ ',
+			'settings.crashReportingDescription' => 'ì•± ê°œì„ ì„ ìœ„í•´ ì¶©ëŒ ë³´ê³ ì„œ ì „ì†¡',
+			'settings.debugLogging' => 'ë””ë²„ê·¸ ë¡œê¹…',
+			'settings.debugLoggingDescription' => 'ë¬¸ì œ í•´ê²°ì„ ìœ„í•´ ìƒì„¸ ë¡œê¹… í™œì„±í™”',
+			'settings.viewLogs' => 'ë¡œê·¸ ë³´ê¸°',
+			'settings.viewLogsDescription' => 'ì• í”Œë¦¬ì¼€ì´ì…˜ ë¡œê·¸ í™•ì¸',
+			'settings.clearCache' => 'ìºì‹œ ì‚­ì œ',
+			'settings.clearCacheDescription' => 'ëª¨ë“  ìºì‹œëœ ì´ë¯¸ì§€ì™€ ë°ì´í„°ë¥¼ ì§€ì›ë‹ˆë‹¤. ìºì‹œë¥¼ ì§€ìš°ë©´ ì• í”Œë¦¬ì¼€ì´ì…˜ ì½˜í…ì¸  ë¡œë”© ì†ë„ê°€ ëŠë ¤ì§ˆ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.',
+			'settings.clearCacheSuccess' => 'ìºì‹œ ì‚­ì œ ì„±ê³µ',
+			'settings.resetSettings' => 'ì„¤ì • ìž¬ì„¤ì •',
+			'settings.resetSettingsDescription' => 'ëª¨ë“  ì„¤ì •ì„ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •í•©ë‹ˆë‹¤. ì´ ìž‘ì—…ì€ ë˜ëŒë¦´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.',
+			'settings.resetSettingsSuccess' => 'ì„¤ì • ìž¬ì„¤ì • ì„±ê³µ',
+			'settings.shortcutsReset' => 'ë‹¨ì¶•í‚¤ê°€ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'settings.about' => 'ì •ë³´',
+			'settings.aboutDescription' => 'ì‘ìš© í”„ë¡œê·¸ëž¨ ì •ë³´ ë° ë¼ì´ì„ ìŠ¤',
+			'settings.updates' => 'ì—…ë°ì´íŠ¸',
+			'settings.updateAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì—…ë°ì´íŠ¸ ìžˆìŒ',
+			'settings.checkForUpdates' => 'ì—…ë°ì´íŠ¸ í™•ì¸',
+			'settings.validationErrorEnterNumber' => 'ìœ íš¨í•œ ìˆ«ìžë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'ê¸°ê°„ì€ ${min}ê³¼ ${max} ${unit} ì‚¬ì´ì—¬ì•¼ í•©ë‹ˆë‹¤',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'ë‹¨ì¶•í‚¤ê°€ ì´ë¯¸ ${action}ì— í• ë‹¹ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'settings.shortcutUpdated' => ({required Object action}) => 'ë‹¨ì¶•í‚¤ê°€ ${action}ì— ëŒ€í•´ ì—…ë°ì´íŠ¸ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'settings.autoSkip' => 'ìžë™ ê±´ë„ˆë›°ê¸°',
+			'settings.autoSkipIntro' => 'ìžë™ìœ¼ë¡œ ì˜¤í”„ë‹ ê±´ë„ˆë›°ê¸°',
+			'settings.autoSkipIntroDescription' => 'ëª‡ ì´ˆ í›„ ì˜¤í”„ë‹ì„ ìžë™ìœ¼ë¡œ ê±´ë„ˆë›°ê¸°',
+			'settings.autoSkipCredits' => 'ìžë™ìœ¼ë¡œ ì—”ë”© ê±´ë„ˆë›°ê¸°',
+			'settings.autoSkipCreditsDescription' => 'ì—”ë”© í¬ë ˆë”§ ìžë™ ê±´ë„ˆë›°ê¸° í›„ ë‹¤ìŒ ì—í”¼ì†Œë“œ ìž¬ìƒ',
+			'settings.autoSkipDelay' => 'ìžë™ ê±´ë„ˆë›°ê¸° ì§€ì—°',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'ìžë™ ê±´ë„ˆë›°ê¸° ì „ ${seconds} ì´ˆ ëŒ€ê¸°',
+			'settings.downloads' => 'ë‹¤ìš´ë¡œë“œ',
+			'settings.downloadLocationDescription' => 'ë‹¤ìš´ë¡œë“œ ì½˜í…ì¸  ì €ìž¥ ìœ„ì¹˜ ì„ íƒ',
+			'settings.downloadLocationDefault' => 'ê¸°ë³¸ê°’ (ì•± ì €ìž¥ì†Œ)',
+			'settings.downloadLocationCustom' => 'ì‚¬ìš©ìž ì§€ì • ìœ„ì¹˜',
+			'settings.selectFolder' => 'í´ë” ì„ íƒ',
+			'settings.resetToDefault' => 'ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì •',
+			'settings.currentPath' => ({required Object path}) => 'í˜„ìž¬: ${path}',
+			'settings.downloadLocationChanged' => 'ë‹¤ìš´ë¡œë“œ ìœ„ì¹˜ê°€ ë³€ê²½ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'settings.downloadLocationReset' => 'ë‹¤ìš´ë¡œë“œ ìœ„ì¹˜ê°€ ê¸°ë³¸ê°’ìœ¼ë¡œ ìž¬ì„¤ì • ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'settings.downloadLocationInvalid' => 'ì„ íƒí•œ í´ë”ì— ì“°ê¸° ê¶Œí•œì´ ì—†ìŠµë‹ˆë‹¤',
+			'settings.downloadLocationSelectError' => 'í´ë” ì„ íƒ ì‹¤íŒ¨',
+			'settings.downloadOnWifiOnly' => 'WiFi ì—°ê²° ì‹œì—ë§Œ ë‹¤ìš´ë¡œë“œ',
+			'settings.downloadOnWifiOnlyDescription' => 'ì…€ë£°ëŸ¬ ë°ì´í„° ì‚¬ìš© ì‹œ ë‹¤ìš´ë¡œë“œ ë¶ˆê°€',
+			'settings.cellularDownloadBlocked' => 'ì…€ë£°ëŸ¬ ë°ì´í„°ì—ì„œ ë‹¤ìš´ë¡œë“œê°€ ì°¨ë‹¨ ë˜ì—ˆìŠµë‹ˆë‹¤. WiFiì— ì—°ê²°í•˜ê±°ë‚˜ ì„¤ì •ì„ ë³€ê²½í•˜ì„¸ìš”.',
+			'settings.maxVolume' => 'ìµœëŒ€ ë³¼ë¥¨',
+			'settings.maxVolumeDescription' => 'ì¡°ìš©í•œ ë¯¸ë””ì–´ë¥¼ ìœ„í•´ 100% ì´ìƒì˜ ë³¼ë¥¨ í—ˆìš©',
 			'settings.maxVolumePercent' => ({required Object percent}) => '${percent}%',
 			'settings.discordRichPresence' => 'Discord Rich Presence',
-			'settings.discordRichPresenceDescription' => 'Discord에서 시청 중인 콘텐츠 표시',
-			'settings.autoPip' => '자동 PIP 모드',
-			'settings.autoPipDescription' => '재생 중 앱을 나갈 때 자동으로 PIP 모드로 전환',
-			'settings.matchContentFrameRate' => '콘텐츠 프레임 레이트 맞춤',
-			'settings.matchContentFrameRateDescription' => '비디오 콘텐츠에 맞게 디스플레이 주사율을 조정하여 떨림을 줄이고 배터리를 절약합니다',
+			'settings.discordRichPresenceDescription' => 'Discordì—ì„œ ì‹œì²­ ì¤‘ì¸ ì½˜í…ì¸  í‘œì‹œ',
+			'settings.autoPip' => 'ìžë™ PIP ëª¨ë“œ',
+			'settings.autoPipDescription' => 'ìž¬ìƒ ì¤‘ ì•±ì„ ë‚˜ê°ˆ ë•Œ ìžë™ìœ¼ë¡œ PIP ëª¨ë“œë¡œ ì „í™˜',
+			'settings.matchContentFrameRate' => 'ì½˜í…ì¸  í”„ë ˆìž„ ë ˆì´íŠ¸ ë§žì¶¤',
+			'settings.matchContentFrameRateDescription' => 'ë¹„ë””ì˜¤ ì½˜í…ì¸ ì— ë§žê²Œ ë””ìŠ¤í”Œë ˆì´ ì£¼ì‚¬ìœ¨ì„ ì¡°ì •í•˜ì—¬ ë–¨ë¦¼ì„ ì¤„ì´ê³  ë°°í„°ë¦¬ë¥¼ ì ˆì•½í•©ë‹ˆë‹¤',
 			'settings.tunneledPlayback' => 'Tunneled Playback',
 			'settings.tunneledPlaybackDescription' => 'Use hardware-accelerated video tunneling. Disable if you see a black screen with audio on HDR content',
-			'settings.requireProfileSelectionOnOpen' => '앱 실행 시 프로필 선택',
-			'settings.requireProfileSelectionOnOpenDescription' => '앱을 열 때마다 프로필 선택 화면을 표시합니다',
-			'settings.confirmExitOnBack' => '종료 전 확인',
-			'settings.confirmExitOnBackDescription' => '뒤로 버튼을 눌러 앱을 종료할 때 확인 대화상자를 표시합니다',
-			'settings.showNavBarLabels' => '내비게이션 바 라벨 표시',
-			'settings.showNavBarLabelsDescription' => '내비게이션 바 아이콘 아래에 텍스트 라벨을 표시합니다',
-			'search.hint' => '영화, 시리즈, 음악 등을 검색하세요...',
-			'search.tryDifferentTerm' => '다른 검색어를 시도해 보세요',
-			'search.searchYourMedia' => '미디어 검색',
-			'search.enterTitleActorOrKeyword' => '제목, 배우 또는 키워드를 입력하세요',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName}에 대한 단축키 설정',
-			'hotkeys.clearShortcut' => '단축키 삭제',
-			'hotkeys.actions.playPause' => '재생/일시정지',
-			'hotkeys.actions.volumeUp' => '볼륨 높이기',
-			'hotkeys.actions.volumeDown' => '볼륨 낮추기',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => '앞으로 이동 (${seconds}초)',
-			'hotkeys.actions.seekBackward' => ({required Object seconds}) => '뒤로 이동 (${seconds}초)',
-			'hotkeys.actions.fullscreenToggle' => '전체 화면 전환',
-			'hotkeys.actions.muteToggle' => '음소거 전환',
-			'hotkeys.actions.subtitleToggle' => '자막 전환',
-			'hotkeys.actions.audioTrackNext' => '다음 오디오 트랙',
-			'hotkeys.actions.subtitleTrackNext' => '다음 자막 트랙',
-			'hotkeys.actions.chapterNext' => '다음 챕터',
-			'hotkeys.actions.chapterPrevious' => '이전 챕터',
-			'hotkeys.actions.speedIncrease' => '속도 높이기',
-			'hotkeys.actions.speedDecrease' => '속도 낮추기',
-			'hotkeys.actions.speedReset' => '속도 초기화',
-			'hotkeys.actions.subSeekNext' => '다음 자막으로 이동',
-			'hotkeys.actions.subSeekPrev' => '이전 자막으로 이동',
-			'hotkeys.actions.shaderToggle' => '셰이더 전환',
-			'hotkeys.actions.skipMarker' => '인트로/크레딧 건너뛰기',
-			'pinEntry.enterPin' => 'PIN 입력',
-			'pinEntry.showPin' => 'PIN 표시',
-			'pinEntry.hidePin' => 'PIN 숨기기',
-			'fileInfo.title' => '파일 정보',
-			'fileInfo.video' => '비디오',
-			'fileInfo.audio' => '오디오',
-			'fileInfo.file' => '파일',
-			'fileInfo.advanced' => '고급',
-			'fileInfo.codec' => '코덱',
-			'fileInfo.resolution' => '해상도',
-			'fileInfo.bitrate' => '비트레이트',
-			'fileInfo.frameRate' => '프레임 속도',
-			'fileInfo.aspectRatio' => '종횡비',
-			'fileInfo.profile' => '프로파일',
-			'fileInfo.bitDepth' => '비트 심도',
-			'fileInfo.colorSpace' => '색 공간',
-			'fileInfo.colorRange' => '색 범위',
-			'fileInfo.colorPrimaries' => '색상 원색',
-			'fileInfo.chromaSubsampling' => '채도 서브샘플링',
-			'fileInfo.channels' => '채널',
-			'fileInfo.path' => '경로',
-			'fileInfo.size' => '크기',
-			'fileInfo.container' => '컨테이너',
-			'fileInfo.duration' => '재생 시간',
-			'fileInfo.optimizedForStreaming' => '스트리밍 최적화',
-			'fileInfo.has64bitOffsets' => '64비트 오프셋',
-			'mediaMenu.markAsWatched' => '시청 완료로 표시',
-			'mediaMenu.markAsUnwatched' => '시청 안 함으로 표시',
-			'mediaMenu.removeFromContinueWatching' => '계속 보기에서 제거',
-			'mediaMenu.goToSeries' => '시리즈로 이동',
-			'mediaMenu.goToSeason' => '시즌으로 이동',
-			'mediaMenu.shufflePlay' => '무작위 재생',
-			'mediaMenu.fileInfo' => '파일 정보',
-			'mediaMenu.deleteFromServer' => '서버에서 삭제',
-			'mediaMenu.confirmDelete' => '이 미디어와 파일이 서버에서 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.',
-			'mediaMenu.deleteMultipleWarning' => '모든 에피소드와 파일이 포함됩니다.',
-			'mediaMenu.mediaDeletedSuccessfully' => '미디어 항목이 성공적으로 삭제되었습니다',
-			'mediaMenu.mediaFailedToDelete' => '미디어 항목 삭제 실패',
-			'mediaMenu.rate' => '평가',
-			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, 영화',
-			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV 프로그램',
+			'settings.requireProfileSelectionOnOpen' => 'ì•± ì‹¤í–‰ ì‹œ í”„ë¡œí•„ ì„ íƒ',
+			'settings.requireProfileSelectionOnOpenDescription' => 'ì•±ì„ ì—´ ë•Œë§ˆë‹¤ í”„ë¡œí•„ ì„ íƒ í™”ë©´ì„ í‘œì‹œí•©ë‹ˆë‹¤',
+			'settings.confirmExitOnBack' => 'ì¢…ë£Œ ì „ í™•ì¸',
+			'settings.confirmExitOnBackDescription' => 'ë’¤ë¡œ ë²„íŠ¼ì„ ëˆŒëŸ¬ ì•±ì„ ì¢…ë£Œí•  ë•Œ í™•ì¸ ëŒ€í™”ìƒìžë¥¼ í‘œì‹œí•©ë‹ˆë‹¤',
+			'settings.showNavBarLabels' => 'ë‚´ë¹„ê²Œì´ì…˜ ë°” ë¼ë²¨ í‘œì‹œ',
+			'settings.showNavBarLabelsDescription' => 'ë‚´ë¹„ê²Œì´ì…˜ ë°” ì•„ì´ì½˜ ì•„ëž˜ì— í…ìŠ¤íŠ¸ ë¼ë²¨ì„ í‘œì‹œí•©ë‹ˆë‹¤',
+			'search.hint' => 'ì˜í™”, ì‹œë¦¬ì¦ˆ, ìŒì•… ë“±ì„ ê²€ìƒ‰í•˜ì„¸ìš”...',
+			'search.tryDifferentTerm' => 'ë‹¤ë¥¸ ê²€ìƒ‰ì–´ë¥¼ ì‹œë„í•´ ë³´ì„¸ìš”',
+			'search.searchYourMedia' => 'ë¯¸ë””ì–´ ê²€ìƒ‰',
+			'search.enterTitleActorOrKeyword' => 'ì œëª©, ë°°ìš° ë˜ëŠ” í‚¤ì›Œë“œë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => '${actionName}ì— ëŒ€í•œ ë‹¨ì¶•í‚¤ ì„¤ì •',
+			'hotkeys.clearShortcut' => 'ë‹¨ì¶•í‚¤ ì‚­ì œ',
+			'hotkeys.actions.playPause' => 'ìž¬ìƒ/ì¼ì‹œì •ì§€',
+			'hotkeys.actions.volumeUp' => 'ë³¼ë¥¨ ë†’ì´ê¸°',
+			'hotkeys.actions.volumeDown' => 'ë³¼ë¥¨ ë‚®ì¶”ê¸°',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'ì•žìœ¼ë¡œ ì´ë™ (${seconds}ì´ˆ)',
+			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'ë’¤ë¡œ ì´ë™ (${seconds}ì´ˆ)',
+			'hotkeys.actions.fullscreenToggle' => 'ì „ì²´ í™”ë©´ ì „í™˜',
+			'hotkeys.actions.muteToggle' => 'ìŒì†Œê±° ì „í™˜',
+			'hotkeys.actions.subtitleToggle' => 'ìžë§‰ ì „í™˜',
+			'hotkeys.actions.audioTrackNext' => 'ë‹¤ìŒ ì˜¤ë””ì˜¤ íŠ¸ëž™',
+			'hotkeys.actions.subtitleTrackNext' => 'ë‹¤ìŒ ìžë§‰ íŠ¸ëž™',
+			'hotkeys.actions.chapterNext' => 'ë‹¤ìŒ ì±•í„°',
+			'hotkeys.actions.chapterPrevious' => 'ì´ì „ ì±•í„°',
+			'hotkeys.actions.speedIncrease' => 'ì†ë„ ë†’ì´ê¸°',
+			'hotkeys.actions.speedDecrease' => 'ì†ë„ ë‚®ì¶”ê¸°',
+			'hotkeys.actions.speedReset' => 'ì†ë„ ì´ˆê¸°í™”',
+			'hotkeys.actions.subSeekNext' => 'ë‹¤ìŒ ìžë§‰ìœ¼ë¡œ ì´ë™',
+			'hotkeys.actions.subSeekPrev' => 'ì´ì „ ìžë§‰ìœ¼ë¡œ ì´ë™',
+			'hotkeys.actions.shaderToggle' => 'ì…°ì´ë” ì „í™˜',
+			'hotkeys.actions.skipMarker' => 'ì¸íŠ¸ë¡œ/í¬ë ˆë”§ ê±´ë„ˆë›°ê¸°',
+			'pinEntry.enterPin' => 'PIN ìž…ë ¥',
+			'pinEntry.showPin' => 'PIN í‘œì‹œ',
+			'pinEntry.hidePin' => 'PIN ìˆ¨ê¸°ê¸°',
+			'fileInfo.title' => 'íŒŒì¼ ì •ë³´',
+			'fileInfo.video' => 'ë¹„ë””ì˜¤',
+			'fileInfo.audio' => 'ì˜¤ë””ì˜¤',
+			'fileInfo.file' => 'íŒŒì¼',
+			'fileInfo.advanced' => 'ê³ ê¸‰',
+			'fileInfo.codec' => 'ì½”ë±',
+			'fileInfo.resolution' => 'í•´ìƒë„',
+			'fileInfo.bitrate' => 'ë¹„íŠ¸ë ˆì´íŠ¸',
+			'fileInfo.frameRate' => 'í”„ë ˆìž„ ì†ë„',
+			'fileInfo.aspectRatio' => 'ì¢…íš¡ë¹„',
+			'fileInfo.profile' => 'í”„ë¡œíŒŒì¼',
+			'fileInfo.bitDepth' => 'ë¹„íŠ¸ ì‹¬ë„',
+			'fileInfo.colorSpace' => 'ìƒ‰ ê³µê°„',
+			'fileInfo.colorRange' => 'ìƒ‰ ë²”ìœ„',
+			'fileInfo.colorPrimaries' => 'ìƒ‰ìƒ ì›ìƒ‰',
+			'fileInfo.chromaSubsampling' => 'ì±„ë„ ì„œë¸Œìƒ˜í”Œë§',
+			'fileInfo.channels' => 'ì±„ë„',
+			'fileInfo.path' => 'ê²½ë¡œ',
+			'fileInfo.size' => 'í¬ê¸°',
+			'fileInfo.container' => 'ì»¨í…Œì´ë„ˆ',
+			'fileInfo.duration' => 'ìž¬ìƒ ì‹œê°„',
+			'fileInfo.optimizedForStreaming' => 'ìŠ¤íŠ¸ë¦¬ë° ìµœì í™”',
+			'fileInfo.has64bitOffsets' => '64ë¹„íŠ¸ ì˜¤í”„ì…‹',
+			'mediaMenu.markAsWatched' => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œ',
+			'mediaMenu.markAsUnwatched' => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œ',
+			'mediaMenu.removeFromContinueWatching' => 'ê³„ì† ë³´ê¸°ì—ì„œ ì œê±°',
+			'mediaMenu.goToSeries' => 'ì‹œë¦¬ì¦ˆë¡œ ì´ë™',
+			'mediaMenu.goToSeason' => 'ì‹œì¦Œìœ¼ë¡œ ì´ë™',
+			'mediaMenu.shufflePlay' => 'ë¬´ìž‘ìœ„ ìž¬ìƒ',
+			'mediaMenu.fileInfo' => 'íŒŒì¼ ì •ë³´',
+			'mediaMenu.deleteFromServer' => 'ì„œë²„ì—ì„œ ì‚­ì œ',
+			'mediaMenu.confirmDelete' => 'ì´ ë¯¸ë””ì–´ì™€ íŒŒì¼ì´ ì„œë²„ì—ì„œ ì˜êµ¬ì ìœ¼ë¡œ ì‚­ì œë©ë‹ˆë‹¤. ì´ ìž‘ì—…ì€ ì·¨ì†Œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤.',
+			'mediaMenu.deleteMultipleWarning' => 'ëª¨ë“  ì—í”¼ì†Œë“œì™€ íŒŒì¼ì´ í¬í•¨ë©ë‹ˆë‹¤.',
+			'mediaMenu.mediaDeletedSuccessfully' => 'ë¯¸ë””ì–´ í•­ëª©ì´ ì„±ê³µì ìœ¼ë¡œ ì‚­ì œë˜ì—ˆìŠµë‹ˆë‹¤',
+			'mediaMenu.mediaFailedToDelete' => 'ë¯¸ë””ì–´ í•­ëª© ì‚­ì œ ì‹¤íŒ¨',
+			'mediaMenu.rate' => 'í‰ê°€',
+			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, ì˜í™”',
+			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, TV í”„ë¡œê·¸ëž¨',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
 			'accessibility.mediaCardSeason' => ({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}',
-			'accessibility.mediaCardWatched' => '시청 완료',
-			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '${percent} 퍼센트 시청 완료',
-			'accessibility.mediaCardUnwatched' => '미시청',
-			'accessibility.tapToPlay' => '터치 하여 재생',
-			'tooltips.shufflePlay' => '무작위 재생',
-			'tooltips.playTrailer' => '예고편 재생',
-			'tooltips.markAsWatched' => '시청 완료로 표시',
-			'tooltips.markAsUnwatched' => '시청 안 함으로 표시',
-			'videoControls.audioLabel' => '오디오',
-			'videoControls.subtitlesLabel' => '자막',
-			'videoControls.resetToZero' => '0ms로 재설정',
+			'accessibility.mediaCardWatched' => 'ì‹œì²­ ì™„ë£Œ',
+			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '${percent} í¼ì„¼íŠ¸ ì‹œì²­ ì™„ë£Œ',
+			'accessibility.mediaCardUnwatched' => 'ë¯¸ì‹œì²­',
+			'accessibility.tapToPlay' => 'í„°ì¹˜ í•˜ì—¬ ìž¬ìƒ',
+			'tooltips.shufflePlay' => 'ë¬´ìž‘ìœ„ ìž¬ìƒ',
+			'tooltips.playTrailer' => 'ì˜ˆê³ íŽ¸ ìž¬ìƒ',
+			'tooltips.markAsWatched' => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œ',
+			'tooltips.markAsUnwatched' => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œ',
+			'videoControls.audioLabel' => 'ì˜¤ë””ì˜¤',
+			'videoControls.subtitlesLabel' => 'ìžë§‰',
+			'videoControls.resetToZero' => '0msë¡œ ìž¬ì„¤ì •',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
 			'videoControls.minusTime' => ({required Object amount, required Object unit}) => '-${amount}${unit}',
-			'videoControls.playsLater' => ({required Object label}) => '${label} 나중에 재생됨',
-			'videoControls.playsEarlier' => ({required Object label}) => '${label} 더 먼저 재생됨',
-			'videoControls.noOffset' => '오프셋 없음',
-			'videoControls.letterbox' => '레터박스 모드',
-			'videoControls.fillScreen' => '화면 채우기',
-			'videoControls.stretch' => '확장',
-			'videoControls.lockRotation' => '회전 잠금',
-			'videoControls.unlockRotation' => '회전 잠금 해제',
-			'videoControls.timerActive' => '타이머 활성화됨',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => '재생이 ${duration} 후에 일시 중지 됩니다',
-			'videoControls.sleepTimerCompleted' => '수면 타이머 완료됨 - 재생이 일시 중지되었습니다',
-			'videoControls.stillWatching' => '아직 시청 중이신가요?',
-			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}초 후 일시 정지',
-			'videoControls.continueWatching' => '계속',
-			'videoControls.autoPlayNext' => '다음 자동 재생',
-			'videoControls.playNext' => '다음 재생',
-			'videoControls.playButton' => '재생',
-			'videoControls.pauseButton' => '일시정지',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => '${seconds} 초 뒤로',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => '${seconds} 초 앞으로',
-			'videoControls.previousButton' => '이전 에피소드',
-			'videoControls.nextButton' => '다음 에피소드',
-			'videoControls.previousChapterButton' => '이전 챕터',
-			'videoControls.nextChapterButton' => '다음 챕터',
-			'videoControls.muteButton' => '음소거',
-			'videoControls.unmuteButton' => '음소거 해제',
-			'videoControls.settingsButton' => '동영상 설정',
-			'videoControls.audioTrackButton' => '음원 트랙',
-			'videoControls.subtitlesButton' => '자막',
-			'videoControls.tracksButton' => '오디오 및 자막',
-			'videoControls.chaptersButton' => '챕터',
-			'videoControls.versionsButton' => '동영상 버전',
-			'videoControls.pipButton' => '픽처 인 픽처 모드',
-			'videoControls.aspectRatioButton' => '화면비율',
-			'videoControls.ambientLighting' => '주변 조명',
-			'videoControls.ambientLightingOn' => '주변 조명 켜기',
-			'videoControls.ambientLightingOff' => '주변 조명 끄기',
-			'videoControls.fullscreenButton' => '전체화면',
-			'videoControls.exitFullscreenButton' => '전체화면 종료',
-			'videoControls.alwaysOnTopButton' => '창 최상위 고정',
-			'videoControls.rotationLockButton' => '회전 잠금',
-			'videoControls.timelineSlider' => '타임라인',
-			'videoControls.volumeSlider' => '볼륨 조절',
-			'videoControls.endsAt' => ({required Object time}) => '${time}에 종료',
-			'videoControls.pipActive' => '화면 속 화면으로 재생 중',
-			'videoControls.pipFailed' => '화면 속 화면 모드를 시작할 수 없습니다',
-			'videoControls.pipErrors.androidVersion' => 'Android 8.0 이상이 필요합니다',
-			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 이상이 필요합니다',
-			'videoControls.pipErrors.permissionDisabled' => '화면 속 화면 권한이 비활성화되어 있습니다. 설정 > 앱 > Plezy > 화면 속 화면에서 활성화하세요',
-			'videoControls.pipErrors.notSupported' => '이 기기는 화면 속 화면 모드를 지원하지 않습니다',
-			'videoControls.pipErrors.voSwitchFailed' => '화면 속 화면을 위한 비디오 출력 전환에 실패했습니다',
-			'videoControls.pipErrors.failed' => '화면 속 화면 모드를 시작할 수 없습니다',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => '오류가 발생했습니다: ${error}',
-			'videoControls.chapters' => '챕터',
-			'videoControls.noChaptersAvailable' => '사용 가능한 챕터가 없습니다',
+			'videoControls.playsLater' => ({required Object label}) => '${label} ë‚˜ì¤‘ì— ìž¬ìƒë¨',
+			'videoControls.playsEarlier' => ({required Object label}) => '${label} ë” ë¨¼ì € ìž¬ìƒë¨',
+			'videoControls.noOffset' => 'ì˜¤í”„ì…‹ ì—†ìŒ',
+			'videoControls.letterbox' => 'ë ˆí„°ë°•ìŠ¤ ëª¨ë“œ',
+			'videoControls.fillScreen' => 'í™”ë©´ ì±„ìš°ê¸°',
+			'videoControls.stretch' => 'í™•ìž¥',
+			'videoControls.lockRotation' => 'íšŒì „ ìž ê¸ˆ',
+			'videoControls.unlockRotation' => 'íšŒì „ ìž ê¸ˆ í•´ì œ',
+			'videoControls.timerActive' => 'íƒ€ì´ë¨¸ í™œì„±í™”ë¨',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'ìž¬ìƒì´ ${duration} í›„ì— ì¼ì‹œ ì¤‘ì§€ ë©ë‹ˆë‹¤',
+			'videoControls.sleepTimerCompleted' => 'ìˆ˜ë©´ íƒ€ì´ë¨¸ ì™„ë£Œë¨ - ìž¬ìƒì´ ì¼ì‹œ ì¤‘ì§€ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'videoControls.stillWatching' => 'ì•„ì§ ì‹œì²­ ì¤‘ì´ì‹ ê°€ìš”?',
+			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}ì´ˆ í›„ ì¼ì‹œ ì •ì§€',
+			'videoControls.continueWatching' => 'ê³„ì†',
+			'videoControls.autoPlayNext' => 'ë‹¤ìŒ ìžë™ ìž¬ìƒ',
+			'videoControls.playNext' => 'ë‹¤ìŒ ìž¬ìƒ',
+			'videoControls.playButton' => 'ìž¬ìƒ',
+			'videoControls.pauseButton' => 'ì¼ì‹œì •ì§€',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => '${seconds} ì´ˆ ë’¤ë¡œ',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => '${seconds} ì´ˆ ì•žìœ¼ë¡œ',
+			'videoControls.previousButton' => 'ì´ì „ ì—í”¼ì†Œë“œ',
+			'videoControls.nextButton' => 'ë‹¤ìŒ ì—í”¼ì†Œë“œ',
+			'videoControls.previousChapterButton' => 'ì´ì „ ì±•í„°',
+			'videoControls.nextChapterButton' => 'ë‹¤ìŒ ì±•í„°',
+			'videoControls.muteButton' => 'ìŒì†Œê±°',
+			'videoControls.unmuteButton' => 'ìŒì†Œê±° í•´ì œ',
+			'videoControls.settingsButton' => 'ë™ì˜ìƒ ì„¤ì •',
+			'videoControls.audioTrackButton' => 'ìŒì› íŠ¸ëž™',
+			'videoControls.subtitlesButton' => 'ìžë§‰',
+			'videoControls.tracksButton' => 'ì˜¤ë””ì˜¤ ë° ìžë§‰',
+			'videoControls.chaptersButton' => 'ì±•í„°',
+			'videoControls.versionsButton' => 'ë™ì˜ìƒ ë²„ì „',
+			'videoControls.pipButton' => 'í”½ì²˜ ì¸ í”½ì²˜ ëª¨ë“œ',
+			'videoControls.aspectRatioButton' => 'í™”ë©´ë¹„ìœ¨',
+			'videoControls.ambientLighting' => 'ì£¼ë³€ ì¡°ëª…',
+			'videoControls.ambientLightingOn' => 'ì£¼ë³€ ì¡°ëª… ì¼œê¸°',
+			'videoControls.ambientLightingOff' => 'ì£¼ë³€ ì¡°ëª… ë„ê¸°',
+			'videoControls.fullscreenButton' => 'ì „ì²´í™”ë©´',
+			'videoControls.exitFullscreenButton' => 'ì „ì²´í™”ë©´ ì¢…ë£Œ',
+			'videoControls.alwaysOnTopButton' => 'ì°½ ìµœìƒìœ„ ê³ ì •',
+			'videoControls.rotationLockButton' => 'íšŒì „ ìž ê¸ˆ',
+			'videoControls.timelineSlider' => 'íƒ€ìž„ë¼ì¸',
+			'videoControls.volumeSlider' => 'ë³¼ë¥¨ ì¡°ì ˆ',
+			'videoControls.endsAt' => ({required Object time}) => '${time}ì— ì¢…ë£Œ',
+			'videoControls.pipActive' => 'í™”ë©´ ì† í™”ë©´ìœ¼ë¡œ ìž¬ìƒ ì¤‘',
+			'videoControls.pipFailed' => 'í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'videoControls.pipErrors.androidVersion' => 'Android 8.0 ì´ìƒì´ í•„ìš”í•©ë‹ˆë‹¤',
+			'videoControls.pipErrors.iosVersion' => 'iOS 15.0 ì´ìƒì´ í•„ìš”í•©ë‹ˆë‹¤',
+			'videoControls.pipErrors.permissionDisabled' => 'í™”ë©´ ì† í™”ë©´ ê¶Œí•œì´ ë¹„í™œì„±í™”ë˜ì–´ ìžˆìŠµë‹ˆë‹¤. ì„¤ì • > ì•± > Plezy > í™”ë©´ ì† í™”ë©´ì—ì„œ í™œì„±í™”í•˜ì„¸ìš”',
+			'videoControls.pipErrors.notSupported' => 'ì´ ê¸°ê¸°ëŠ” í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì§€ì›í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤',
+			'videoControls.pipErrors.voSwitchFailed' => 'í™”ë©´ ì† í™”ë©´ì„ ìœ„í•œ ë¹„ë””ì˜¤ ì¶œë ¥ ì „í™˜ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤',
+			'videoControls.pipErrors.failed' => 'í™”ë©´ ì† í™”ë©´ ëª¨ë“œë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'ì˜¤ë¥˜ê°€ ë°œìƒí–ˆìŠµë‹ˆë‹¤: ${error}',
+			'videoControls.chapters' => 'ì±•í„°',
+			'videoControls.noChaptersAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì±•í„°ê°€ ì—†ìŠµë‹ˆë‹¤',
 			'videoControls.queue' => 'Queue',
 			'videoControls.noQueueItems' => 'No items in queue',
-			'userStatus.admin' => '관리자',
-			'userStatus.restricted' => '제한됨',
-			'userStatus.protected' => '보호됨',
-			'userStatus.current' => '현재',
-			'messages.markedAsWatched' => '시청 완료로 표시됨',
-			'messages.markedAsUnwatched' => '시청 안 함으로 표시됨',
-			'messages.markedAsWatchedOffline' => '시청 완료로 표시됨 (연결 시 동기화됨)',
-			'messages.markedAsUnwatchedOffline' => '미시청으로 표시됨 (연결 시 동기화됨)',
-			'messages.removedFromContinueWatching' => '계속 시청 목록에서 제거됨',
-			'messages.errorLoading' => ({required Object error}) => '오류: ${error}',
-			'messages.fileInfoNotAvailable' => '파일 정보가 없습니다',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => '파일 정보 로딩 중 오류: ${error}',
-			'messages.errorLoadingSeries' => '시리즈 로딩 중 오류',
-			'messages.errorLoadingSeason' => '시즌 로딩 중 오류',
-			'messages.musicNotSupported' => '음악 재생 미지원',
-			'messages.logsCleared' => '로그가 삭제 되었습니다',
-			'messages.logsCopied' => '로그가 클립보드에 복사 되었습니다',
-			'messages.noLogsAvailable' => '사용 가능한 로그가 없습니다',
-			'messages.libraryScanning' => ({required Object title}) => '"${title}"을(를) 스캔 중입니다...',
-			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" 미디어 라이브러리 스캔 시작',
-			'messages.libraryScanFailed' => ({required Object error}) => '미디어 라이브러리 스캔 실패: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" 메타데이터 새로고침 중...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" 메타데이터 새로고침 시작됨',
-			'messages.metadataRefreshFailed' => ({required Object error}) => '메타데이터 새로고침 실패: ${error}',
-			'messages.logoutConfirm' => '로그아웃 하시겠습니까?',
-			'messages.noSeasonsFound' => '시즌을 찾을 수 없음',
-			'messages.noEpisodesFound' => '시즌 1에서 에피소드를 찾을 수 없습니다',
-			'messages.noEpisodesFoundGeneral' => '에피소드를 찾을 수 없습니다',
-			'messages.noResultsFound' => '결과를 찾을 수 없습니다',
-			'messages.sleepTimerSet' => ({required Object label}) => '수면 타이머가 ${label}로 설정 되었습니다',
-			'messages.noItemsAvailable' => '사용 가능한 항목이 없습니다',
-			'messages.failedToCreatePlayQueueNoItems' => '재생 대기열 생성 실패 - 항목 없음',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action}을(를) 수행할 수 없습니다: ${error}',
-			'messages.switchingToCompatiblePlayer' => '호환되는 플레이어로 전환 중...',
+			'userStatus.admin' => 'ê´€ë¦¬ìž',
+			'userStatus.restricted' => 'ì œí•œë¨',
+			'userStatus.protected' => 'ë³´í˜¸ë¨',
+			'userStatus.current' => 'í˜„ìž¬',
+			'messages.markedAsWatched' => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œë¨',
+			'messages.markedAsUnwatched' => 'ì‹œì²­ ì•ˆ í•¨ìœ¼ë¡œ í‘œì‹œë¨',
+			'messages.markedAsWatchedOffline' => 'ì‹œì²­ ì™„ë£Œë¡œ í‘œì‹œë¨ (ì—°ê²° ì‹œ ë™ê¸°í™”ë¨)',
+			'messages.markedAsUnwatchedOffline' => 'ë¯¸ì‹œì²­ìœ¼ë¡œ í‘œì‹œë¨ (ì—°ê²° ì‹œ ë™ê¸°í™”ë¨)',
+			'messages.removedFromContinueWatching' => 'ê³„ì† ì‹œì²­ ëª©ë¡ì—ì„œ ì œê±°ë¨',
+			'messages.errorLoading' => ({required Object error}) => 'ì˜¤ë¥˜: ${error}',
+			'messages.fileInfoNotAvailable' => 'íŒŒì¼ ì •ë³´ê°€ ì—†ìŠµë‹ˆë‹¤',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'íŒŒì¼ ì •ë³´ ë¡œë”© ì¤‘ ì˜¤ë¥˜: ${error}',
+			'messages.errorLoadingSeries' => 'ì‹œë¦¬ì¦ˆ ë¡œë”© ì¤‘ ì˜¤ë¥˜',
+			'messages.errorLoadingSeason' => 'ì‹œì¦Œ ë¡œë”© ì¤‘ ì˜¤ë¥˜',
+			'messages.musicNotSupported' => 'ìŒì•… ìž¬ìƒ ë¯¸ì§€ì›',
+			'messages.logsCleared' => 'ë¡œê·¸ê°€ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'messages.logsCopied' => 'ë¡œê·¸ê°€ í´ë¦½ë³´ë“œì— ë³µì‚¬ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'messages.noLogsAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ë¡œê·¸ê°€ ì—†ìŠµë‹ˆë‹¤',
+			'messages.libraryScanning' => ({required Object title}) => '"${title}"ì„(ë¥¼) ìŠ¤ìº” ì¤‘ìž…ë‹ˆë‹¤...',
+			'messages.libraryScanStarted' => ({required Object title}) => '"${title}" ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº” ì‹œìž‘',
+			'messages.libraryScanFailed' => ({required Object error}) => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº” ì‹¤íŒ¨: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => '"${title}" ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì¤‘...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => '"${title}" ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì‹œìž‘ë¨',
+			'messages.metadataRefreshFailed' => ({required Object error}) => 'ë©”íƒ€ë°ì´í„° ìƒˆë¡œê³ ì¹¨ ì‹¤íŒ¨: ${error}',
+			'messages.logoutConfirm' => 'ë¡œê·¸ì•„ì›ƒ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'messages.noSeasonsFound' => 'ì‹œì¦Œì„ ì°¾ì„ ìˆ˜ ì—†ìŒ',
+			'messages.noEpisodesFound' => 'ì‹œì¦Œ 1ì—ì„œ ì—í”¼ì†Œë“œë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'messages.noEpisodesFoundGeneral' => 'ì—í”¼ì†Œë“œë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'messages.noResultsFound' => 'ê²°ê³¼ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'messages.sleepTimerSet' => ({required Object label}) => 'ìˆ˜ë©´ íƒ€ì´ë¨¸ê°€ ${label}ë¡œ ì„¤ì • ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'messages.noItemsAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ í•­ëª©ì´ ì—†ìŠµë‹ˆë‹¤',
+			'messages.failedToCreatePlayQueueNoItems' => 'ìž¬ìƒ ëŒ€ê¸°ì—´ ìƒì„± ì‹¤íŒ¨ - í•­ëª© ì—†ìŒ',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => '${action}ì„(ë¥¼) ìˆ˜í–‰í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}',
+			'messages.switchingToCompatiblePlayer' => 'í˜¸í™˜ë˜ëŠ” í”Œë ˆì´ì–´ë¡œ ì „í™˜ ì¤‘...',
 			'messages.logsUploaded' => 'Logs uploaded',
 			'messages.logsUploadFailed' => 'Failed to upload logs',
 			'messages.logId' => 'Log ID',
-			'subtitlingStyling.stylingOptions' => '스타일 옵션',
-			'subtitlingStyling.fontSize' => '글자 크기',
-			'subtitlingStyling.textColor' => '텍스트 색상',
-			'subtitlingStyling.borderSize' => '테두리 크기',
-			'subtitlingStyling.borderColor' => '테두리 색상',
-			'subtitlingStyling.backgroundOpacity' => '배경 불투명도',
-			'subtitlingStyling.backgroundColor' => '배경색',
+			'subtitlingStyling.stylingOptions' => 'ìŠ¤íƒ€ì¼ ì˜µì…˜',
+			'subtitlingStyling.fontSize' => 'ê¸€ìž í¬ê¸°',
+			'subtitlingStyling.textColor' => 'í…ìŠ¤íŠ¸ ìƒ‰ìƒ',
+			'subtitlingStyling.borderSize' => 'í…Œë‘ë¦¬ í¬ê¸°',
+			'subtitlingStyling.borderColor' => 'í…Œë‘ë¦¬ ìƒ‰ìƒ',
+			'subtitlingStyling.backgroundOpacity' => 'ë°°ê²½ ë¶ˆíˆ¬ëª…ë„',
+			'subtitlingStyling.backgroundColor' => 'ë°°ê²½ìƒ‰',
 			'subtitlingStyling.position' => 'Position',
-			'mpvConfig.title' => 'mpv 설정',
-			'mpvConfig.description' => '고급 비디오 플레이어 설정',
-			'mpvConfig.presets' => '사전 설정',
-			'mpvConfig.noPresets' => '저장된 사전 설정이 없습니다',
-			'mpvConfig.saveAsPreset' => '프리셋으로 저장...',
-			'mpvConfig.presetName' => '프리셋 이름',
-			'mpvConfig.presetNameHint' => '이 프리셋의 이름을 입력하세요',
-			'mpvConfig.loadPreset' => '로드',
-			'mpvConfig.deletePreset' => '삭제',
-			'mpvConfig.presetSaved' => '프리셋이 저장 되었습니다',
-			'mpvConfig.presetLoaded' => '프리셋이 로드 되었습니다',
-			'mpvConfig.presetDeleted' => '프리셋이 삭제 되었습니다',
-			'mpvConfig.confirmDeletePreset' => '이 프리셋을 삭제 하시겠습니까?',
+			'mpvConfig.title' => 'mpv ì„¤ì •',
+			'mpvConfig.description' => 'ê³ ê¸‰ ë¹„ë””ì˜¤ í”Œë ˆì´ì–´ ì„¤ì •',
+			'mpvConfig.presets' => 'ì‚¬ì „ ì„¤ì •',
+			'mpvConfig.noPresets' => 'ì €ìž¥ëœ ì‚¬ì „ ì„¤ì •ì´ ì—†ìŠµë‹ˆë‹¤',
+			'mpvConfig.saveAsPreset' => 'í”„ë¦¬ì…‹ìœ¼ë¡œ ì €ìž¥...',
+			'mpvConfig.presetName' => 'í”„ë¦¬ì…‹ ì´ë¦„',
+			'mpvConfig.presetNameHint' => 'ì´ í”„ë¦¬ì…‹ì˜ ì´ë¦„ì„ ìž…ë ¥í•˜ì„¸ìš”',
+			'mpvConfig.loadPreset' => 'ë¡œë“œ',
+			'mpvConfig.deletePreset' => 'ì‚­ì œ',
+			'mpvConfig.presetSaved' => 'í”„ë¦¬ì…‹ì´ ì €ìž¥ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'mpvConfig.presetLoaded' => 'í”„ë¦¬ì…‹ì´ ë¡œë“œ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'mpvConfig.presetDeleted' => 'í”„ë¦¬ì…‹ì´ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'mpvConfig.confirmDeletePreset' => 'ì´ í”„ë¦¬ì…‹ì„ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
 			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# comment',
-			'dialog.confirmAction' => '확인',
-			'discover.title' => '발견',
-			'discover.switchProfile' => '사용자 전환',
-			'discover.noContentAvailable' => '사용 가능한 콘텐츠가 없습니다',
-			'discover.addMediaToLibraries' => '미디어 라이브러리에 미디어를 추가해 주세요',
-			'discover.continueWatching' => '계속 시청',
+			'dialog.confirmAction' => 'í™•ì¸',
+			'discover.title' => 'ë°œê²¬',
+			'discover.switchProfile' => 'ì‚¬ìš©ìž ì „í™˜',
+			'discover.noContentAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì½˜í…ì¸ ê°€ ì—†ìŠµë‹ˆë‹¤',
+			'discover.addMediaToLibraries' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ì— ë¯¸ë””ì–´ë¥¼ ì¶”ê°€í•´ ì£¼ì„¸ìš”',
+			'discover.continueWatching' => 'ê³„ì† ì‹œì²­',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'S${season}E${episode}',
-			'discover.overview' => '개요',
-			'discover.cast' => '출연진',
-			'discover.extras' => '예고편 및 부가영상',
-			'discover.seasons' => '시즌 수',
-			'discover.studio' => '제작사',
-			'discover.rating' => '연령 등급',
-			'discover.episodeCount' => ({required Object count}) => '${count} 편',
-			'discover.watchedProgress' => ({required Object watched, required Object total}) => '${watched}/${total} 편 시청 완료',
-			'discover.movie' => '영화',
-			'discover.tvShow' => 'TV 시리즈',
-			'discover.minutesLeft' => ({required Object minutes}) => '${minutes}분 남음',
-			'errors.searchFailed' => ({required Object error}) => '검색 실패: ${error}',
-			'errors.connectionTimeout' => ({required Object context}) => '${context} 로드 중 연결 시간 초과',
-			'errors.connectionFailed' => 'Plex 서버에 연결할 수 없음',
-			'errors.failedToLoad' => ({required Object context, required Object error}) => '${context} 로드 실패: ${error}',
-			'errors.noClientAvailable' => '사용 가능한 클라이언트가 없습니다',
-			'errors.authenticationFailed' => ({required Object error}) => '인증 실패: ${error}',
-			'errors.couldNotLaunchUrl' => '인증 URL을 열 수 없습니다',
-			'errors.pleaseEnterToken' => '토큰을 입력해 주세요',
-			'errors.invalidToken' => '토큰이 유효하지 않습니다',
-			'errors.failedToVerifyToken' => ({required Object error}) => '토큰을 확인할 수 없습니다: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName}으로 전환할 수 없습니다',
-			'libraries.title' => '미디어 라이브러리',
-			'libraries.scanLibraryFiles' => '미디어 라이브러리 파일 스캔',
-			'libraries.scanLibrary' => '미디어 라이브러리 스캔',
-			'libraries.analyze' => '분석',
-			'libraries.analyzeLibrary' => '미디어 라이브러리 분석',
-			'libraries.refreshMetadata' => '메타데이터 새로 고침',
-			'libraries.emptyTrash' => '휴지통 비우기',
-			'libraries.emptyingTrash' => ({required Object title}) => '「${title}」의 휴지통을 비우고 있습니다...',
-			'libraries.trashEmptied' => ({required Object title}) => '「${title}」의 휴지통을 비웠습니다',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => '휴지통 비우기 실패: ${error}',
-			'libraries.analyzing' => ({required Object title}) => '"${title}" 분석 중...',
-			'libraries.analysisStarted' => ({required Object title}) => '"${title}" 분석 시작됨',
-			'libraries.failedToAnalyze' => ({required Object error}) => '미디어 라이브러리 분석 실패: ${error}',
-			'libraries.noLibrariesFound' => '미디어 라이브러리 없음',
-			'libraries.thisLibraryIsEmpty' => '이 미디어 라이브러리는 비어 있습니다',
-			'libraries.all' => '전체',
-			'libraries.clearAll' => '모두 삭제',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => '「${title}」를 스캔 하시겠습니까?',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '「${title}」를 분석 하시겠습니까?',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => '「${title}」의 메타데이터를 새로고침 하시겠습니까?',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => '${title}의 휴지통을 비우시겠습니까?',
-			'libraries.manageLibraries' => '미디어 라이브러리 관리',
-			'libraries.sort' => '정렬',
-			'libraries.sortBy' => '정렬 기준',
-			'libraries.filters' => '필터',
-			'libraries.confirmActionMessage' => '이 작업을 실행 하시겠습니까?',
-			'libraries.showLibrary' => '미디어 라이브러리 표시',
-			'libraries.hideLibrary' => '미디어 라이브러리 숨기기',
-			'libraries.libraryOptions' => '미디어 라이브러리 옵션',
-			'libraries.content' => '미디어 라이브러리 콘텐츠',
-			'libraries.selectLibrary' => '미디어 라이브러리 선택',
-			'libraries.filtersWithCount' => ({required Object count}) => '필터 (${count})',
-			'libraries.noRecommendations' => '추천 없음',
-			'libraries.noCollections' => '이 미디어 라이브러리에는 컬렉션이 없습니다',
-			'libraries.noFoldersFound' => '폴더를 찾을 수 없습니다',
-			'libraries.folders' => '폴더',
-			'libraries.tabs.recommended' => '추천',
-			'libraries.tabs.browse' => '찾아보기',
-			'libraries.tabs.collections' => '컬렉션',
-			'libraries.tabs.playlists' => '재생 목록',
-			'libraries.groupings.all' => '전체',
-			'libraries.groupings.movies' => '영화',
-			'libraries.groupings.shows' => 'TV 프로그램',
-			'libraries.groupings.seasons' => '시즌',
-			'libraries.groupings.episodes' => '화',
-			'libraries.groupings.folders' => '폴더',
-			'about.title' => '소개',
-			'about.openSourceLicenses' => '오픈소스 라이선스',
-			'about.versionLabel' => ({required Object version}) => '버전 ${version}',
-			'about.appDescription' => '아름다운 Flutter Plex 클라이언트',
-			'about.viewLicensesDescription' => '타사 라이브러리 라이선스 보기',
-			'serverSelection.allServerConnectionsFailed' => '어떤 서버에도 연결할 수 없습니다. 네트워크를 확인하고 다시 시도하세요.',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email})의 서버를 찾을 수 없습니다.',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => '서버를 로드할 수 없습니다: ${error}',
-			'hubDetail.title' => '제목',
-			'hubDetail.releaseYear' => '출시 연도',
-			'hubDetail.dateAdded' => '추가 날짜',
-			'hubDetail.rating' => '평점',
-			'hubDetail.noItemsFound' => '항목이 없습니다',
-			'logs.clearLogs' => '로그 지우기',
-			'logs.copyLogs' => '로그 복사',
+			'discover.overview' => 'ê°œìš”',
+			'discover.cast' => 'ì¶œì—°ì§„',
+			'discover.extras' => 'ì˜ˆê³ íŽ¸ ë° ë¶€ê°€ì˜ìƒ',
+			'discover.seasons' => 'ì‹œì¦Œ ìˆ˜',
+			'discover.studio' => 'ì œìž‘ì‚¬',
+			'discover.rating' => 'ì—°ë ¹ ë“±ê¸‰',
+			'discover.episodeCount' => ({required Object count}) => '${count} íŽ¸',
+			'discover.watchedProgress' => ({required Object watched, required Object total}) => '${watched}/${total} íŽ¸ ì‹œì²­ ì™„ë£Œ',
+			'discover.movie' => 'ì˜í™”',
+			'discover.tvShow' => 'TV ì‹œë¦¬ì¦ˆ',
+			'discover.minutesLeft' => ({required Object minutes}) => '${minutes}ë¶„ ë‚¨ìŒ',
+			'errors.searchFailed' => ({required Object error}) => 'ê²€ìƒ‰ ì‹¤íŒ¨: ${error}',
+			'errors.connectionTimeout' => ({required Object context}) => '${context} ë¡œë“œ ì¤‘ ì—°ê²° ì‹œê°„ ì´ˆê³¼',
+			'errors.connectionFailed' => 'Plex ì„œë²„ì— ì—°ê²°í•  ìˆ˜ ì—†ìŒ',
+			'errors.failedToLoad' => ({required Object context, required Object error}) => '${context} ë¡œë“œ ì‹¤íŒ¨: ${error}',
+			'errors.noClientAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ í´ë¼ì´ì–¸íŠ¸ê°€ ì—†ìŠµë‹ˆë‹¤',
+			'errors.authenticationFailed' => ({required Object error}) => 'ì¸ì¦ ì‹¤íŒ¨: ${error}',
+			'errors.couldNotLaunchUrl' => 'ì¸ì¦ URLì„ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'errors.pleaseEnterToken' => 'í† í°ì„ ìž…ë ¥í•´ ì£¼ì„¸ìš”',
+			'errors.invalidToken' => 'í† í°ì´ ìœ íš¨í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'í† í°ì„ í™•ì¸í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => '${displayName}ìœ¼ë¡œ ì „í™˜í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'libraries.title' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬',
+			'libraries.scanLibraryFiles' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ íŒŒì¼ ìŠ¤ìº”',
+			'libraries.scanLibrary' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìŠ¤ìº”',
+			'libraries.analyze' => 'ë¶„ì„',
+			'libraries.analyzeLibrary' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¶„ì„',
+			'libraries.refreshMetadata' => 'ë©”íƒ€ë°ì´í„° ìƒˆë¡œ ê³ ì¹¨',
+			'libraries.emptyTrash' => 'íœ´ì§€í†µ ë¹„ìš°ê¸°',
+			'libraries.emptyingTrash' => ({required Object title}) => 'ã€Œ${title}ã€ì˜ íœ´ì§€í†µì„ ë¹„ìš°ê³  ìžˆìŠµë‹ˆë‹¤...',
+			'libraries.trashEmptied' => ({required Object title}) => 'ã€Œ${title}ã€ì˜ íœ´ì§€í†µì„ ë¹„ì› ìŠµë‹ˆë‹¤',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'íœ´ì§€í†µ ë¹„ìš°ê¸° ì‹¤íŒ¨: ${error}',
+			'libraries.analyzing' => ({required Object title}) => '"${title}" ë¶„ì„ ì¤‘...',
+			'libraries.analysisStarted' => ({required Object title}) => '"${title}" ë¶„ì„ ì‹œìž‘ë¨',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¶„ì„ ì‹¤íŒ¨: ${error}',
+			'libraries.noLibrariesFound' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì—†ìŒ',
+			'libraries.thisLibraryIsEmpty' => 'ì´ ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ëŠ” ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤',
+			'libraries.all' => 'ì „ì²´',
+			'libraries.clearAll' => 'ëª¨ë‘ ì‚­ì œ',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => 'ã€Œ${title}ã€ë¥¼ ìŠ¤ìº” í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'ã€Œ${title}ã€ë¥¼ ë¶„ì„ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'ã€Œ${title}ã€ì˜ ë©”íƒ€ë°ì´í„°ë¥¼ ìƒˆë¡œê³ ì¹¨ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => '${title}ì˜ íœ´ì§€í†µì„ ë¹„ìš°ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'libraries.manageLibraries' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ê´€ë¦¬',
+			'libraries.sort' => 'ì •ë ¬',
+			'libraries.sortBy' => 'ì •ë ¬ ê¸°ì¤€',
+			'libraries.filters' => 'í•„í„°',
+			'libraries.confirmActionMessage' => 'ì´ ìž‘ì—…ì„ ì‹¤í–‰ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'libraries.showLibrary' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ í‘œì‹œ',
+			'libraries.hideLibrary' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ìˆ¨ê¸°ê¸°',
+			'libraries.libraryOptions' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì˜µì…˜',
+			'libraries.content' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì½˜í…ì¸ ',
+			'libraries.selectLibrary' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì„ íƒ',
+			'libraries.filtersWithCount' => ({required Object count}) => 'í•„í„° (${count})',
+			'libraries.noRecommendations' => 'ì¶”ì²œ ì—†ìŒ',
+			'libraries.noCollections' => 'ì´ ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ì—ëŠ” ì»¬ë ‰ì…˜ì´ ì—†ìŠµë‹ˆë‹¤',
+			'libraries.noFoldersFound' => 'í´ë”ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'libraries.folders' => 'í´ë”',
+			'libraries.tabs.recommended' => 'ì¶”ì²œ',
+			'libraries.tabs.browse' => 'ì°¾ì•„ë³´ê¸°',
+			'libraries.tabs.collections' => 'ì»¬ë ‰ì…˜',
+			'libraries.tabs.playlists' => 'ìž¬ìƒ ëª©ë¡',
+			'libraries.groupings.all' => 'ì „ì²´',
+			'libraries.groupings.movies' => 'ì˜í™”',
+			'libraries.groupings.shows' => 'TV í”„ë¡œê·¸ëž¨',
+			'libraries.groupings.seasons' => 'ì‹œì¦Œ',
+			'libraries.groupings.episodes' => 'í™”',
+			'libraries.groupings.folders' => 'í´ë”',
+			'about.title' => 'ì†Œê°œ',
+			'about.openSourceLicenses' => 'ì˜¤í”ˆì†ŒìŠ¤ ë¼ì´ì„ ìŠ¤',
+			'about.versionLabel' => ({required Object version}) => 'ë²„ì „ ${version}',
+			'about.appDescription' => 'ì•„ë¦„ë‹¤ìš´ Flutter Plex í´ë¼ì´ì–¸íŠ¸',
+			'about.viewLicensesDescription' => 'íƒ€ì‚¬ ë¼ì´ë¸ŒëŸ¬ë¦¬ ë¼ì´ì„ ìŠ¤ ë³´ê¸°',
+			'serverSelection.allServerConnectionsFailed' => 'ì–´ë–¤ ì„œë²„ì—ë„ ì—°ê²°í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ë„¤íŠ¸ì›Œí¬ë¥¼ í™•ì¸í•˜ê³  ë‹¤ì‹œ ì‹œë„í•˜ì„¸ìš”.',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '${username} (${email})ì˜ ì„œë²„ë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'ì„œë²„ë¥¼ ë¡œë“œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}',
+			'hubDetail.title' => 'ì œëª©',
+			'hubDetail.releaseYear' => 'ì¶œì‹œ ì—°ë„',
+			'hubDetail.dateAdded' => 'ì¶”ê°€ ë‚ ì§œ',
+			'hubDetail.rating' => 'í‰ì ',
+			'hubDetail.noItemsFound' => 'í•­ëª©ì´ ì—†ìŠµë‹ˆë‹¤',
+			'logs.clearLogs' => 'ë¡œê·¸ ì§€ìš°ê¸°',
+			'logs.copyLogs' => 'ë¡œê·¸ ë³µì‚¬',
 			'logs.uploadLogs' => 'Upload Logs',
-			'logs.error' => '오류:',
-			'logs.stackTrace' => '스택 추적 (Stack Trace):',
-			'licenses.relatedPackages' => '관련 소프트웨어 패키지',
-			'licenses.license' => '라이선스',
-			'licenses.licenseNumber' => ({required Object number}) => '라이선스 ${number}',
-			'licenses.licensesCount' => ({required Object count}) => '${count} 개의 라이선스',
-			'navigation.libraries' => '미디어 라이브러리',
-			'navigation.downloads' => '다운로드',
-			'navigation.liveTv' => '실시간 TV',
-			'liveTv.title' => '실시간 TV',
-			'liveTv.channels' => '채널',
-			'liveTv.guide' => '편성표',
-			'liveTv.noChannels' => '사용 가능한 채널이 없습니다',
-			'liveTv.noDvr' => '서버에 DVR이 구성되어 있지 않습니다',
-			'liveTv.tuneFailed' => '채널 튜닝에 실패했습니다',
-			'liveTv.loading' => '채널 로딩 중...',
-			'liveTv.nowPlaying' => '현재 재생 중',
-			'liveTv.noPrograms' => '프로그램 데이터가 없습니다',
-			'liveTv.channelNumber' => ({required Object number}) => '채널 ${number}',
-			'liveTv.live' => '실시간',
+			'logs.error' => 'ì˜¤ë¥˜:',
+			'logs.stackTrace' => 'ìŠ¤íƒ ì¶”ì  (Stack Trace):',
+			'licenses.relatedPackages' => 'ê´€ë ¨ ì†Œí”„íŠ¸ì›¨ì–´ íŒ¨í‚¤ì§€',
+			'licenses.license' => 'ë¼ì´ì„ ìŠ¤',
+			'licenses.licenseNumber' => ({required Object number}) => 'ë¼ì´ì„ ìŠ¤ ${number}',
+			'licenses.licensesCount' => ({required Object count}) => '${count} ê°œì˜ ë¼ì´ì„ ìŠ¤',
+			'navigation.libraries' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬',
+			'navigation.downloads' => 'ë‹¤ìš´ë¡œë“œ',
+			'navigation.liveTv' => 'ì‹¤ì‹œê°„ TV',
+			'liveTv.title' => 'ì‹¤ì‹œê°„ TV',
+			'liveTv.channels' => 'ì±„ë„',
+			'liveTv.guide' => 'íŽ¸ì„±í‘œ',
+			'liveTv.noChannels' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì±„ë„ì´ ì—†ìŠµë‹ˆë‹¤',
+			'liveTv.noDvr' => 'ì„œë²„ì— DVRì´ êµ¬ì„±ë˜ì–´ ìžˆì§€ ì•ŠìŠµë‹ˆë‹¤',
+			'liveTv.tuneFailed' => 'ì±„ë„ íŠœë‹ì— ì‹¤íŒ¨í–ˆìŠµë‹ˆë‹¤',
+			'liveTv.loading' => 'ì±„ë„ ë¡œë”© ì¤‘...',
+			'liveTv.nowPlaying' => 'í˜„ìž¬ ìž¬ìƒ ì¤‘',
+			'liveTv.noPrograms' => 'í”„ë¡œê·¸ëž¨ ë°ì´í„°ê°€ ì—†ìŠµë‹ˆë‹¤',
+			'liveTv.channelNumber' => ({required Object number}) => 'ì±„ë„ ${number}',
+			'liveTv.live' => 'ì‹¤ì‹œê°„',
 			'liveTv.hd' => 'HD',
-			'liveTv.premiere' => '신규',
+			'liveTv.premiere' => 'ì‹ ê·œ',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.reloadGuide' => '편성표 새로고침',
-			'liveTv.allChannels' => '전체 채널',
-			'liveTv.now' => '지금',
-			'liveTv.today' => '오늘',
-			'liveTv.midnight' => '자정',
-			'liveTv.overnight' => '심야',
-			'liveTv.morning' => '아침',
-			'liveTv.daytime' => '낮',
-			'liveTv.evening' => '저녁',
-			'liveTv.lateNight' => '심야 방송',
-			'liveTv.whatsOn' => '지금 방송 중',
-			'liveTv.watchChannel' => '채널 시청',
-			'collections.title' => '컬렉션',
-			'collections.collection' => '컬렉션',
-			'collections.empty' => '컬렉션이 비어 있습니다',
-			'collections.unknownLibrarySection' => '삭제할 수 없습니다: 알 수 없는 미디어 라이브러리 섹션입니다',
-			'collections.deleteCollection' => '컬렉션 삭제',
-			'collections.deleteConfirm' => ({required Object title}) => '"${title}"을(를) 삭제 하시겠습니까? 이 작업은 되돌릴 수 없습니다.',
-			'collections.deleted' => '컬렉션 삭제됨',
-			'collections.deleteFailed' => '컬렉션 삭제 실패',
-			'collections.deleteFailedWithError' => ({required Object error}) => '컬렉션 삭제 실패: ${error}',
-			'collections.failedToLoadItems' => ({required Object error}) => '컬렉션 항목 로드 실패: ${error}',
-			'collections.selectCollection' => '컬렉션 선택',
-			'collections.collectionName' => '컬렉션 이름',
-			'collections.enterCollectionName' => '컬렉션 이름 입력',
-			'collections.addedToCollection' => '컬렉션에 추가됨',
-			'collections.errorAddingToCollection' => '컬렉션에 추가 실패',
-			'collections.created' => '컬렉션 생성됨',
-			'collections.removeFromCollection' => '컬렉션에서 제거',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => '${title}을/를 이 컬렉션에서 제거 하시겠습니까?',
-			'collections.removedFromCollection' => '컬렉션에서 제거됨',
-			'collections.removeFromCollectionFailed' => '컬렉션에서 제거 실패',
-			'collections.removeFromCollectionError' => ({required Object error}) => '컬렉션에서 제거 중 오류 발생: ${error}',
-			'playlists.title' => '플레이리스트',
-			'playlists.playlist' => '재생 목록',
-			'playlists.noPlaylists' => '재생 목록을 찾을 수 없습니다',
-			'playlists.create' => '재생 목록 생성',
-			'playlists.playlistName' => '재생 목록 이름',
-			'playlists.enterPlaylistName' => '재생 목록 이름 입력',
-			'playlists.delete' => '재생 목록 삭제',
-			'playlists.removeItem' => '재생 목록에서 항목 제거',
-			'playlists.smartPlaylist' => '스마트 재생 목록',
-			'playlists.itemCount' => ({required Object count}) => '${count}개 항목',
-			'playlists.oneItem' => '1개 항목',
-			'playlists.emptyPlaylist' => '이 재생 목록은 비어 있습니다',
-			'playlists.deleteConfirm' => '재생 목록을 삭제 하시겠습니까?',
-			'playlists.deleteMessage' => ({required Object name}) => '"${name}"을(를) 삭제 하시겠습니까?',
-			'playlists.created' => '재생 목록이 생성 되었습니다',
-			'playlists.deleted' => '재생 목록이 삭제 되었습니다',
-			'playlists.itemAdded' => '재생 목록에 추가 되었습니다',
-			'playlists.itemRemoved' => '재생 목록에서 제거됨',
-			'playlists.selectPlaylist' => '재생 목록 선택',
-			'playlists.errorCreating' => '재생 목록 생성 실패',
-			'playlists.errorDeleting' => '재생 목록 삭제 실패',
-			'playlists.errorLoading' => '재생 목록 로드 실패',
-			'playlists.errorAdding' => '재생 목록에 추가 실패',
-			'playlists.errorReordering' => '재생 목록 항목 재정렬 실패',
-			'playlists.errorRemoving' => '재생 목록에서 제거 실패',
-			'watchTogether.title' => '함께 보기',
-			'watchTogether.description' => '친구 및 가족과 콘텐츠를 동시에 시청하세요',
-			'watchTogether.createSession' => '세션 생성',
-			'watchTogether.creating' => '생성 중...',
-			'watchTogether.joinSession' => '세션 참여',
-			'watchTogether.joining' => '참가 중...',
-			'watchTogether.controlMode' => '제어 모드',
-			'watchTogether.controlModeQuestion' => '누가 재생을 제어할 수 있나요?',
-			'watchTogether.hostOnly' => '호스트만',
-			'watchTogether.anyone' => '누구나',
-			'watchTogether.hostingSession' => '세션 호스팅',
-			'watchTogether.inSession' => '세션 중',
-			'watchTogether.sessionCode' => '세션 코드',
-			'watchTogether.hostControlsPlayback' => '호스트 재생 제어',
-			'watchTogether.anyoneCanControl' => '누구나 재생 제어 가능',
-			'watchTogether.hostControls' => '호스트 제어',
-			'watchTogether.anyoneControls' => '누구나 제어',
-			'watchTogether.participants' => '참가자',
-			'watchTogether.host' => '호스트',
-			'watchTogether.hostBadge' => '호스트',
-			'watchTogether.youAreHost' => '당신은 호스트 입니다',
-			'watchTogether.watchingWithOthers' => '다른 사람과 함께 시청 중',
-			'watchTogether.endSession' => '세션 종료',
-			'watchTogether.leaveSession' => '세션 탈퇴',
-			'watchTogether.endSessionQuestion' => '세션을 종료 하시겠습니까?',
-			'watchTogether.leaveSessionQuestion' => '세션을 탈퇴 하시겠습니까?',
-			'watchTogether.endSessionConfirm' => '이 작업은 모든 참가자의 세션을 종료합니다.',
-			'watchTogether.leaveSessionConfirm' => '당신은 세션에서 제거됩니다.',
-			'watchTogether.endSessionConfirmOverlay' => '이것은 모든 참가자의 시청 세션을 종료합니다.',
-			'watchTogether.leaveSessionConfirmOverlay' => '시청 세션 연결이 끊어집니다.',
-			'watchTogether.end' => '종료',
-			'watchTogether.leave' => '이탈',
-			'watchTogether.syncing' => '동기화 중...',
-			'watchTogether.joinWatchSession' => '시청 세션에 참여',
-			'watchTogether.enterCodeHint' => '8자리 코드 입력',
-			'watchTogether.pasteFromClipboard' => '클립보드에서 붙여넣기',
-			'watchTogether.pleaseEnterCode' => '세션 코드를 입력하세요',
-			'watchTogether.codeMustBe8Chars' => '세션 코드는 반드시 8자리여야 합니다',
-			'watchTogether.joinInstructions' => '호스트가 공유한 세션 코드를 입력하여 시청 세션에 참여하세요.',
-			'watchTogether.failedToCreate' => '세션 생성 실패',
-			'watchTogether.failedToJoin' => '세션 참여 실패',
-			'watchTogether.sessionCodeCopied' => '세션 코드가 클립보드에 복사되었습니다',
-			'watchTogether.relayUnreachable' => '릴레이 서버에 연결할 수 없습니다. 인터넷 제공업체가 연결을 차단하고 있을 수 있습니다. 시도해 볼 수 있지만 함께 보기가 작동하지 않을 수 있습니다.',
-			'watchTogether.reconnectingToHost' => '호스트에 재연결 중...',
-			'watchTogether.participantJoined' => ({required Object name}) => '${name}님이 참여했습니다',
-			'watchTogether.participantLeft' => ({required Object name}) => '${name}님이 나갔습니다',
-			'downloads.title' => '다운로드',
-			'downloads.manage' => '관리',
-			'downloads.tvShows' => 'TV 프로그램',
-			'downloads.movies' => '영화',
-			'downloads.noDownloads' => '다운로드 없음',
-			'downloads.noDownloadsDescription' => '다운로드한 콘텐츠는 오프라인 시청을 위해 여기에 표시됩니다',
-			'downloads.downloadNow' => '다운로드',
-			'downloads.deleteDownload' => '다운로드 삭제',
-			'downloads.retryDownload' => '다운로드 재시도',
-			'downloads.downloadQueued' => '다운로드 대기 중',
-			'downloads.episodesQueued' => ({required Object count}) => '${count} 에피소드가 다운로드 대기열에 추가 되었습니다',
-			'downloads.downloadDeleted' => '다운로드 삭제됨',
-			'downloads.deleteConfirm' => ({required Object title}) => '"${title}"를 삭제 하시겠습니까? 다운로드한 파일이 기기에서 삭제됩니다.',
-			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} 삭제 중... (${current}/${total})',
-			'downloads.noDownloadsTree' => '다운로드 없음',
-			'downloads.pauseAll' => '모두 일시정지',
-			'downloads.resumeAll' => '모두 재개',
-			'downloads.deleteAll' => '모두 삭제',
-			'shaders.title' => '셰이더',
-			'shaders.noShaderDescription' => '비디오 향상 없음',
-			'shaders.nvscalerDescription' => '더 선명한 비디오를 위한 NVIDIA 이미지 스케일링',
-			'shaders.qualityFast' => '빠름',
-			'shaders.qualityHQ' => '고품질',
-			'shaders.mode' => '모드',
+			'liveTv.reloadGuide' => 'íŽ¸ì„±í‘œ ìƒˆë¡œê³ ì¹¨',
+			'liveTv.allChannels' => 'ì „ì²´ ì±„ë„',
+			'liveTv.now' => 'ì§€ê¸ˆ',
+			'liveTv.today' => 'ì˜¤ëŠ˜',
+			'liveTv.midnight' => 'ìžì •',
+			'liveTv.overnight' => 'ì‹¬ì•¼',
+			'liveTv.morning' => 'ì•„ì¹¨',
+			'liveTv.daytime' => 'ë‚®',
+			'liveTv.evening' => 'ì €ë…',
+			'liveTv.lateNight' => 'ì‹¬ì•¼ ë°©ì†¡',
+			'liveTv.whatsOn' => 'ì§€ê¸ˆ ë°©ì†¡ ì¤‘',
+			'liveTv.watchChannel' => 'ì±„ë„ ì‹œì²­',
+			'collections.title' => 'ì»¬ë ‰ì…˜',
+			'collections.collection' => 'ì»¬ë ‰ì…˜',
+			'collections.empty' => 'ì»¬ë ‰ì…˜ì´ ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤',
+			'collections.unknownLibrarySection' => 'ì‚­ì œí•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ì•Œ ìˆ˜ ì—†ëŠ” ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬ ì„¹ì…˜ìž…ë‹ˆë‹¤',
+			'collections.deleteCollection' => 'ì»¬ë ‰ì…˜ ì‚­ì œ',
+			'collections.deleteConfirm' => ({required Object title}) => '"${title}"ì„(ë¥¼) ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ? ì´ ìž‘ì—…ì€ ë˜ëŒë¦´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.',
+			'collections.deleted' => 'ì»¬ë ‰ì…˜ ì‚­ì œë¨',
+			'collections.deleteFailed' => 'ì»¬ë ‰ì…˜ ì‚­ì œ ì‹¤íŒ¨',
+			'collections.deleteFailedWithError' => ({required Object error}) => 'ì»¬ë ‰ì…˜ ì‚­ì œ ì‹¤íŒ¨: ${error}',
+			'collections.failedToLoadItems' => ({required Object error}) => 'ì»¬ë ‰ì…˜ í•­ëª© ë¡œë“œ ì‹¤íŒ¨: ${error}',
+			'collections.selectCollection' => 'ì»¬ë ‰ì…˜ ì„ íƒ',
+			'collections.collectionName' => 'ì»¬ë ‰ì…˜ ì´ë¦„',
+			'collections.enterCollectionName' => 'ì»¬ë ‰ì…˜ ì´ë¦„ ìž…ë ¥',
+			'collections.addedToCollection' => 'ì»¬ë ‰ì…˜ì— ì¶”ê°€ë¨',
+			'collections.errorAddingToCollection' => 'ì»¬ë ‰ì…˜ì— ì¶”ê°€ ì‹¤íŒ¨',
+			'collections.created' => 'ì»¬ë ‰ì…˜ ìƒì„±ë¨',
+			'collections.removeFromCollection' => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±°',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => '${title}ì„/ë¥¼ ì´ ì»¬ë ‰ì…˜ì—ì„œ ì œê±° í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'collections.removedFromCollection' => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±°ë¨',
+			'collections.removeFromCollectionFailed' => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±° ì‹¤íŒ¨',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'ì»¬ë ‰ì…˜ì—ì„œ ì œê±° ì¤‘ ì˜¤ë¥˜ ë°œìƒ: ${error}',
+			'playlists.title' => 'í”Œë ˆì´ë¦¬ìŠ¤íŠ¸',
+			'playlists.playlist' => 'ìž¬ìƒ ëª©ë¡',
+			'playlists.noPlaylists' => 'ìž¬ìƒ ëª©ë¡ì„ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'playlists.create' => 'ìž¬ìƒ ëª©ë¡ ìƒì„±',
+			'playlists.playlistName' => 'ìž¬ìƒ ëª©ë¡ ì´ë¦„',
+			'playlists.enterPlaylistName' => 'ìž¬ìƒ ëª©ë¡ ì´ë¦„ ìž…ë ¥',
+			'playlists.delete' => 'ìž¬ìƒ ëª©ë¡ ì‚­ì œ',
+			'playlists.removeItem' => 'ìž¬ìƒ ëª©ë¡ì—ì„œ í•­ëª© ì œê±°',
+			'playlists.smartPlaylist' => 'ìŠ¤ë§ˆíŠ¸ ìž¬ìƒ ëª©ë¡',
+			'playlists.itemCount' => ({required Object count}) => '${count}ê°œ í•­ëª©',
+			'playlists.oneItem' => '1ê°œ í•­ëª©',
+			'playlists.emptyPlaylist' => 'ì´ ìž¬ìƒ ëª©ë¡ì€ ë¹„ì–´ ìžˆìŠµë‹ˆë‹¤',
+			'playlists.deleteConfirm' => 'ìž¬ìƒ ëª©ë¡ì„ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'playlists.deleteMessage' => ({required Object name}) => '"${name}"ì„(ë¥¼) ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'playlists.created' => 'ìž¬ìƒ ëª©ë¡ì´ ìƒì„± ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'playlists.deleted' => 'ìž¬ìƒ ëª©ë¡ì´ ì‚­ì œ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'playlists.itemAdded' => 'ìž¬ìƒ ëª©ë¡ì— ì¶”ê°€ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'playlists.itemRemoved' => 'ìž¬ìƒ ëª©ë¡ì—ì„œ ì œê±°ë¨',
+			'playlists.selectPlaylist' => 'ìž¬ìƒ ëª©ë¡ ì„ íƒ',
+			'playlists.errorCreating' => 'ìž¬ìƒ ëª©ë¡ ìƒì„± ì‹¤íŒ¨',
+			'playlists.errorDeleting' => 'ìž¬ìƒ ëª©ë¡ ì‚­ì œ ì‹¤íŒ¨',
+			'playlists.errorLoading' => 'ìž¬ìƒ ëª©ë¡ ë¡œë“œ ì‹¤íŒ¨',
+			'playlists.errorAdding' => 'ìž¬ìƒ ëª©ë¡ì— ì¶”ê°€ ì‹¤íŒ¨',
+			'playlists.errorReordering' => 'ìž¬ìƒ ëª©ë¡ í•­ëª© ìž¬ì •ë ¬ ì‹¤íŒ¨',
+			'playlists.errorRemoving' => 'ìž¬ìƒ ëª©ë¡ì—ì„œ ì œê±° ì‹¤íŒ¨',
+			'watchTogether.title' => 'í•¨ê»˜ ë³´ê¸°',
+			'watchTogether.description' => 'ì¹œêµ¬ ë° ê°€ì¡±ê³¼ ì½˜í…ì¸ ë¥¼ ë™ì‹œì— ì‹œì²­í•˜ì„¸ìš”',
+			'watchTogether.createSession' => 'ì„¸ì…˜ ìƒì„±',
+			'watchTogether.creating' => 'ìƒì„± ì¤‘...',
+			'watchTogether.joinSession' => 'ì„¸ì…˜ ì°¸ì—¬',
+			'watchTogether.joining' => 'ì°¸ê°€ ì¤‘...',
+			'watchTogether.controlMode' => 'ì œì–´ ëª¨ë“œ',
+			'watchTogether.controlModeQuestion' => 'ëˆ„ê°€ ìž¬ìƒì„ ì œì–´í•  ìˆ˜ ìžˆë‚˜ìš”?',
+			'watchTogether.hostOnly' => 'í˜¸ìŠ¤íŠ¸ë§Œ',
+			'watchTogether.anyone' => 'ëˆ„êµ¬ë‚˜',
+			'watchTogether.hostingSession' => 'ì„¸ì…˜ í˜¸ìŠ¤íŒ…',
+			'watchTogether.inSession' => 'ì„¸ì…˜ ì¤‘',
+			'watchTogether.sessionCode' => 'ì„¸ì…˜ ì½”ë“œ',
+			'watchTogether.hostControlsPlayback' => 'í˜¸ìŠ¤íŠ¸ ìž¬ìƒ ì œì–´',
+			'watchTogether.anyoneCanControl' => 'ëˆ„êµ¬ë‚˜ ìž¬ìƒ ì œì–´ ê°€ëŠ¥',
+			'watchTogether.hostControls' => 'í˜¸ìŠ¤íŠ¸ ì œì–´',
+			'watchTogether.anyoneControls' => 'ëˆ„êµ¬ë‚˜ ì œì–´',
+			'watchTogether.participants' => 'ì°¸ê°€ìž',
+			'watchTogether.host' => 'í˜¸ìŠ¤íŠ¸',
+			'watchTogether.hostBadge' => 'í˜¸ìŠ¤íŠ¸',
+			'watchTogether.youAreHost' => 'ë‹¹ì‹ ì€ í˜¸ìŠ¤íŠ¸ ìž…ë‹ˆë‹¤',
+			'watchTogether.watchingWithOthers' => 'ë‹¤ë¥¸ ì‚¬ëžŒê³¼ í•¨ê»˜ ì‹œì²­ ì¤‘',
+			'watchTogether.endSession' => 'ì„¸ì…˜ ì¢…ë£Œ',
+			'watchTogether.leaveSession' => 'ì„¸ì…˜ íƒˆí‡´',
+			'watchTogether.endSessionQuestion' => 'ì„¸ì…˜ì„ ì¢…ë£Œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'watchTogether.leaveSessionQuestion' => 'ì„¸ì…˜ì„ íƒˆí‡´ í•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'watchTogether.endSessionConfirm' => 'ì´ ìž‘ì—…ì€ ëª¨ë“  ì°¸ê°€ìžì˜ ì„¸ì…˜ì„ ì¢…ë£Œí•©ë‹ˆë‹¤.',
+			'watchTogether.leaveSessionConfirm' => 'ë‹¹ì‹ ì€ ì„¸ì…˜ì—ì„œ ì œê±°ë©ë‹ˆë‹¤.',
+			'watchTogether.endSessionConfirmOverlay' => 'ì´ê²ƒì€ ëª¨ë“  ì°¸ê°€ìžì˜ ì‹œì²­ ì„¸ì…˜ì„ ì¢…ë£Œí•©ë‹ˆë‹¤.',
+			'watchTogether.leaveSessionConfirmOverlay' => 'ì‹œì²­ ì„¸ì…˜ ì—°ê²°ì´ ëŠì–´ì§‘ë‹ˆë‹¤.',
+			'watchTogether.end' => 'ì¢…ë£Œ',
+			'watchTogether.leave' => 'ì´íƒˆ',
+			'watchTogether.syncing' => 'ë™ê¸°í™” ì¤‘...',
+			'watchTogether.joinWatchSession' => 'ì‹œì²­ ì„¸ì…˜ì— ì°¸ì—¬',
+			'watchTogether.enterCodeHint' => '8ìžë¦¬ ì½”ë“œ ìž…ë ¥',
+			'watchTogether.pasteFromClipboard' => 'í´ë¦½ë³´ë“œì—ì„œ ë¶™ì—¬ë„£ê¸°',
+			'watchTogether.pleaseEnterCode' => 'ì„¸ì…˜ ì½”ë“œë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
+			'watchTogether.codeMustBe8Chars' => 'ì„¸ì…˜ ì½”ë“œëŠ” ë°˜ë“œì‹œ 8ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤',
+			'watchTogether.joinInstructions' => 'í˜¸ìŠ¤íŠ¸ê°€ ê³µìœ í•œ ì„¸ì…˜ ì½”ë“œë¥¼ ìž…ë ¥í•˜ì—¬ ì‹œì²­ ì„¸ì…˜ì— ì°¸ì—¬í•˜ì„¸ìš”.',
+			'watchTogether.failedToCreate' => 'ì„¸ì…˜ ìƒì„± ì‹¤íŒ¨',
+			'watchTogether.failedToJoin' => 'ì„¸ì…˜ ì°¸ì—¬ ì‹¤íŒ¨',
+			'watchTogether.sessionCodeCopied' => 'ì„¸ì…˜ ì½”ë“œê°€ í´ë¦½ë³´ë“œì— ë³µì‚¬ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'watchTogether.relayUnreachable' => 'ë¦´ë ˆì´ ì„œë²„ì— ì—°ê²°í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ì¸í„°ë„· ì œê³µì—…ì²´ê°€ ì—°ê²°ì„ ì°¨ë‹¨í•˜ê³  ìžˆì„ ìˆ˜ ìžˆìŠµë‹ˆë‹¤. ì‹œë„í•´ ë³¼ ìˆ˜ ìžˆì§€ë§Œ í•¨ê»˜ ë³´ê¸°ê°€ ìž‘ë™í•˜ì§€ ì•Šì„ ìˆ˜ ìžˆìŠµë‹ˆë‹¤.',
+			'watchTogether.reconnectingToHost' => 'í˜¸ìŠ¤íŠ¸ì— ìž¬ì—°ê²° ì¤‘...',
+			'watchTogether.participantJoined' => ({required Object name}) => '${name}ë‹˜ì´ ì°¸ì—¬í–ˆìŠµë‹ˆë‹¤',
+			'watchTogether.participantLeft' => ({required Object name}) => '${name} left',
+			'watchTogether.invitations.button' => 'Invitations',
+			'watchTogether.invitations.buttonWithCount' => ({required Object count}) => 'Invitations (${count})',
+			'watchTogether.invitations.inviteFriend' => 'Invite friend',
+			'watchTogether.invitations.invitationSent' => 'Invitation sent',
+			'watchTogether.invitations.searchFriends' => 'Search friends',
+			'watchTogether.invitations.searchHint' => 'Type a name',
+			'watchTogether.invitations.noFriendsFound' => 'No friends found for this account',
+			'watchTogether.invitations.homeBadge' => 'Home',
+			'watchTogether.invitations.friendBadge' => 'Friend',
+			'watchTogether.invitations.inboxTitle' => 'Session invitations',
+			'watchTogether.invitations.noPending' => 'No pending invitations',
+			'watchTogether.invitations.sessionLine' => ({required Object sessionId}) => 'Session: ${sessionId}',
+			'watchTogether.invitations.mediaLine' => ({required Object mediaTitle}) => 'Media: ${mediaTitle}',
+			'watchTogether.invitations.incomingTitle' => 'Watch Together invitation',
+			'watchTogether.invitations.incomingBodyWithMedia' => ({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"',
+			'watchTogether.invitations.incomingBodyWithoutMedia' => ({required Object fromName}) => '${fromName} invited you to a Watch Together session',
+			'watchTogether.invitations.later' => 'Later',
+			'watchTogether.invitations.decline' => 'Decline',
+			'watchTogether.invitations.join' => 'Join',
+			'watchTogether.invitations.close' => 'Close',
+			'downloads.title' => 'ë‹¤ìš´ë¡œë“œ',
+			'downloads.manage' => 'ê´€ë¦¬',
+			'downloads.tvShows' => 'TV í”„ë¡œê·¸ëž¨',
+			'downloads.movies' => 'ì˜í™”',
+			'downloads.noDownloads' => 'ë‹¤ìš´ë¡œë“œ ì—†ìŒ',
+			'downloads.noDownloadsDescription' => 'ë‹¤ìš´ë¡œë“œí•œ ì½˜í…ì¸ ëŠ” ì˜¤í”„ë¼ì¸ ì‹œì²­ì„ ìœ„í•´ ì—¬ê¸°ì— í‘œì‹œë©ë‹ˆë‹¤',
+			'downloads.downloadNow' => 'ë‹¤ìš´ë¡œë“œ',
+			'downloads.deleteDownload' => 'ë‹¤ìš´ë¡œë“œ ì‚­ì œ',
+			'downloads.retryDownload' => 'ë‹¤ìš´ë¡œë“œ ìž¬ì‹œë„',
+			'downloads.downloadQueued' => 'ë‹¤ìš´ë¡œë“œ ëŒ€ê¸° ì¤‘',
+			'downloads.episodesQueued' => ({required Object count}) => '${count} ì—í”¼ì†Œë“œê°€ ë‹¤ìš´ë¡œë“œ ëŒ€ê¸°ì—´ì— ì¶”ê°€ ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'downloads.downloadDeleted' => 'ë‹¤ìš´ë¡œë“œ ì‚­ì œë¨',
+			'downloads.deleteConfirm' => ({required Object title}) => '"${title}"ë¥¼ ì‚­ì œ í•˜ì‹œê² ìŠµë‹ˆê¹Œ? ë‹¤ìš´ë¡œë“œí•œ íŒŒì¼ì´ ê¸°ê¸°ì—ì„œ ì‚­ì œë©ë‹ˆë‹¤.',
+			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '${title} ì‚­ì œ ì¤‘... (${current}/${total})',
+			'downloads.noDownloadsTree' => 'ë‹¤ìš´ë¡œë“œ ì—†ìŒ',
+			'downloads.pauseAll' => 'ëª¨ë‘ ì¼ì‹œì •ì§€',
+			'downloads.resumeAll' => 'ëª¨ë‘ ìž¬ê°œ',
+			'downloads.deleteAll' => 'ëª¨ë‘ ì‚­ì œ',
+			'shaders.title' => 'ì…°ì´ë”',
+			'shaders.noShaderDescription' => 'ë¹„ë””ì˜¤ í–¥ìƒ ì—†ìŒ',
+			'shaders.nvscalerDescription' => 'ë” ì„ ëª…í•œ ë¹„ë””ì˜¤ë¥¼ ìœ„í•œ NVIDIA ì´ë¯¸ì§€ ìŠ¤ì¼€ì¼ë§',
+			'shaders.qualityFast' => 'ë¹ ë¦„',
+			'shaders.qualityHQ' => 'ê³ í’ˆì§ˆ',
+			'shaders.mode' => 'ëª¨ë“œ',
 			'shaders.importShader' => 'Import Shader',
 			'shaders.customShaderDescription' => 'Custom GLSL shader',
 			'shaders.shaderImported' => 'Shader imported',
@@ -1952,165 +2002,165 @@ extension on TranslationsKo {
 			'shaders.deleteShader' => 'Delete Shader',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Delete "${name}"?',
 			'companionRemote.title' => 'Companion Remote',
-			'companionRemote.connectToDevice' => '기기에 연결',
-			'companionRemote.hostRemoteSession' => '원격 세션 호스트',
-			'companionRemote.controlThisDevice' => '휴대폰으로 이 기기를 제어하세요',
-			'companionRemote.remoteControl' => '원격 제어',
-			'companionRemote.controlDesktop' => '데스크톱 기기 제어',
-			'companionRemote.connectedTo' => ({required Object name}) => '${name}에 연결됨',
-			'companionRemote.session.creatingSession' => '원격 세션 생성 중...',
-			'companionRemote.session.failedToCreate' => '원격 세션 생성 실패:',
-			'companionRemote.session.noSession' => '사용 가능한 세션이 없습니다',
-			'companionRemote.session.scanQrCode' => 'QR 코드 스캔',
-			'companionRemote.session.orEnterManually' => '또는 수동으로 입력',
-			'companionRemote.session.hostAddress' => '호스트 주소',
-			'companionRemote.session.sessionId' => '세션 ID',
+			'companionRemote.connectToDevice' => 'ê¸°ê¸°ì— ì—°ê²°',
+			'companionRemote.hostRemoteSession' => 'ì›ê²© ì„¸ì…˜ í˜¸ìŠ¤íŠ¸',
+			'companionRemote.controlThisDevice' => 'íœ´ëŒ€í°ìœ¼ë¡œ ì´ ê¸°ê¸°ë¥¼ ì œì–´í•˜ì„¸ìš”',
+			'companionRemote.remoteControl' => 'ì›ê²© ì œì–´',
+			'companionRemote.controlDesktop' => 'ë°ìŠ¤í¬í†± ê¸°ê¸° ì œì–´',
+			'companionRemote.connectedTo' => ({required Object name}) => '${name}ì— ì—°ê²°ë¨',
+			'companionRemote.session.creatingSession' => 'ì›ê²© ì„¸ì…˜ ìƒì„± ì¤‘...',
+			'companionRemote.session.failedToCreate' => 'ì›ê²© ì„¸ì…˜ ìƒì„± ì‹¤íŒ¨:',
+			'companionRemote.session.noSession' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì„¸ì…˜ì´ ì—†ìŠµë‹ˆë‹¤',
+			'companionRemote.session.scanQrCode' => 'QR ì½”ë“œ ìŠ¤ìº”',
+			'companionRemote.session.orEnterManually' => 'ë˜ëŠ” ìˆ˜ë™ìœ¼ë¡œ ìž…ë ¥',
+			'companionRemote.session.hostAddress' => 'í˜¸ìŠ¤íŠ¸ ì£¼ì†Œ',
+			'companionRemote.session.sessionId' => 'ì„¸ì…˜ ID',
 			'companionRemote.session.pin' => 'PIN',
-			'companionRemote.session.connected' => '연결됨',
-			'companionRemote.session.waitingForConnection' => '연결 대기 중...',
-			'companionRemote.session.usePhoneToControl' => '모바일 기기로 이 앱을 제어하세요',
-			'companionRemote.session.copiedToClipboard' => ({required Object label}) => '${label}이(가) 클립보드에 복사되었습니다',
-			'companionRemote.session.copyToClipboard' => '클립보드에 복사',
-			'companionRemote.session.newSession' => '새 세션',
-			'companionRemote.session.minimize' => '최소화',
-			'companionRemote.pairing.scan' => '스캔',
-			'companionRemote.pairing.manual' => '수동',
-			'companionRemote.pairing.pairWithDesktop' => '데스크톱과 페어링',
-			'companionRemote.pairing.enterSessionDetails' => '데스크톱 기기에 표시된 세션 정보를 입력하세요',
+			'companionRemote.session.connected' => 'ì—°ê²°ë¨',
+			'companionRemote.session.waitingForConnection' => 'ì—°ê²° ëŒ€ê¸° ì¤‘...',
+			'companionRemote.session.usePhoneToControl' => 'ëª¨ë°”ì¼ ê¸°ê¸°ë¡œ ì´ ì•±ì„ ì œì–´í•˜ì„¸ìš”',
+			'companionRemote.session.copiedToClipboard' => ({required Object label}) => '${label}ì´(ê°€) í´ë¦½ë³´ë“œì— ë³µì‚¬ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'companionRemote.session.copyToClipboard' => 'í´ë¦½ë³´ë“œì— ë³µì‚¬',
+			'companionRemote.session.newSession' => 'ìƒˆ ì„¸ì…˜',
+			'companionRemote.session.minimize' => 'ìµœì†Œí™”',
+			'companionRemote.pairing.scan' => 'ìŠ¤ìº”',
+			'companionRemote.pairing.manual' => 'ìˆ˜ë™',
+			'companionRemote.pairing.pairWithDesktop' => 'ë°ìŠ¤í¬í†±ê³¼ íŽ˜ì–´ë§',
+			'companionRemote.pairing.enterSessionDetails' => 'ë°ìŠ¤í¬í†± ê¸°ê¸°ì— í‘œì‹œëœ ì„¸ì…˜ ì •ë³´ë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.sessionIdHint' => '8자리 세션 ID 입력',
-			'companionRemote.pairing.pinHint' => '6자리 PIN 입력',
-			'companionRemote.pairing.connecting' => '연결 중...',
-			'companionRemote.pairing.tips' => '팁',
-			'companionRemote.pairing.tipDesktop' => '데스크톱에서 Plezy를 열고 설정 또는 메뉴에서 Companion Remote를 활성화하세요',
-			'companionRemote.pairing.tipScan' => '스캔 탭을 사용하여 데스크톱의 QR 코드를 스캔하면 빠르게 페어링할 수 있습니다',
-			'companionRemote.pairing.tipWifi' => '두 기기가 동일한 WiFi 네트워크에 연결되어 있는지 확인하세요',
-			'companionRemote.pairing.cameraPermissionRequired' => 'QR 코드를 스캔하려면 카메라 권한이 필요합니다.\n기기 설정에서 카메라 접근을 허용해 주세요.',
-			'companionRemote.pairing.cameraError' => ({required Object error}) => '카메라를 시작할 수 없습니다: ${error}',
-			'companionRemote.pairing.scanInstruction' => '데스크톱에 표시된 QR 코드에 카메라를 향하세요',
-			'companionRemote.pairing.invalidQrCode' => '유효하지 않은 QR 코드 형식',
-			'companionRemote.pairing.validationHostRequired' => '호스트 주소를 입력하세요',
-			'companionRemote.pairing.validationHostFormat' => 'IP:포트 형식이어야 합니다 (예: 192.168.1.100:48632)',
-			'companionRemote.pairing.validationSessionIdRequired' => '세션 ID를 입력하세요',
-			'companionRemote.pairing.validationSessionIdLength' => '세션 ID는 8자리여야 합니다',
-			'companionRemote.pairing.validationPinRequired' => 'PIN을 입력하세요',
-			'companionRemote.pairing.validationPinLength' => 'PIN은 6자리여야 합니다',
-			'companionRemote.pairing.connectionTimedOut' => '연결 시간이 초과되었습니다. 세션 ID와 PIN을 확인하세요.',
-			'companionRemote.pairing.sessionNotFound' => '세션을 찾을 수 없습니다. 자격 증명을 확인하세요.',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => '연결 실패: ${error}',
-			'companionRemote.remote.disconnectConfirm' => '원격 세션 연결을 해제하시겠습니까?',
-			'companionRemote.remote.reconnecting' => '재연결 중...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => '${current}/5 시도 중',
-			'companionRemote.remote.retryNow' => '지금 재시도',
-			'companionRemote.remote.connectionError' => '연결 오류',
-			'companionRemote.remote.notConnected' => '연결되지 않음',
-			'companionRemote.remote.tabRemote' => '리모컨',
-			'companionRemote.remote.tabPlay' => '재생',
-			'companionRemote.remote.tabMore' => '더 보기',
-			'companionRemote.remote.menu' => '메뉴',
-			'companionRemote.remote.tabNavigation' => '탭 탐색',
-			'companionRemote.remote.tabDiscover' => '발견',
-			'companionRemote.remote.tabLibraries' => '미디어 라이브러리',
-			'companionRemote.remote.tabSearch' => '검색',
-			'companionRemote.remote.tabDownloads' => '다운로드',
-			'companionRemote.remote.tabSettings' => '설정',
-			'companionRemote.remote.previous' => '이전',
-			'companionRemote.remote.playPause' => '재생/일시정지',
-			'companionRemote.remote.next' => '다음',
-			'companionRemote.remote.seekBack' => '되감기',
-			'companionRemote.remote.stop' => '정지',
-			'companionRemote.remote.seekForward' => '빨리감기',
-			'companionRemote.remote.volume' => '볼륨',
-			'companionRemote.remote.volumeDown' => '줄이기',
-			'companionRemote.remote.volumeUp' => '높이기',
-			'companionRemote.remote.fullscreen' => '전체 화면',
-			'companionRemote.remote.subtitles' => '자막',
-			'companionRemote.remote.audio' => '오디오',
-			'companionRemote.remote.searchHint' => '데스크톱에서 검색...',
-			'videoSettings.playbackSettings' => '재생 설정',
-			'videoSettings.playbackSpeed' => '재생 속도',
-			'videoSettings.sleepTimer' => '취침 타이머',
-			'videoSettings.audioSync' => '오디오 동기화',
-			'videoSettings.subtitleSync' => '자막 동기화',
+			'companionRemote.pairing.sessionIdHint' => '8ìžë¦¬ ì„¸ì…˜ ID ìž…ë ¥',
+			'companionRemote.pairing.pinHint' => '6ìžë¦¬ PIN ìž…ë ¥',
+			'companionRemote.pairing.connecting' => 'ì—°ê²° ì¤‘...',
+			'companionRemote.pairing.tips' => 'íŒ',
+			'companionRemote.pairing.tipDesktop' => 'ë°ìŠ¤í¬í†±ì—ì„œ Plezyë¥¼ ì—´ê³  ì„¤ì • ë˜ëŠ” ë©”ë‰´ì—ì„œ Companion Remoteë¥¼ í™œì„±í™”í•˜ì„¸ìš”',
+			'companionRemote.pairing.tipScan' => 'ìŠ¤ìº” íƒ­ì„ ì‚¬ìš©í•˜ì—¬ ë°ìŠ¤í¬í†±ì˜ QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ë©´ ë¹ ë¥´ê²Œ íŽ˜ì–´ë§í•  ìˆ˜ ìžˆìŠµë‹ˆë‹¤',
+			'companionRemote.pairing.tipWifi' => 'ë‘ ê¸°ê¸°ê°€ ë™ì¼í•œ WiFi ë„¤íŠ¸ì›Œí¬ì— ì—°ê²°ë˜ì–´ ìžˆëŠ”ì§€ í™•ì¸í•˜ì„¸ìš”',
+			'companionRemote.pairing.cameraPermissionRequired' => 'QR ì½”ë“œë¥¼ ìŠ¤ìº”í•˜ë ¤ë©´ ì¹´ë©”ë¼ ê¶Œí•œì´ í•„ìš”í•©ë‹ˆë‹¤.\nê¸°ê¸° ì„¤ì •ì—ì„œ ì¹´ë©”ë¼ ì ‘ê·¼ì„ í—ˆìš©í•´ ì£¼ì„¸ìš”.',
+			'companionRemote.pairing.cameraError' => ({required Object error}) => 'ì¹´ë©”ë¼ë¥¼ ì‹œìž‘í•  ìˆ˜ ì—†ìŠµë‹ˆë‹¤: ${error}',
+			'companionRemote.pairing.scanInstruction' => 'ë°ìŠ¤í¬í†±ì— í‘œì‹œëœ QR ì½”ë“œì— ì¹´ë©”ë¼ë¥¼ í–¥í•˜ì„¸ìš”',
+			'companionRemote.pairing.invalidQrCode' => 'ìœ íš¨í•˜ì§€ ì•Šì€ QR ì½”ë“œ í˜•ì‹',
+			'companionRemote.pairing.validationHostRequired' => 'í˜¸ìŠ¤íŠ¸ ì£¼ì†Œë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
+			'companionRemote.pairing.validationHostFormat' => 'IP:í¬íŠ¸ í˜•ì‹ì´ì–´ì•¼ í•©ë‹ˆë‹¤ (ì˜ˆ: 192.168.1.100:48632)',
+			'companionRemote.pairing.validationSessionIdRequired' => 'ì„¸ì…˜ IDë¥¼ ìž…ë ¥í•˜ì„¸ìš”',
+			'companionRemote.pairing.validationSessionIdLength' => 'ì„¸ì…˜ IDëŠ” 8ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤',
+			'companionRemote.pairing.validationPinRequired' => 'PINì„ ìž…ë ¥í•˜ì„¸ìš”',
+			'companionRemote.pairing.validationPinLength' => 'PINì€ 6ìžë¦¬ì—¬ì•¼ í•©ë‹ˆë‹¤',
+			'companionRemote.pairing.connectionTimedOut' => 'ì—°ê²° ì‹œê°„ì´ ì´ˆê³¼ë˜ì—ˆìŠµë‹ˆë‹¤. ì„¸ì…˜ IDì™€ PINì„ í™•ì¸í•˜ì„¸ìš”.',
+			'companionRemote.pairing.sessionNotFound' => 'ì„¸ì…˜ì„ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤. ìžê²© ì¦ëª…ì„ í™•ì¸í•˜ì„¸ìš”.',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'ì—°ê²° ì‹¤íŒ¨: ${error}',
+			'companionRemote.remote.disconnectConfirm' => 'ì›ê²© ì„¸ì…˜ ì—°ê²°ì„ í•´ì œí•˜ì‹œê² ìŠµë‹ˆê¹Œ?',
+			'companionRemote.remote.reconnecting' => 'ìž¬ì—°ê²° ì¤‘...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => '${current}/5 ì‹œë„ ì¤‘',
+			'companionRemote.remote.retryNow' => 'ì§€ê¸ˆ ìž¬ì‹œë„',
+			'companionRemote.remote.connectionError' => 'ì—°ê²° ì˜¤ë¥˜',
+			'companionRemote.remote.notConnected' => 'ì—°ê²°ë˜ì§€ ì•ŠìŒ',
+			'companionRemote.remote.tabRemote' => 'ë¦¬ëª¨ì»¨',
+			'companionRemote.remote.tabPlay' => 'ìž¬ìƒ',
+			'companionRemote.remote.tabMore' => 'ë” ë³´ê¸°',
+			'companionRemote.remote.menu' => 'ë©”ë‰´',
+			'companionRemote.remote.tabNavigation' => 'íƒ­ íƒìƒ‰',
+			'companionRemote.remote.tabDiscover' => 'ë°œê²¬',
+			'companionRemote.remote.tabLibraries' => 'ë¯¸ë””ì–´ ë¼ì´ë¸ŒëŸ¬ë¦¬',
+			'companionRemote.remote.tabSearch' => 'ê²€ìƒ‰',
+			'companionRemote.remote.tabDownloads' => 'ë‹¤ìš´ë¡œë“œ',
+			'companionRemote.remote.tabSettings' => 'ì„¤ì •',
+			'companionRemote.remote.previous' => 'ì´ì „',
+			'companionRemote.remote.playPause' => 'ìž¬ìƒ/ì¼ì‹œì •ì§€',
+			'companionRemote.remote.next' => 'ë‹¤ìŒ',
+			'companionRemote.remote.seekBack' => 'ë˜ê°ê¸°',
+			'companionRemote.remote.stop' => 'ì •ì§€',
+			'companionRemote.remote.seekForward' => 'ë¹¨ë¦¬ê°ê¸°',
+			'companionRemote.remote.volume' => 'ë³¼ë¥¨',
+			'companionRemote.remote.volumeDown' => 'ì¤„ì´ê¸°',
+			'companionRemote.remote.volumeUp' => 'ë†’ì´ê¸°',
+			'companionRemote.remote.fullscreen' => 'ì „ì²´ í™”ë©´',
+			'companionRemote.remote.subtitles' => 'ìžë§‰',
+			'companionRemote.remote.audio' => 'ì˜¤ë””ì˜¤',
+			'companionRemote.remote.searchHint' => 'ë°ìŠ¤í¬í†±ì—ì„œ ê²€ìƒ‰...',
+			'videoSettings.playbackSettings' => 'ìž¬ìƒ ì„¤ì •',
+			'videoSettings.playbackSpeed' => 'ìž¬ìƒ ì†ë„',
+			'videoSettings.sleepTimer' => 'ì·¨ì¹¨ íƒ€ì´ë¨¸',
+			'videoSettings.audioSync' => 'ì˜¤ë””ì˜¤ ë™ê¸°í™”',
+			'videoSettings.subtitleSync' => 'ìžë§‰ ë™ê¸°í™”',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.audioOutput' => '오디오 출력',
-			'videoSettings.performanceOverlay' => '성능 오버레이',
-			'videoSettings.audioPassthrough' => '오디오 패스스루',
-			'videoSettings.audioNormalization' => '오디오 정규화',
-			'externalPlayer.title' => '외부 플레이어',
-			'externalPlayer.useExternalPlayer' => '외부 플레이어 사용',
-			'externalPlayer.useExternalPlayerDescription' => '내장 플레이어 대신 외부 앱에서 동영상 열기',
-			'externalPlayer.selectPlayer' => '플레이어 선택',
-			'externalPlayer.systemDefault' => '시스템 기본값',
-			'externalPlayer.addCustomPlayer' => '사용자 정의 플레이어 추가',
-			'externalPlayer.playerName' => '플레이어 이름',
-			'externalPlayer.playerCommand' => '명령어',
-			'externalPlayer.playerPackage' => '패키지 이름',
-			'externalPlayer.playerUrlScheme' => 'URL 스킴',
-			'externalPlayer.customPlayer' => '사용자 정의 플레이어',
-			'externalPlayer.off' => '꺼짐',
-			'externalPlayer.launchFailed' => '외부 플레이어를 열 수 없습니다',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name}이(가) 설치되어 있지 않습니다',
-			'externalPlayer.playInExternalPlayer' => '외부 플레이어에서 재생',
-			'metadataEdit.editMetadata' => '편집...',
-			'metadataEdit.screenTitle' => '메타데이터 편집',
-			'metadataEdit.basicInfo' => '기본 정보',
-			'metadataEdit.artwork' => '아트워크',
-			'metadataEdit.advancedSettings' => '고급 설정',
-			'metadataEdit.title' => '제목',
-			'metadataEdit.sortTitle' => '정렬 제목',
-			'metadataEdit.originalTitle' => '원제',
-			'metadataEdit.releaseDate' => '출시일',
-			'metadataEdit.contentRating' => '콘텐츠 등급',
-			'metadataEdit.studio' => '스튜디오',
-			'metadataEdit.tagline' => '태그라인',
-			'metadataEdit.summary' => '줄거리',
-			'metadataEdit.poster' => '포스터',
-			'metadataEdit.background' => '배경',
-			'metadataEdit.selectPoster' => '포스터 선택',
-			'metadataEdit.selectBackground' => '배경 선택',
-			'metadataEdit.fromUrl' => 'URL에서',
-			'metadataEdit.uploadFile' => '파일 업로드',
-			'metadataEdit.enterImageUrl' => '이미지 URL 입력',
-			'metadataEdit.imageUrl' => '이미지 URL',
-			'metadataEdit.metadataUpdated' => '메타데이터가 업데이트되었습니다',
-			'metadataEdit.metadataUpdateFailed' => '메타데이터 업데이트 실패',
-			'metadataEdit.artworkUpdated' => '아트워크가 업데이트되었습니다',
-			'metadataEdit.artworkUpdateFailed' => '아트워크 업데이트 실패',
-			'metadataEdit.noArtworkAvailable' => '사용 가능한 아트워크 없음',
-			'metadataEdit.notSet' => '설정되지 않음',
-			'metadataEdit.libraryDefault' => '라이브러리 기본값',
-			'metadataEdit.accountDefault' => '계정 기본값',
-			'metadataEdit.seriesDefault' => '시리즈 기본값',
-			'metadataEdit.episodeSorting' => '에피소드 정렬',
-			'metadataEdit.oldestFirst' => '오래된 순',
-			'metadataEdit.newestFirst' => '최신 순',
-			'metadataEdit.keep' => '유지',
-			'metadataEdit.allEpisodes' => '모든 에피소드',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => '최신 에피소드 ${count}개',
-			'metadataEdit.latestEpisode' => '최신 에피소드',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => '최근 ${count}일 내 추가된 에피소드',
-			'metadataEdit.deleteAfterPlaying' => '재생 후 에피소드 삭제',
-			'metadataEdit.never' => '안 함',
-			'metadataEdit.afterADay' => '하루 후',
-			'metadataEdit.afterAWeek' => '일주일 후',
-			'metadataEdit.afterAMonth' => '한 달 후',
-			'metadataEdit.onNextRefresh' => '다음 새로고침 시',
-			'metadataEdit.seasons' => '시즌',
-			'metadataEdit.show' => '표시',
-			'metadataEdit.hide' => '숨기기',
-			'metadataEdit.episodeOrdering' => '에피소드 순서',
-			'metadataEdit.tmdbAiring' => 'The Movie Database (방영순)',
-			'metadataEdit.tvdbAiring' => 'TheTVDB (방영순)',
-			'metadataEdit.tvdbAbsolute' => 'TheTVDB (절대순)',
-			'metadataEdit.metadataLanguage' => '메타데이터 언어',
-			'metadataEdit.useOriginalTitle' => '원제 사용',
-			'metadataEdit.preferredAudioLanguage' => '선호 오디오 언어',
-			'metadataEdit.preferredSubtitleLanguage' => '선호 자막 언어',
-			'metadataEdit.subtitleMode' => '자막 자동 선택 모드',
-			'metadataEdit.manuallySelected' => '수동 선택',
-			'metadataEdit.shownWithForeignAudio' => '외국어 오디오 시 표시',
-			'metadataEdit.alwaysEnabled' => '항상 활성화',
+			'videoSettings.audioOutput' => 'ì˜¤ë””ì˜¤ ì¶œë ¥',
+			'videoSettings.performanceOverlay' => 'ì„±ëŠ¥ ì˜¤ë²„ë ˆì´',
+			'videoSettings.audioPassthrough' => 'ì˜¤ë””ì˜¤ íŒ¨ìŠ¤ìŠ¤ë£¨',
+			'videoSettings.audioNormalization' => 'ì˜¤ë””ì˜¤ ì •ê·œí™”',
+			'externalPlayer.title' => 'ì™¸ë¶€ í”Œë ˆì´ì–´',
+			'externalPlayer.useExternalPlayer' => 'ì™¸ë¶€ í”Œë ˆì´ì–´ ì‚¬ìš©',
+			'externalPlayer.useExternalPlayerDescription' => 'ë‚´ìž¥ í”Œë ˆì´ì–´ ëŒ€ì‹  ì™¸ë¶€ ì•±ì—ì„œ ë™ì˜ìƒ ì—´ê¸°',
+			'externalPlayer.selectPlayer' => 'í”Œë ˆì´ì–´ ì„ íƒ',
+			'externalPlayer.systemDefault' => 'ì‹œìŠ¤í…œ ê¸°ë³¸ê°’',
+			'externalPlayer.addCustomPlayer' => 'ì‚¬ìš©ìž ì •ì˜ í”Œë ˆì´ì–´ ì¶”ê°€',
+			'externalPlayer.playerName' => 'í”Œë ˆì´ì–´ ì´ë¦„',
+			'externalPlayer.playerCommand' => 'ëª…ë ¹ì–´',
+			'externalPlayer.playerPackage' => 'íŒ¨í‚¤ì§€ ì´ë¦„',
+			'externalPlayer.playerUrlScheme' => 'URL ìŠ¤í‚´',
+			'externalPlayer.customPlayer' => 'ì‚¬ìš©ìž ì •ì˜ í”Œë ˆì´ì–´',
+			'externalPlayer.off' => 'êº¼ì§',
+			'externalPlayer.launchFailed' => 'ì™¸ë¶€ í”Œë ˆì´ì–´ë¥¼ ì—´ ìˆ˜ ì—†ìŠµë‹ˆë‹¤',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name}ì´(ê°€) ì„¤ì¹˜ë˜ì–´ ìžˆì§€ ì•ŠìŠµë‹ˆë‹¤',
+			'externalPlayer.playInExternalPlayer' => 'ì™¸ë¶€ í”Œë ˆì´ì–´ì—ì„œ ìž¬ìƒ',
+			'metadataEdit.editMetadata' => 'íŽ¸ì§‘...',
+			'metadataEdit.screenTitle' => 'ë©”íƒ€ë°ì´í„° íŽ¸ì§‘',
+			'metadataEdit.basicInfo' => 'ê¸°ë³¸ ì •ë³´',
+			'metadataEdit.artwork' => 'ì•„íŠ¸ì›Œí¬',
+			'metadataEdit.advancedSettings' => 'ê³ ê¸‰ ì„¤ì •',
+			'metadataEdit.title' => 'ì œëª©',
+			'metadataEdit.sortTitle' => 'ì •ë ¬ ì œëª©',
+			'metadataEdit.originalTitle' => 'ì›ì œ',
+			'metadataEdit.releaseDate' => 'ì¶œì‹œì¼',
+			'metadataEdit.contentRating' => 'ì½˜í…ì¸  ë“±ê¸‰',
+			'metadataEdit.studio' => 'ìŠ¤íŠœë””ì˜¤',
+			'metadataEdit.tagline' => 'íƒœê·¸ë¼ì¸',
+			'metadataEdit.summary' => 'ì¤„ê±°ë¦¬',
+			'metadataEdit.poster' => 'í¬ìŠ¤í„°',
+			'metadataEdit.background' => 'ë°°ê²½',
+			'metadataEdit.selectPoster' => 'í¬ìŠ¤í„° ì„ íƒ',
+			'metadataEdit.selectBackground' => 'ë°°ê²½ ì„ íƒ',
+			'metadataEdit.fromUrl' => 'URLì—ì„œ',
+			'metadataEdit.uploadFile' => 'íŒŒì¼ ì—…ë¡œë“œ',
+			'metadataEdit.enterImageUrl' => 'ì´ë¯¸ì§€ URL ìž…ë ¥',
+			'metadataEdit.imageUrl' => 'ì´ë¯¸ì§€ URL',
+			'metadataEdit.metadataUpdated' => 'ë©”íƒ€ë°ì´í„°ê°€ ì—…ë°ì´íŠ¸ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'metadataEdit.metadataUpdateFailed' => 'ë©”íƒ€ë°ì´í„° ì—…ë°ì´íŠ¸ ì‹¤íŒ¨',
+			'metadataEdit.artworkUpdated' => 'ì•„íŠ¸ì›Œí¬ê°€ ì—…ë°ì´íŠ¸ë˜ì—ˆìŠµë‹ˆë‹¤',
+			'metadataEdit.artworkUpdateFailed' => 'ì•„íŠ¸ì›Œí¬ ì—…ë°ì´íŠ¸ ì‹¤íŒ¨',
+			'metadataEdit.noArtworkAvailable' => 'ì‚¬ìš© ê°€ëŠ¥í•œ ì•„íŠ¸ì›Œí¬ ì—†ìŒ',
+			'metadataEdit.notSet' => 'ì„¤ì •ë˜ì§€ ì•ŠìŒ',
+			'metadataEdit.libraryDefault' => 'ë¼ì´ë¸ŒëŸ¬ë¦¬ ê¸°ë³¸ê°’',
+			'metadataEdit.accountDefault' => 'ê³„ì • ê¸°ë³¸ê°’',
+			'metadataEdit.seriesDefault' => 'ì‹œë¦¬ì¦ˆ ê¸°ë³¸ê°’',
+			'metadataEdit.episodeSorting' => 'ì—í”¼ì†Œë“œ ì •ë ¬',
+			'metadataEdit.oldestFirst' => 'ì˜¤ëž˜ëœ ìˆœ',
+			'metadataEdit.newestFirst' => 'ìµœì‹  ìˆœ',
+			'metadataEdit.keep' => 'ìœ ì§€',
+			'metadataEdit.allEpisodes' => 'ëª¨ë“  ì—í”¼ì†Œë“œ',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => 'ìµœì‹  ì—í”¼ì†Œë“œ ${count}ê°œ',
+			'metadataEdit.latestEpisode' => 'ìµœì‹  ì—í”¼ì†Œë“œ',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'ìµœê·¼ ${count}ì¼ ë‚´ ì¶”ê°€ëœ ì—í”¼ì†Œë“œ',
+			'metadataEdit.deleteAfterPlaying' => 'ìž¬ìƒ í›„ ì—í”¼ì†Œë“œ ì‚­ì œ',
+			'metadataEdit.never' => 'ì•ˆ í•¨',
+			'metadataEdit.afterADay' => 'í•˜ë£¨ í›„',
+			'metadataEdit.afterAWeek' => 'ì¼ì£¼ì¼ í›„',
+			'metadataEdit.afterAMonth' => 'í•œ ë‹¬ í›„',
+			'metadataEdit.onNextRefresh' => 'ë‹¤ìŒ ìƒˆë¡œê³ ì¹¨ ì‹œ',
+			'metadataEdit.seasons' => 'ì‹œì¦Œ',
+			'metadataEdit.show' => 'í‘œì‹œ',
+			'metadataEdit.hide' => 'ìˆ¨ê¸°ê¸°',
+			'metadataEdit.episodeOrdering' => 'ì—í”¼ì†Œë“œ ìˆœì„œ',
+			'metadataEdit.tmdbAiring' => 'The Movie Database (ë°©ì˜ìˆœ)',
+			'metadataEdit.tvdbAiring' => 'TheTVDB (ë°©ì˜ìˆœ)',
+			'metadataEdit.tvdbAbsolute' => 'TheTVDB (ì ˆëŒ€ìˆœ)',
+			'metadataEdit.metadataLanguage' => 'ë©”íƒ€ë°ì´í„° ì–¸ì–´',
+			'metadataEdit.useOriginalTitle' => 'ì›ì œ ì‚¬ìš©',
+			'metadataEdit.preferredAudioLanguage' => 'ì„ í˜¸ ì˜¤ë””ì˜¤ ì–¸ì–´',
+			'metadataEdit.preferredSubtitleLanguage' => 'ì„ í˜¸ ìžë§‰ ì–¸ì–´',
+			'metadataEdit.subtitleMode' => 'ìžë§‰ ìžë™ ì„ íƒ ëª¨ë“œ',
+			'metadataEdit.manuallySelected' => 'ìˆ˜ë™ ì„ íƒ',
+			'metadataEdit.shownWithForeignAudio' => 'ì™¸êµ­ì–´ ì˜¤ë””ì˜¤ ì‹œ í‘œì‹œ',
+			'metadataEdit.alwaysEnabled' => 'í•­ìƒ í™œì„±í™”',
 			_ => null,
 		};
 	}

@@ -2113,6 +2113,8 @@ class TranslationsWatchTogetherEn {
 
 	/// en: '${name} left'
 	String participantLeft({required Object name}) => '${name} left';
+
+	late final TranslationsWatchTogetherInvitationsEn invitations = TranslationsWatchTogetherInvitationsEn._(_root);
 }
 
 // Path: downloads
@@ -2678,6 +2680,75 @@ class TranslationsLibrariesGroupingsEn {
 
 	/// en: 'Folders'
 	String get folders => 'Folders';
+}
+
+// Path: watchTogether.invitations
+class TranslationsWatchTogetherInvitationsEn {
+	TranslationsWatchTogetherInvitationsEn._(this._root);
+
+	final Translations _root; // ignore: unused_field
+
+	// Translations
+
+	/// en: 'Invitations'
+	String get button => 'Invitations';
+
+	/// en: 'Invitations (${count})'
+	String buttonWithCount({required Object count}) => 'Invitations (${count})';
+
+	/// en: 'Invite friend'
+	String get inviteFriend => 'Invite friend';
+
+	/// en: 'Invitation sent'
+	String get invitationSent => 'Invitation sent';
+
+	/// en: 'Search friends'
+	String get searchFriends => 'Search friends';
+
+	/// en: 'Type a name'
+	String get searchHint => 'Type a name';
+
+	/// en: 'No friends found for this account'
+	String get noFriendsFound => 'No friends found for this account';
+
+	/// en: 'Home'
+	String get homeBadge => 'Home';
+
+	/// en: 'Friend'
+	String get friendBadge => 'Friend';
+
+	/// en: 'Session invitations'
+	String get inboxTitle => 'Session invitations';
+
+	/// en: 'No pending invitations'
+	String get noPending => 'No pending invitations';
+
+	/// en: 'Session: ${sessionId}'
+	String sessionLine({required Object sessionId}) => 'Session: ${sessionId}';
+
+	/// en: 'Media: ${mediaTitle}'
+	String mediaLine({required Object mediaTitle}) => 'Media: ${mediaTitle}';
+
+	/// en: 'Watch Together invitation'
+	String get incomingTitle => 'Watch Together invitation';
+
+	/// en: '${fromName} invited you to watch "${mediaTitle}"'
+	String incomingBodyWithMedia({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"';
+
+	/// en: '${fromName} invited you to a Watch Together session'
+	String incomingBodyWithoutMedia({required Object fromName}) => '${fromName} invited you to a Watch Together session';
+
+	/// en: 'Later'
+	String get later => 'Later';
+
+	/// en: 'Decline'
+	String get decline => 'Decline';
+
+	/// en: 'Join'
+	String get join => 'Join';
+
+	/// en: 'Close'
+	String get close => 'Close';
 }
 
 // Path: companionRemote.session
@@ -3540,6 +3611,26 @@ extension on Translations {
 			'watchTogether.reconnectingToHost' => 'Reconnecting to host...',
 			'watchTogether.participantJoined' => ({required Object name}) => '${name} joined',
 			'watchTogether.participantLeft' => ({required Object name}) => '${name} left',
+			'watchTogether.invitations.button' => 'Invitations',
+			'watchTogether.invitations.buttonWithCount' => ({required Object count}) => 'Invitations (${count})',
+			'watchTogether.invitations.inviteFriend' => 'Invite friend',
+			'watchTogether.invitations.invitationSent' => 'Invitation sent',
+			'watchTogether.invitations.searchFriends' => 'Search friends',
+			'watchTogether.invitations.searchHint' => 'Type a name',
+			'watchTogether.invitations.noFriendsFound' => 'No friends found for this account',
+			'watchTogether.invitations.homeBadge' => 'Home',
+			'watchTogether.invitations.friendBadge' => 'Friend',
+			'watchTogether.invitations.inboxTitle' => 'Session invitations',
+			'watchTogether.invitations.noPending' => 'No pending invitations',
+			'watchTogether.invitations.sessionLine' => ({required Object sessionId}) => 'Session: ${sessionId}',
+			'watchTogether.invitations.mediaLine' => ({required Object mediaTitle}) => 'Media: ${mediaTitle}',
+			'watchTogether.invitations.incomingTitle' => 'Watch Together invitation',
+			'watchTogether.invitations.incomingBodyWithMedia' => ({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"',
+			'watchTogether.invitations.incomingBodyWithoutMedia' => ({required Object fromName}) => '${fromName} invited you to a Watch Together session',
+			'watchTogether.invitations.later' => 'Later',
+			'watchTogether.invitations.decline' => 'Decline',
+			'watchTogether.invitations.join' => 'Join',
+			'watchTogether.invitations.close' => 'Close',
 			'downloads.title' => 'Downloads',
 			'downloads.manage' => 'Manage',
 			'downloads.tvShows' => 'TV Shows',

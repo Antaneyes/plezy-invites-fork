@@ -208,6 +208,32 @@ class PlexAuthService {
     return PlexHome.fromJson(response.data as Map<String, dynamic>);
   }
 
+  /// Get Plex friends / shared users for social features (best-effort).
+  ///
+  /// Plex may return either a raw list or an object containing a users/friends list,
+  /// depending on API version.
+  Future<List<Map<String, dynamic>>> getFriends(String authToken) async {
+    final response = await _dio.get('$_clientsApi/friends', options: _getCommonOptions(authToken: authToken));
+    final data = response.data;
+
+    if (data is List) {
+      return data.whereType<Map<String, dynamic>>().toList();
+    }
+
+    if (data is Map<String, dynamic>) {
+      final users = data['users'];
+      if (users is List) {
+        return users.whereType<Map<String, dynamic>>().toList();
+      }
+      final friends = data['friends'];
+      if (friends is List) {
+        return friends.whereType<Map<String, dynamic>>().toList();
+      }
+    }
+
+    return const [];
+  }
+
   /// Switch to a different user in the home
   Future<UserSwitchResponse> switchToUser(String userUUID, String currentToken, {String? pin}) async {
     final queryParams = {
@@ -457,7 +483,12 @@ class PlexServer {
       appLogger.d('Running connection race to find first working endpoint', error: {'candidateCount': totalCandidates});
 
       for (final candidate in candidates) {
-        PlexClient.testConnectionWithLatency(candidate.url, accessToken, timeout: raceTimeout, clientIdentifier: clientIdentifier).then((result) {
+        PlexClient.testConnectionWithLatency(
+          candidate.url,
+          accessToken,
+          timeout: raceTimeout,
+          clientIdentifier: clientIdentifier,
+        ).then((result) {
           completedTests++;
 
           if (!result.success) {
@@ -502,7 +533,10 @@ class PlexServer {
     }
 
     // Attempt HTTPS upgrade on the Phase 1 winner before emitting
-    final upgradedFirstCandidate = await _upgradeCandidateToHttpsIfPossible(firstCandidate, clientIdentifier: clientIdentifier);
+    final upgradedFirstCandidate = await _upgradeCandidateToHttpsIfPossible(
+      firstCandidate,
+      clientIdentifier: clientIdentifier,
+    );
     final emitCandidate = upgradedFirstCandidate ?? firstCandidate;
 
     final firstConnection = _updateConnectionUrl(emitCandidate.connection, emitCandidate.url);
@@ -524,7 +558,12 @@ class PlexServer {
 
     await Future.wait(
       candidates.map((candidate) async {
-        final result = await PlexClient.testConnectionWithAverageLatency(candidate.url, accessToken, attempts: 2, clientIdentifier: clientIdentifier);
+        final result = await PlexClient.testConnectionWithAverageLatency(
+          candidate.url,
+          accessToken,
+          attempts: 2,
+          clientIdentifier: clientIdentifier,
+        );
 
         if (result.success) {
           candidateResults[candidate] = result;
@@ -548,7 +587,8 @@ class PlexServer {
 
     // Emit the best connection if it's different from the first one
     if (bestCandidate != null) {
-      final upgradedCandidate = await _upgradeCandidateToHttpsIfPossible(bestCandidate, clientIdentifier: clientIdentifier) ?? bestCandidate;
+      final upgradedCandidate =
+          await _upgradeCandidateToHttpsIfPossible(bestCandidate, clientIdentifier: clientIdentifier) ?? bestCandidate;
 
       final bestConnection = _updateConnectionUrl(upgradedCandidate.connection, upgradedCandidate.url);
       if (bestConnection.uri != firstConnection.uri) {
@@ -666,7 +706,10 @@ class PlexServer {
     return urls;
   }
 
-  Future<_ConnectionCandidate?> _upgradeCandidateToHttpsIfPossible(_ConnectionCandidate candidate, {String? clientIdentifier}) async {
+  Future<_ConnectionCandidate?> _upgradeCandidateToHttpsIfPossible(
+    _ConnectionCandidate candidate, {
+    String? clientIdentifier,
+  }) async {
     final currentUrl = candidate.url;
     if (currentUrl.startsWith('https://')) {
       return null;

@@ -82,7 +82,18 @@ class WatchTogetherProvider with ChangeNotifier {
 
   /// Set the display name for this user
   void setDisplayName(String name) {
-    _displayName = name;
+    final normalized = name.trim();
+    if (normalized.isNotEmpty) {
+      _displayName = normalized;
+    }
+  }
+
+  String _resolveDisplayName() {
+    final normalized = _displayName.trim();
+    if (normalized.isNotEmpty && normalized.toLowerCase() != 'user') {
+      return normalized;
+    }
+    return _generateDisplayName();
   }
 
   /// Wire up sync manager's state change callback to update provider state
@@ -120,8 +131,7 @@ class WatchTogetherProvider with ChangeNotifier {
         mediaTitle: mediaTitle,
       ).copyWith(state: SessionState.connected);
 
-      // Generate a random display name and add self to participants
-      _displayName = _generateDisplayName();
+      _displayName = _resolveDisplayName();
       _participants.add(Participant(peerId: _peerService!.myPeerId!, displayName: _displayName, isHost: true));
 
       _syncManager = WatchTogetherSyncManager(
@@ -163,8 +173,7 @@ class WatchTogetherProvider with ChangeNotifier {
       // Session will be fully configured when we receive sessionConfig from host
       _session = _session!.copyWith(state: SessionState.connected, hostPeerId: 'wt-${sessionId.toUpperCase()}');
 
-      // Generate a random display name for this session
-      _displayName = _generateDisplayName();
+      _displayName = _resolveDisplayName();
 
       _syncManager = WatchTogetherSyncManager(
         peerService: _peerService!,

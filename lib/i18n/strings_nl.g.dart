@@ -235,7 +235,7 @@ class _TranslationsSettingsNl implements TranslationsSettingsEn {
 	@override String get listViewDescription => 'Items weergeven in een lijstindeling';
 	@override String get showHeroSection => 'Toon hoofdsectie';
 	@override String get useGlobalHubs => 'Plex Home-indeling gebruiken';
-	@override String get useGlobalHubsDescription => 'Toon startpagina-hubs zoals de officiële Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.';
+	@override String get useGlobalHubsDescription => 'Toon startpagina-hubs zoals de officiÃ«le Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.';
 	@override String get showServerNameOnHubs => 'Servernaam tonen bij hubs';
 	@override String get showServerNameOnHubsDescription => 'Toon altijd de servernaam in hub-titels. Indien uitgeschakeld, alleen bij dubbele hub-namen.';
 	@override String get alwaysKeepSidebarOpen => 'Zijbalk altijd open houden';
@@ -666,7 +666,7 @@ class _TranslationsErrorsNl implements TranslationsErrorsEn {
 	@override String get couldNotLaunchUrl => 'Kon auth URL niet openen';
 	@override String get pleaseEnterToken => 'Voer een token in';
 	@override String get invalidToken => 'Ongeldig token';
-	@override String failedToVerifyToken({required Object error}) => 'Kon token niet verifiëren: ${error}';
+	@override String failedToVerifyToken({required Object error}) => 'Kon token niet verifiÃ«ren: ${error}';
 	@override String failedToSwitchProfile({required Object displayName}) => 'Kon niet wisselen naar ${displayName}';
 }
 
@@ -950,15 +950,15 @@ class _TranslationsWatchTogetherNl implements TranslationsWatchTogetherEn {
 	@override String get hostBadge => 'HOST';
 	@override String get youAreHost => 'Jij bent de host';
 	@override String get watchingWithOthers => 'Kijken met anderen';
-	@override String get endSession => 'Sessie Beëindigen';
+	@override String get endSession => 'Sessie BeÃ«indigen';
 	@override String get leaveSession => 'Sessie Verlaten';
-	@override String get endSessionQuestion => 'Sessie Beëindigen?';
+	@override String get endSessionQuestion => 'Sessie BeÃ«indigen?';
 	@override String get leaveSessionQuestion => 'Sessie Verlaten?';
-	@override String get endSessionConfirm => 'Dit beëindigt de sessie voor alle deelnemers.';
+	@override String get endSessionConfirm => 'Dit beÃ«indigt de sessie voor alle deelnemers.';
 	@override String get leaveSessionConfirm => 'Je wordt uit de sessie verwijderd.';
-	@override String get endSessionConfirmOverlay => 'Dit beëindigt de kijksessie voor alle deelnemers.';
+	@override String get endSessionConfirmOverlay => 'Dit beÃ«indigt de kijksessie voor alle deelnemers.';
 	@override String get leaveSessionConfirmOverlay => 'Je wordt losgekoppeld van de kijksessie.';
-	@override String get end => 'Beëindigen';
+	@override String get end => 'BeÃ«indigen';
 	@override String get leave => 'Verlaten';
 	@override String get syncing => 'Synchroniseren...';
 	@override String get joinWatchSession => 'Kijksessie Deelnemen';
@@ -973,7 +973,8 @@ class _TranslationsWatchTogetherNl implements TranslationsWatchTogetherEn {
 	@override String get relayUnreachable => 'De relayserver is niet bereikbaar. Dit kan worden veroorzaakt doordat je internetprovider de verbinding blokkeert. Je kunt het toch proberen, maar Watch Together werkt mogelijk niet.';
 	@override String get reconnectingToHost => 'Opnieuw verbinden met host...';
 	@override String participantJoined({required Object name}) => '${name} is toegetreden';
-	@override String participantLeft({required Object name}) => '${name} heeft de sessie verlaten';
+	@override String participantLeft({required Object name}) => '${name} left';
+	@override late final _TranslationsWatchTogetherInvitationsNl invitations = _TranslationsWatchTogetherInvitationsNl._(_root);
 }
 
 // Path: shaders
@@ -1055,7 +1056,7 @@ class _TranslationsExternalPlayerNl implements TranslationsExternalPlayerEn {
 	@override String get customPlayer => 'Aangepaste speler';
 	@override String get off => 'Uit';
 	@override String get launchFailed => 'Kan externe speler niet openen';
-	@override String appNotInstalled({required Object name}) => '${name} is niet geïnstalleerd';
+	@override String appNotInstalled({required Object name}) => '${name} is niet geÃ¯nstalleerd';
 	@override String get playInExternalPlayer => 'Afspelen in externe speler';
 }
 
@@ -1197,6 +1198,35 @@ class _TranslationsLibrariesGroupingsNl implements TranslationsLibrariesGrouping
 	@override String get seasons => 'Seizoenen';
 	@override String get episodes => 'Afleveringen';
 	@override String get folders => 'Mappen';
+}
+
+// Path: watchTogether.invitations
+class _TranslationsWatchTogetherInvitationsNl implements TranslationsWatchTogetherInvitationsEn {
+	_TranslationsWatchTogetherInvitationsNl._(this._root);
+
+	final TranslationsNl _root; // ignore: unused_field
+
+	// Translations
+	@override String get button => 'Invitations';
+	@override String buttonWithCount({required Object count}) => 'Invitations (${count})';
+	@override String get inviteFriend => 'Invite friend';
+	@override String get invitationSent => 'Invitation sent';
+	@override String get searchFriends => 'Search friends';
+	@override String get searchHint => 'Type a name';
+	@override String get noFriendsFound => 'No friends found for this account';
+	@override String get homeBadge => 'Home';
+	@override String get friendBadge => 'Friend';
+	@override String get inboxTitle => 'Session invitations';
+	@override String get noPending => 'No pending invitations';
+	@override String sessionLine({required Object sessionId}) => 'Session: ${sessionId}';
+	@override String mediaLine({required Object mediaTitle}) => 'Media: ${mediaTitle}';
+	@override String get incomingTitle => 'Watch Together invitation';
+	@override String incomingBodyWithMedia({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"';
+	@override String incomingBodyWithoutMedia({required Object fromName}) => '${fromName} invited you to a Watch Together session';
+	@override String get later => 'Later';
+	@override String get decline => 'Decline';
+	@override String get join => 'Join';
+	@override String get close => 'Close';
 }
 
 // Path: companionRemote.session
@@ -1409,7 +1439,7 @@ extension on TranslationsNl {
 			'settings.listViewDescription' => 'Items weergeven in een lijstindeling',
 			'settings.showHeroSection' => 'Toon hoofdsectie',
 			'settings.useGlobalHubs' => 'Plex Home-indeling gebruiken',
-			'settings.useGlobalHubsDescription' => 'Toon startpagina-hubs zoals de officiële Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.',
+			'settings.useGlobalHubsDescription' => 'Toon startpagina-hubs zoals de officiÃ«le Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.',
 			'settings.showServerNameOnHubs' => 'Servernaam tonen bij hubs',
 			'settings.showServerNameOnHubsDescription' => 'Toon altijd de servernaam in hub-titels. Indien uitgeschakeld, alleen bij dubbele hub-namen.',
 			'settings.alwaysKeepSidebarOpen' => 'Zijbalk altijd open houden',
@@ -1729,7 +1759,7 @@ extension on TranslationsNl {
 			'errors.couldNotLaunchUrl' => 'Kon auth URL niet openen',
 			'errors.pleaseEnterToken' => 'Voer een token in',
 			'errors.invalidToken' => 'Ongeldig token',
-			'errors.failedToVerifyToken' => ({required Object error}) => 'Kon token niet verifiëren: ${error}',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'Kon token niet verifiÃ«ren: ${error}',
 			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'Kon niet wisselen naar ${displayName}',
 			'libraries.title' => 'Bibliotheken',
 			'libraries.scanLibraryFiles' => 'Scan bibliotheek bestanden',
@@ -1915,15 +1945,15 @@ extension on TranslationsNl {
 			'watchTogether.hostBadge' => 'HOST',
 			'watchTogether.youAreHost' => 'Jij bent de host',
 			'watchTogether.watchingWithOthers' => 'Kijken met anderen',
-			'watchTogether.endSession' => 'Sessie Beëindigen',
+			'watchTogether.endSession' => 'Sessie BeÃ«indigen',
 			'watchTogether.leaveSession' => 'Sessie Verlaten',
-			'watchTogether.endSessionQuestion' => 'Sessie Beëindigen?',
+			'watchTogether.endSessionQuestion' => 'Sessie BeÃ«indigen?',
 			'watchTogether.leaveSessionQuestion' => 'Sessie Verlaten?',
-			'watchTogether.endSessionConfirm' => 'Dit beëindigt de sessie voor alle deelnemers.',
+			'watchTogether.endSessionConfirm' => 'Dit beÃ«indigt de sessie voor alle deelnemers.',
 			'watchTogether.leaveSessionConfirm' => 'Je wordt uit de sessie verwijderd.',
-			'watchTogether.endSessionConfirmOverlay' => 'Dit beëindigt de kijksessie voor alle deelnemers.',
+			'watchTogether.endSessionConfirmOverlay' => 'Dit beÃ«indigt de kijksessie voor alle deelnemers.',
 			'watchTogether.leaveSessionConfirmOverlay' => 'Je wordt losgekoppeld van de kijksessie.',
-			'watchTogether.end' => 'Beëindigen',
+			'watchTogether.end' => 'BeÃ«indigen',
 			'watchTogether.leave' => 'Verlaten',
 			'watchTogether.syncing' => 'Synchroniseren...',
 			'watchTogether.joinWatchSession' => 'Kijksessie Deelnemen',
@@ -1938,7 +1968,27 @@ extension on TranslationsNl {
 			'watchTogether.relayUnreachable' => 'De relayserver is niet bereikbaar. Dit kan worden veroorzaakt doordat je internetprovider de verbinding blokkeert. Je kunt het toch proberen, maar Watch Together werkt mogelijk niet.',
 			'watchTogether.reconnectingToHost' => 'Opnieuw verbinden met host...',
 			'watchTogether.participantJoined' => ({required Object name}) => '${name} is toegetreden',
-			'watchTogether.participantLeft' => ({required Object name}) => '${name} heeft de sessie verlaten',
+			'watchTogether.participantLeft' => ({required Object name}) => '${name} left',
+			'watchTogether.invitations.button' => 'Invitations',
+			'watchTogether.invitations.buttonWithCount' => ({required Object count}) => 'Invitations (${count})',
+			'watchTogether.invitations.inviteFriend' => 'Invite friend',
+			'watchTogether.invitations.invitationSent' => 'Invitation sent',
+			'watchTogether.invitations.searchFriends' => 'Search friends',
+			'watchTogether.invitations.searchHint' => 'Type a name',
+			'watchTogether.invitations.noFriendsFound' => 'No friends found for this account',
+			'watchTogether.invitations.homeBadge' => 'Home',
+			'watchTogether.invitations.friendBadge' => 'Friend',
+			'watchTogether.invitations.inboxTitle' => 'Session invitations',
+			'watchTogether.invitations.noPending' => 'No pending invitations',
+			'watchTogether.invitations.sessionLine' => ({required Object sessionId}) => 'Session: ${sessionId}',
+			'watchTogether.invitations.mediaLine' => ({required Object mediaTitle}) => 'Media: ${mediaTitle}',
+			'watchTogether.invitations.incomingTitle' => 'Watch Together invitation',
+			'watchTogether.invitations.incomingBodyWithMedia' => ({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"',
+			'watchTogether.invitations.incomingBodyWithoutMedia' => ({required Object fromName}) => '${fromName} invited you to a Watch Together session',
+			'watchTogether.invitations.later' => 'Later',
+			'watchTogether.invitations.decline' => 'Decline',
+			'watchTogether.invitations.join' => 'Join',
+			'watchTogether.invitations.close' => 'Close',
 			'shaders.title' => 'Shaders',
 			'shaders.noShaderDescription' => 'Geen videoverbetering',
 			'shaders.nvscalerDescription' => 'NVIDIA-beeldschaling voor scherpere video',
@@ -2050,7 +2100,7 @@ extension on TranslationsNl {
 			'externalPlayer.customPlayer' => 'Aangepaste speler',
 			'externalPlayer.off' => 'Uit',
 			'externalPlayer.launchFailed' => 'Kan externe speler niet openen',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} is niet geïnstalleerd',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} is niet geÃ¯nstalleerd',
 			'externalPlayer.playInExternalPlayer' => 'Afspelen in externe speler',
 			'metadataEdit.editMetadata' => 'Bewerken...',
 			'metadataEdit.screenTitle' => 'Metadata bewerken',

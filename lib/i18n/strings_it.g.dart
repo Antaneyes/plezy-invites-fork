@@ -118,14 +118,14 @@ class _TranslationsCommonIt implements TranslationsCommonEn {
 	@override String get close => 'Chiudi';
 	@override String get clear => 'Pulisci';
 	@override String get reset => 'Ripristina';
-	@override String get later => 'Più tardi';
+	@override String get later => 'PiÃ¹ tardi';
 	@override String get submit => 'Invia';
 	@override String get confirm => 'Conferma';
 	@override String get retry => 'Riprova';
 	@override String get logout => 'Disconnetti';
 	@override String get unknown => 'Sconosciuto';
 	@override String get refresh => 'Aggiorna';
-	@override String get yes => 'Sì';
+	@override String get yes => 'SÃ¬';
 	@override String get no => 'No';
 	@override String get delete => 'Elimina';
 	@override String get shuffle => 'Casuale';
@@ -149,14 +149,14 @@ class _TranslationsCommonIt implements TranslationsCommonEn {
 	@override String get reconnect => 'Riconnetti';
 	@override String get exitConfirmTitle => 'Uscire dall\'app?';
 	@override String get exitConfirmMessage => 'Sei sicuro di voler uscire?';
-	@override String get dontAskAgain => 'Non chiedere più';
+	@override String get dontAskAgain => 'Non chiedere piÃ¹';
 	@override String get exit => 'Esci';
 	@override String get viewAll => 'Mostra tutto';
 	@override String get checkingNetwork => 'Verifica rete...';
 	@override String get refreshingServers => 'Aggiornamento server...';
 	@override String get loadingServers => 'Caricamento server...';
 	@override String get connectingToServers => 'Connessione ai server...';
-	@override String get startingOfflineMode => 'Avvio modalità offline...';
+	@override String get startingOfflineMode => 'Avvio modalitÃ  offline...';
 }
 
 // Path: screens
@@ -185,7 +185,7 @@ class _TranslationsUpdateIt implements TranslationsUpdateEn {
 	@override String currentVersion({required Object version}) => 'Corrente: ${version}';
 	@override String get skipVersion => 'Salta questa versione';
 	@override String get viewRelease => 'Visualizza dettagli release';
-	@override String get latestVersion => 'La versione installata è l\'ultima disponibile';
+	@override String get latestVersion => 'La versione installata Ã¨ l\'ultima disponibile';
 	@override String get checkFailed => 'Impossibile controllare gli aggiornamenti';
 }
 
@@ -221,14 +221,14 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String get darkTheme => 'Scuro';
 	@override String get oledTheme => 'OLED';
 	@override String get oledThemeDescription => 'Nero puro per schermi OLED';
-	@override String get libraryDensity => 'Densità libreria';
+	@override String get libraryDensity => 'DensitÃ  libreria';
 	@override String get compact => 'Compatta';
-	@override String get compactDescription => 'Schede più piccole, più elementi visibili';
+	@override String get compactDescription => 'Schede piÃ¹ piccole, piÃ¹ elementi visibili';
 	@override String get normal => 'Normale';
 	@override String get normalDescription => 'Dimensione predefinita';
 	@override String get comfortable => 'Comoda';
-	@override String get comfortableDescription => 'Schede più grandi, meno elementi visibili';
-	@override String get viewMode => 'Modalità di visualizzazione';
+	@override String get comfortableDescription => 'Schede piÃ¹ grandi, meno elementi visibili';
+	@override String get viewMode => 'ModalitÃ  di visualizzazione';
 	@override String get gridView => 'Griglia';
 	@override String get gridViewDescription => 'Visualizza gli elementi in un layout a griglia';
 	@override String get listView => 'Elenco';
@@ -248,7 +248,7 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String get exoPlayer => 'ExoPlayer (Consigliato)';
 	@override String get exoPlayerDescription => 'Lettore nativo Android con migliore supporto hardware';
 	@override String get mpv => 'mpv';
-	@override String get mpvDescription => 'Lettore avanzato con più funzionalità e supporto sottotitoli ASS';
+	@override String get mpvDescription => 'Lettore avanzato con piÃ¹ funzionalitÃ  e supporto sottotitoli ASS';
 	@override String get hardwareDecoding => 'Decodifica Hardware';
 	@override String get hardwareDecodingDescription => 'Utilizza l\'accelerazione hardware quando disponibile';
 	@override String get bufferSize => 'Dimensione buffer';
@@ -265,7 +265,7 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String get rememberTrackSelections => 'Ricorda selezioni tracce per serie/film';
 	@override String get rememberTrackSelectionsDescription => 'Salva automaticamente le preferenze delle lingue audio e sottotitoli quando cambi tracce durante la riproduzione';
 	@override String get clickVideoTogglesPlayback => 'Fai clic sul video per avviare o mettere in pausa la riproduzione.';
-	@override String get clickVideoTogglesPlaybackDescription => 'Se questa opzione è abilitata, facendo clic sul lettore video la riproduzione verrà avviata o messa in pausa. In caso contrario, facendo clic verranno mostrati o nascosti i controlli di riproduzione.';
+	@override String get clickVideoTogglesPlaybackDescription => 'Se questa opzione Ã¨ abilitata, facendo clic sul lettore video la riproduzione verrÃ  avviata o messa in pausa. In caso contrario, facendo clic verranno mostrati o nascosti i controlli di riproduzione.';
 	@override String get videoPlayerControls => 'Controlli del lettore video';
 	@override String get keyboardShortcuts => 'Scorciatoie da tastiera';
 	@override String get keyboardShortcutsDescription => 'Personalizza le scorciatoie da tastiera';
@@ -278,10 +278,10 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String get viewLogs => 'Visualizza log';
 	@override String get viewLogsDescription => 'Visualizza i log dell\'applicazione';
 	@override String get clearCache => 'Svuota cache';
-	@override String get clearCacheDescription => 'Questa opzione cancellerà tutte le immagini e i dati memorizzati nella cache. Dopo aver cancellato la cache, l\'app potrebbe impiegare più tempo per caricare i contenuti.';
+	@override String get clearCacheDescription => 'Questa opzione cancellerÃ  tutte le immagini e i dati memorizzati nella cache. Dopo aver cancellato la cache, l\'app potrebbe impiegare piÃ¹ tempo per caricare i contenuti.';
 	@override String get clearCacheSuccess => 'Cache cancellata correttamente';
 	@override String get resetSettings => 'Ripristina impostazioni';
-	@override String get resetSettingsDescription => 'Questa opzione ripristinerà tutte le impostazioni ai valori predefiniti. Non può essere annullata.';
+	@override String get resetSettingsDescription => 'Questa opzione ripristinerÃ  tutte le impostazioni ai valori predefiniti. Non puÃ² essere annullata.';
 	@override String get resetSettingsSuccess => 'Impostazioni ripristinate correttamente';
 	@override String get shortcutsReset => 'Scorciatoie ripristinate alle impostazioni predefinite';
 	@override String get about => 'Informazioni';
@@ -291,7 +291,7 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String get checkForUpdates => 'Controlla aggiornamenti';
 	@override String get validationErrorEnterNumber => 'Inserisci un numero valido';
 	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'la durata deve essere compresa tra ${min} e ${max} ${unit}';
-	@override String shortcutAlreadyAssigned({required Object action}) => 'Scorciatoia già assegnata a ${action}';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'Scorciatoia giÃ  assegnata a ${action}';
 	@override String shortcutUpdated({required Object action}) => 'Scorciatoia aggiornata per ${action}';
 	@override String get autoSkip => 'Salto Automatico';
 	@override String get autoSkipIntro => 'Salta Intro Automaticamente';
@@ -309,7 +309,7 @@ class _TranslationsSettingsIt implements TranslationsSettingsEn {
 	@override String currentPath({required Object path}) => 'Corrente: ${path}';
 	@override String get downloadLocationChanged => 'Posizione di download modificata';
 	@override String get downloadLocationReset => 'Posizione di download ripristinata a predefinita';
-	@override String get downloadLocationInvalid => 'La cartella selezionata non è scrivibile';
+	@override String get downloadLocationInvalid => 'La cartella selezionata non Ã¨ scrivibile';
 	@override String get downloadLocationSelectError => 'Impossibile selezionare la cartella';
 	@override String get downloadOnWifiOnly => 'Scarica solo con WiFi';
 	@override String get downloadOnWifiOnlyDescription => 'Impedisci i download quando si utilizza la rete dati cellulare';
@@ -388,7 +388,7 @@ class _TranslationsFileInfoIt implements TranslationsFileInfoEn {
 	@override String get frameRate => 'Frame Rate';
 	@override String get aspectRatio => 'Aspect Ratio';
 	@override String get profile => 'Profilo';
-	@override String get bitDepth => 'Profondità colore';
+	@override String get bitDepth => 'ProfonditÃ  colore';
 	@override String get colorSpace => 'Spazio colore';
 	@override String get colorRange => 'Gamma colori';
 	@override String get colorPrimaries => 'Colori primari';
@@ -417,7 +417,7 @@ class _TranslationsMediaMenuIt implements TranslationsMediaMenuEn {
 	@override String get shufflePlay => 'Riproduzione casuale';
 	@override String get fileInfo => 'Info sul file';
 	@override String get deleteFromServer => 'Elimina dal server';
-	@override String get confirmDelete => 'Questo eliminerà permanentemente questo contenuto e i suoi file dal tuo server. Questa azione non può essere annullata.';
+	@override String get confirmDelete => 'Questo eliminerÃ  permanentemente questo contenuto e i suoi file dal tuo server. Questa azione non puÃ² essere annullata.';
 	@override String get deleteMultipleWarning => 'Questo include tutti gli episodi e i loro file.';
 	@override String get mediaDeletedSuccessfully => 'Elemento multimediale eliminato con successo';
 	@override String get mediaFailedToDelete => 'Impossibile eliminare l\'elemento multimediale';
@@ -475,7 +475,7 @@ class _TranslationsVideoControlsIt implements TranslationsVideoControlsEn {
 	@override String get lockRotation => 'Blocca rotazione';
 	@override String get unlockRotation => 'Sblocca rotazione';
 	@override String get timerActive => 'Timer attivo';
-	@override String playbackWillPauseIn({required Object duration}) => 'La riproduzione si interromperà tra ${duration}';
+	@override String playbackWillPauseIn({required Object duration}) => 'La riproduzione si interromperÃ  tra ${duration}';
 	@override String get sleepTimerCompleted => 'Timer di spegnimento completato - riproduzione in pausa';
 	@override String get stillWatching => 'Stai ancora guardando?';
 	@override String pausingIn({required Object seconds}) => 'Pausa tra ${seconds}s';
@@ -498,7 +498,7 @@ class _TranslationsVideoControlsIt implements TranslationsVideoControlsEn {
 	@override String get tracksButton => 'Audio e sottotitoli';
 	@override String get chaptersButton => 'Capitoli';
 	@override String get versionsButton => 'Versioni video';
-	@override String get pipButton => 'Modalità Picture-in-Picture';
+	@override String get pipButton => 'ModalitÃ  Picture-in-Picture';
 	@override String get aspectRatioButton => 'Proporzioni';
 	@override String get ambientLighting => 'Illuminazione ambientale';
 	@override String get ambientLightingOn => 'Attiva illuminazione ambientale';
@@ -511,7 +511,7 @@ class _TranslationsVideoControlsIt implements TranslationsVideoControlsEn {
 	@override String get volumeSlider => 'Livello volume';
 	@override String endsAt({required Object time}) => 'Finisce alle ${time}';
 	@override String get pipActive => 'Riproduzione in Picture-in-Picture';
-	@override String get pipFailed => 'Impossibile avviare la modalità Picture-in-Picture';
+	@override String get pipFailed => 'Impossibile avviare la modalitÃ  Picture-in-Picture';
 	@override late final _TranslationsVideoControlsPipErrorsIt pipErrors = _TranslationsVideoControlsPipErrorsIt._(_root);
 	@override String get chapters => 'Capitoli';
 	@override String get noChaptersAvailable => 'Nessun capitolo disponibile';
@@ -549,7 +549,7 @@ class _TranslationsMessagesIt implements TranslationsMessagesEn {
 	@override String errorLoadingFileInfo({required Object error}) => 'Errore caricamento informazioni sul file: ${error}';
 	@override String get errorLoadingSeries => 'Errore caricamento serie';
 	@override String get errorLoadingSeason => 'Errore caricamento stagione';
-	@override String get musicNotSupported => 'La riproduzione musicale non è ancora supportata';
+	@override String get musicNotSupported => 'La riproduzione musicale non Ã¨ ancora supportata';
 	@override String get logsCleared => 'Log eliminati';
 	@override String get logsCopied => 'Log copiati negli appunti';
 	@override String get noLogsAvailable => 'Nessun log disponibile';
@@ -586,7 +586,7 @@ class _TranslationsSubtitlingStylingIt implements TranslationsSubtitlingStylingE
 	@override String get textColor => 'Colore testo';
 	@override String get borderSize => 'Dimensione bordo';
 	@override String get borderColor => 'Colore bordo';
-	@override String get backgroundOpacity => 'Opacità sfondo';
+	@override String get backgroundOpacity => 'OpacitÃ  sfondo';
 	@override String get backgroundColor => 'Colore sfondo';
 	@override String get position => 'Position';
 }
@@ -691,7 +691,7 @@ class _TranslationsLibrariesIt implements TranslationsLibrariesEn {
 	@override String analysisStarted({required Object title}) => 'Analisi iniziata per "${title}"';
 	@override String failedToAnalyze({required Object error}) => 'Impossibile analizzare libreria: ${error}';
 	@override String get noLibrariesFound => 'Nessuna libreria trovata';
-	@override String get thisLibraryIsEmpty => 'Questa libreria è vuota';
+	@override String get thisLibraryIsEmpty => 'Questa libreria Ã¨ vuota';
 	@override String get all => 'Tutto';
 	@override String get clearAll => 'Cancella tutto';
 	@override String scanLibraryConfirm({required Object title}) => 'Sei sicuro di voler scansionare "${title}"?';
@@ -849,7 +849,7 @@ class _TranslationsDownloadsIt implements TranslationsDownloadsEn {
 	@override String get downloadQueued => 'Download in coda';
 	@override String episodesQueued({required Object count}) => '${count} episodi in coda per il download';
 	@override String get downloadDeleted => 'Download eliminato';
-	@override String deleteConfirm({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Il file scaricato verrà rimosso dal tuo dispositivo.';
+	@override String deleteConfirm({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Il file scaricato verrÃ  rimosso dal tuo dispositivo.';
 	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'Eliminazione di ${title}... (${current} di ${total})';
 	@override String get noDownloadsTree => 'Nessun download';
 	@override String get pauseAll => 'Metti tutto in pausa';
@@ -874,7 +874,7 @@ class _TranslationsPlaylistsIt implements TranslationsPlaylistsEn {
 	@override String get smartPlaylist => 'Playlist intelligente';
 	@override String itemCount({required Object count}) => '${count} elementi';
 	@override String get oneItem => '1 elemento';
-	@override String get emptyPlaylist => 'Questa playlist è vuota';
+	@override String get emptyPlaylist => 'Questa playlist Ã¨ vuota';
 	@override String get deleteConfirm => 'Eliminare playlist?';
 	@override String deleteMessage({required Object name}) => 'Sei sicuro di voler eliminare "${name}"?';
 	@override String get created => 'Playlist creata';
@@ -900,10 +900,10 @@ class _TranslationsCollectionsIt implements TranslationsCollectionsEn {
 	// Translations
 	@override String get title => 'Raccolte';
 	@override String get collection => 'Raccolta';
-	@override String get empty => 'La raccolta è vuota';
+	@override String get empty => 'La raccolta Ã¨ vuota';
 	@override String get unknownLibrarySection => 'Impossibile eliminare: sezione libreria sconosciuta';
 	@override String get deleteCollection => 'Elimina raccolta';
-	@override String deleteConfirm({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Questa azione non può essere annullata.';
+	@override String deleteConfirm({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Questa azione non puÃ² essere annullata.';
 	@override String get deleted => 'Raccolta eliminata';
 	@override String get deleteFailed => 'Impossibile eliminare la raccolta';
 	@override String deleteFailedWithError({required Object error}) => 'Impossibile eliminare la raccolta: ${error}';
@@ -934,8 +934,8 @@ class _TranslationsWatchTogetherIt implements TranslationsWatchTogetherEn {
 	@override String get creating => 'Creazione...';
 	@override String get joinSession => 'Unisciti alla Sessione';
 	@override String get joining => 'Connessione...';
-	@override String get controlMode => 'Modalità di Controllo';
-	@override String get controlModeQuestion => 'Chi può controllare la riproduzione?';
+	@override String get controlMode => 'ModalitÃ  di Controllo';
+	@override String get controlModeQuestion => 'Chi puÃ² controllare la riproduzione?';
 	@override String get hostOnly => 'Solo Host';
 	@override String get anyone => 'Tutti';
 	@override String get hostingSession => 'Hosting Sessione';
@@ -954,9 +954,9 @@ class _TranslationsWatchTogetherIt implements TranslationsWatchTogetherEn {
 	@override String get leaveSession => 'Lascia Sessione';
 	@override String get endSessionQuestion => 'Terminare la Sessione?';
 	@override String get leaveSessionQuestion => 'Lasciare la Sessione?';
-	@override String get endSessionConfirm => 'Questo terminerà la sessione per tutti i partecipanti.';
+	@override String get endSessionConfirm => 'Questo terminerÃ  la sessione per tutti i partecipanti.';
 	@override String get leaveSessionConfirm => 'Sarai rimosso dalla sessione.';
-	@override String get endSessionConfirmOverlay => 'Questo terminerà la sessione di visione per tutti i partecipanti.';
+	@override String get endSessionConfirmOverlay => 'Questo terminerÃ  la sessione di visione per tutti i partecipanti.';
 	@override String get leaveSessionConfirmOverlay => 'Sarai disconnesso dalla sessione di visione.';
 	@override String get end => 'Termina';
 	@override String get leave => 'Lascia';
@@ -970,10 +970,11 @@ class _TranslationsWatchTogetherIt implements TranslationsWatchTogetherEn {
 	@override String get failedToCreate => 'Impossibile creare la sessione';
 	@override String get failedToJoin => 'Impossibile unirsi alla sessione';
 	@override String get sessionCodeCopied => 'Codice sessione copiato negli appunti';
-	@override String get relayUnreachable => 'Il server di inoltro non è raggiungibile. Questo potrebbe essere causato dal blocco della connessione da parte del tuo provider. Puoi comunque provare, ma Watch Together potrebbe non funzionare.';
+	@override String get relayUnreachable => 'Il server di inoltro non Ã¨ raggiungibile. Questo potrebbe essere causato dal blocco della connessione da parte del tuo provider. Puoi comunque provare, ma Watch Together potrebbe non funzionare.';
 	@override String get reconnectingToHost => 'Riconnessione all\'host...';
-	@override String participantJoined({required Object name}) => '${name} si è unito';
-	@override String participantLeft({required Object name}) => '${name} se ne è andato';
+	@override String participantJoined({required Object name}) => '${name} si Ã¨ unito';
+	@override String participantLeft({required Object name}) => '${name} left';
+	@override late final _TranslationsWatchTogetherInvitationsIt invitations = _TranslationsWatchTogetherInvitationsIt._(_root);
 }
 
 // Path: shaders
@@ -985,10 +986,10 @@ class _TranslationsShadersIt implements TranslationsShadersEn {
 	// Translations
 	@override String get title => 'Shader';
 	@override String get noShaderDescription => 'Nessun miglioramento video';
-	@override String get nvscalerDescription => 'Ridimensionamento NVIDIA per video più nitido';
+	@override String get nvscalerDescription => 'Ridimensionamento NVIDIA per video piÃ¹ nitido';
 	@override String get qualityFast => 'Veloce';
-	@override String get qualityHQ => 'Alta qualità';
-	@override String get mode => 'Modalità';
+	@override String get qualityHQ => 'Alta qualitÃ ';
+	@override String get mode => 'ModalitÃ ';
 	@override String get importShader => 'Import Shader';
 	@override String get customShaderDescription => 'Custom GLSL shader';
 	@override String get shaderImported => 'Shader imported';
@@ -1024,7 +1025,7 @@ class _TranslationsVideoSettingsIt implements TranslationsVideoSettingsEn {
 
 	// Translations
 	@override String get playbackSettings => 'Impostazioni di riproduzione';
-	@override String get playbackSpeed => 'Velocità di riproduzione';
+	@override String get playbackSpeed => 'VelocitÃ  di riproduzione';
 	@override String get sleepTimer => 'Timer di spegnimento';
 	@override String get audioSync => 'Sincronizzazione audio';
 	@override String get subtitleSync => 'Sincronizzazione sottotitoli';
@@ -1055,7 +1056,7 @@ class _TranslationsExternalPlayerIt implements TranslationsExternalPlayerEn {
 	@override String get customPlayer => 'Lettore personalizzato';
 	@override String get off => 'Disattivato';
 	@override String get launchFailed => 'Impossibile aprire il lettore esterno';
-	@override String appNotInstalled({required Object name}) => '${name} non è installato';
+	@override String appNotInstalled({required Object name}) => '${name} non Ã¨ installato';
 	@override String get playInExternalPlayer => 'Riproduci in lettore esterno';
 }
 
@@ -1097,12 +1098,12 @@ class _TranslationsMetadataEditIt implements TranslationsMetadataEditEn {
 	@override String get accountDefault => 'Predefinito account';
 	@override String get seriesDefault => 'Predefinito serie';
 	@override String get episodeSorting => 'Ordinamento episodi';
-	@override String get oldestFirst => 'Più vecchi prima';
-	@override String get newestFirst => 'Più recenti prima';
+	@override String get oldestFirst => 'PiÃ¹ vecchi prima';
+	@override String get newestFirst => 'PiÃ¹ recenti prima';
 	@override String get keep => 'Conserva';
 	@override String get allEpisodes => 'Tutti gli episodi';
-	@override String latestEpisodes({required Object count}) => '${count} episodi più recenti';
-	@override String get latestEpisode => 'Episodio più recente';
+	@override String latestEpisodes({required Object count}) => '${count} episodi piÃ¹ recenti';
+	@override String get latestEpisode => 'Episodio piÃ¹ recente';
 	@override String episodesAddedPastDays({required Object count}) => 'Episodi aggiunti negli ultimi ${count} giorni';
 	@override String get deleteAfterPlaying => 'Elimina episodi dopo la riproduzione';
 	@override String get never => 'Mai';
@@ -1146,9 +1147,9 @@ class _TranslationsHotkeysActionsIt implements TranslationsHotkeysActionsEn {
 	@override String get subtitleTrackNext => 'Sottotitoli successivi';
 	@override String get chapterNext => 'Capitolo successivo';
 	@override String get chapterPrevious => 'Capitolo precedente';
-	@override String get speedIncrease => 'Aumenta velocità';
-	@override String get speedDecrease => 'Diminuisci velocità';
-	@override String get speedReset => 'Ripristina velocità';
+	@override String get speedIncrease => 'Aumenta velocitÃ ';
+	@override String get speedDecrease => 'Diminuisci velocitÃ ';
+	@override String get speedReset => 'Ripristina velocitÃ ';
 	@override String get subSeekNext => 'Vai al sottotitolo successivo';
 	@override String get subSeekPrev => 'Vai al sottotitolo precedente';
 	@override String get shaderToggle => 'Attiva/disattiva shader';
@@ -1164,11 +1165,11 @@ class _TranslationsVideoControlsPipErrorsIt implements TranslationsVideoControls
 	// Translations
 	@override String get androidVersion => 'Richiede Android 8.0 o versioni successive';
 	@override String get iosVersion => 'Richiede iOS 15.0 o versioni successive';
-	@override String get permissionDisabled => 'L\'autorizzazione Picture-in-Picture è disabilitata. Abilitala in Impostazioni > App > Plezy > Picture-in-Picture';
-	@override String get notSupported => 'Questo dispositivo non supporta la modalità Picture-in-Picture';
+	@override String get permissionDisabled => 'L\'autorizzazione Picture-in-Picture Ã¨ disabilitata. Abilitala in Impostazioni > App > Plezy > Picture-in-Picture';
+	@override String get notSupported => 'Questo dispositivo non supporta la modalitÃ  Picture-in-Picture';
 	@override String get voSwitchFailed => 'Impossibile cambiare l\'uscita video per Picture-in-Picture';
-	@override String get failed => 'Impossibile avviare la modalità Picture-in-Picture';
-	@override String unknown({required Object error}) => 'Si è verificato un errore: ${error}';
+	@override String get failed => 'Impossibile avviare la modalitÃ  Picture-in-Picture';
+	@override String unknown({required Object error}) => 'Si Ã¨ verificato un errore: ${error}';
 }
 
 // Path: libraries.tabs
@@ -1197,6 +1198,35 @@ class _TranslationsLibrariesGroupingsIt implements TranslationsLibrariesGrouping
 	@override String get seasons => 'Stagioni';
 	@override String get episodes => 'Episodi';
 	@override String get folders => 'Cartelle';
+}
+
+// Path: watchTogether.invitations
+class _TranslationsWatchTogetherInvitationsIt implements TranslationsWatchTogetherInvitationsEn {
+	_TranslationsWatchTogetherInvitationsIt._(this._root);
+
+	final TranslationsIt _root; // ignore: unused_field
+
+	// Translations
+	@override String get button => 'Invitations';
+	@override String buttonWithCount({required Object count}) => 'Invitations (${count})';
+	@override String get inviteFriend => 'Invite friend';
+	@override String get invitationSent => 'Invitation sent';
+	@override String get searchFriends => 'Search friends';
+	@override String get searchHint => 'Type a name';
+	@override String get noFriendsFound => 'No friends found for this account';
+	@override String get homeBadge => 'Home';
+	@override String get friendBadge => 'Friend';
+	@override String get inboxTitle => 'Session invitations';
+	@override String get noPending => 'No pending invitations';
+	@override String sessionLine({required Object sessionId}) => 'Session: ${sessionId}';
+	@override String mediaLine({required Object mediaTitle}) => 'Media: ${mediaTitle}';
+	@override String get incomingTitle => 'Watch Together invitation';
+	@override String incomingBodyWithMedia({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"';
+	@override String incomingBodyWithoutMedia({required Object fromName}) => '${fromName} invited you to a Watch Together session';
+	@override String get later => 'Later';
+	@override String get decline => 'Decline';
+	@override String get join => 'Join';
+	@override String get close => 'Close';
 }
 
 // Path: companionRemote.session
@@ -1242,7 +1272,7 @@ class _TranslationsCompanionRemotePairingIt implements TranslationsCompanionRemo
 	@override String get tipDesktop => 'Apri Plezy sul tuo desktop e abilita Companion Remote dalle impostazioni o dal menu';
 	@override String get tipScan => 'Usa la scheda Scansiona per associare rapidamente scansionando il QR code sul tuo desktop';
 	@override String get tipWifi => 'Assicurati che entrambi i dispositivi siano sulla stessa rete WiFi';
-	@override String get cameraPermissionRequired => 'L\'autorizzazione della fotocamera è necessaria per scansionare i QR code.\nConcedi l\'accesso alla fotocamera nelle impostazioni del dispositivo.';
+	@override String get cameraPermissionRequired => 'L\'autorizzazione della fotocamera Ã¨ necessaria per scansionare i QR code.\nConcedi l\'accesso alla fotocamera nelle impostazioni del dispositivo.';
 	@override String cameraError({required Object error}) => 'Impossibile avviare la fotocamera: ${error}';
 	@override String get scanInstruction => 'Punta la fotocamera verso il QR code mostrato sul tuo desktop';
 	@override String get invalidQrCode => 'Formato QR code non valido';
@@ -1319,14 +1349,14 @@ extension on TranslationsIt {
 			'common.close' => 'Chiudi',
 			'common.clear' => 'Pulisci',
 			'common.reset' => 'Ripristina',
-			'common.later' => 'Più tardi',
+			'common.later' => 'PiÃ¹ tardi',
 			'common.submit' => 'Invia',
 			'common.confirm' => 'Conferma',
 			'common.retry' => 'Riprova',
 			'common.logout' => 'Disconnetti',
 			'common.unknown' => 'Sconosciuto',
 			'common.refresh' => 'Aggiorna',
-			'common.yes' => 'Sì',
+			'common.yes' => 'SÃ¬',
 			'common.no' => 'No',
 			'common.delete' => 'Elimina',
 			'common.shuffle' => 'Casuale',
@@ -1350,14 +1380,14 @@ extension on TranslationsIt {
 			'common.reconnect' => 'Riconnetti',
 			'common.exitConfirmTitle' => 'Uscire dall\'app?',
 			'common.exitConfirmMessage' => 'Sei sicuro di voler uscire?',
-			'common.dontAskAgain' => 'Non chiedere più',
+			'common.dontAskAgain' => 'Non chiedere piÃ¹',
 			'common.exit' => 'Esci',
 			'common.viewAll' => 'Mostra tutto',
 			'common.checkingNetwork' => 'Verifica rete...',
 			'common.refreshingServers' => 'Aggiornamento server...',
 			'common.loadingServers' => 'Caricamento server...',
 			'common.connectingToServers' => 'Connessione ai server...',
-			'common.startingOfflineMode' => 'Avvio modalità offline...',
+			'common.startingOfflineMode' => 'Avvio modalitÃ  offline...',
 			'screens.licenses' => 'Licenze',
 			'screens.switchProfile' => 'Cambia profilo',
 			'screens.subtitleStyling' => 'Stile sottotitoli',
@@ -1368,7 +1398,7 @@ extension on TranslationsIt {
 			'update.currentVersion' => ({required Object version}) => 'Corrente: ${version}',
 			'update.skipVersion' => 'Salta questa versione',
 			'update.viewRelease' => 'Visualizza dettagli release',
-			'update.latestVersion' => 'La versione installata è l\'ultima disponibile',
+			'update.latestVersion' => 'La versione installata Ã¨ l\'ultima disponibile',
 			'update.checkFailed' => 'Impossibile controllare gli aggiornamenti',
 			'settings.title' => 'Impostazioni',
 			'settings.language' => 'Lingua',
@@ -1395,14 +1425,14 @@ extension on TranslationsIt {
 			'settings.darkTheme' => 'Scuro',
 			'settings.oledTheme' => 'OLED',
 			'settings.oledThemeDescription' => 'Nero puro per schermi OLED',
-			'settings.libraryDensity' => 'Densità libreria',
+			'settings.libraryDensity' => 'DensitÃ  libreria',
 			'settings.compact' => 'Compatta',
-			'settings.compactDescription' => 'Schede più piccole, più elementi visibili',
+			'settings.compactDescription' => 'Schede piÃ¹ piccole, piÃ¹ elementi visibili',
 			'settings.normal' => 'Normale',
 			'settings.normalDescription' => 'Dimensione predefinita',
 			'settings.comfortable' => 'Comoda',
-			'settings.comfortableDescription' => 'Schede più grandi, meno elementi visibili',
-			'settings.viewMode' => 'Modalità di visualizzazione',
+			'settings.comfortableDescription' => 'Schede piÃ¹ grandi, meno elementi visibili',
+			'settings.viewMode' => 'ModalitÃ  di visualizzazione',
 			'settings.gridView' => 'Griglia',
 			'settings.gridViewDescription' => 'Visualizza gli elementi in un layout a griglia',
 			'settings.listView' => 'Elenco',
@@ -1422,7 +1452,7 @@ extension on TranslationsIt {
 			'settings.exoPlayer' => 'ExoPlayer (Consigliato)',
 			'settings.exoPlayerDescription' => 'Lettore nativo Android con migliore supporto hardware',
 			'settings.mpv' => 'mpv',
-			'settings.mpvDescription' => 'Lettore avanzato con più funzionalità e supporto sottotitoli ASS',
+			'settings.mpvDescription' => 'Lettore avanzato con piÃ¹ funzionalitÃ  e supporto sottotitoli ASS',
 			'settings.hardwareDecoding' => 'Decodifica Hardware',
 			'settings.hardwareDecodingDescription' => 'Utilizza l\'accelerazione hardware quando disponibile',
 			'settings.bufferSize' => 'Dimensione buffer',
@@ -1439,7 +1469,7 @@ extension on TranslationsIt {
 			'settings.rememberTrackSelections' => 'Ricorda selezioni tracce per serie/film',
 			'settings.rememberTrackSelectionsDescription' => 'Salva automaticamente le preferenze delle lingue audio e sottotitoli quando cambi tracce durante la riproduzione',
 			'settings.clickVideoTogglesPlayback' => 'Fai clic sul video per avviare o mettere in pausa la riproduzione.',
-			'settings.clickVideoTogglesPlaybackDescription' => 'Se questa opzione è abilitata, facendo clic sul lettore video la riproduzione verrà avviata o messa in pausa. In caso contrario, facendo clic verranno mostrati o nascosti i controlli di riproduzione.',
+			'settings.clickVideoTogglesPlaybackDescription' => 'Se questa opzione Ã¨ abilitata, facendo clic sul lettore video la riproduzione verrÃ  avviata o messa in pausa. In caso contrario, facendo clic verranno mostrati o nascosti i controlli di riproduzione.',
 			'settings.videoPlayerControls' => 'Controlli del lettore video',
 			'settings.keyboardShortcuts' => 'Scorciatoie da tastiera',
 			'settings.keyboardShortcutsDescription' => 'Personalizza le scorciatoie da tastiera',
@@ -1452,10 +1482,10 @@ extension on TranslationsIt {
 			'settings.viewLogs' => 'Visualizza log',
 			'settings.viewLogsDescription' => 'Visualizza i log dell\'applicazione',
 			'settings.clearCache' => 'Svuota cache',
-			'settings.clearCacheDescription' => 'Questa opzione cancellerà tutte le immagini e i dati memorizzati nella cache. Dopo aver cancellato la cache, l\'app potrebbe impiegare più tempo per caricare i contenuti.',
+			'settings.clearCacheDescription' => 'Questa opzione cancellerÃ  tutte le immagini e i dati memorizzati nella cache. Dopo aver cancellato la cache, l\'app potrebbe impiegare piÃ¹ tempo per caricare i contenuti.',
 			'settings.clearCacheSuccess' => 'Cache cancellata correttamente',
 			'settings.resetSettings' => 'Ripristina impostazioni',
-			'settings.resetSettingsDescription' => 'Questa opzione ripristinerà tutte le impostazioni ai valori predefiniti. Non può essere annullata.',
+			'settings.resetSettingsDescription' => 'Questa opzione ripristinerÃ  tutte le impostazioni ai valori predefiniti. Non puÃ² essere annullata.',
 			'settings.resetSettingsSuccess' => 'Impostazioni ripristinate correttamente',
 			'settings.shortcutsReset' => 'Scorciatoie ripristinate alle impostazioni predefinite',
 			'settings.about' => 'Informazioni',
@@ -1465,7 +1495,7 @@ extension on TranslationsIt {
 			'settings.checkForUpdates' => 'Controlla aggiornamenti',
 			'settings.validationErrorEnterNumber' => 'Inserisci un numero valido',
 			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'la durata deve essere compresa tra ${min} e ${max} ${unit}',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Scorciatoia già assegnata a ${action}',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'Scorciatoia giÃ  assegnata a ${action}',
 			'settings.shortcutUpdated' => ({required Object action}) => 'Scorciatoia aggiornata per ${action}',
 			'settings.autoSkip' => 'Salto Automatico',
 			'settings.autoSkipIntro' => 'Salta Intro Automaticamente',
@@ -1483,7 +1513,7 @@ extension on TranslationsIt {
 			'settings.currentPath' => ({required Object path}) => 'Corrente: ${path}',
 			'settings.downloadLocationChanged' => 'Posizione di download modificata',
 			'settings.downloadLocationReset' => 'Posizione di download ripristinata a predefinita',
-			'settings.downloadLocationInvalid' => 'La cartella selezionata non è scrivibile',
+			'settings.downloadLocationInvalid' => 'La cartella selezionata non Ã¨ scrivibile',
 			'settings.downloadLocationSelectError' => 'Impossibile selezionare la cartella',
 			'settings.downloadOnWifiOnly' => 'Scarica solo con WiFi',
 			'settings.downloadOnWifiOnlyDescription' => 'Impedisci i download quando si utilizza la rete dati cellulare',
@@ -1523,9 +1553,9 @@ extension on TranslationsIt {
 			'hotkeys.actions.subtitleTrackNext' => 'Sottotitoli successivi',
 			'hotkeys.actions.chapterNext' => 'Capitolo successivo',
 			'hotkeys.actions.chapterPrevious' => 'Capitolo precedente',
-			'hotkeys.actions.speedIncrease' => 'Aumenta velocità',
-			'hotkeys.actions.speedDecrease' => 'Diminuisci velocità',
-			'hotkeys.actions.speedReset' => 'Ripristina velocità',
+			'hotkeys.actions.speedIncrease' => 'Aumenta velocitÃ ',
+			'hotkeys.actions.speedDecrease' => 'Diminuisci velocitÃ ',
+			'hotkeys.actions.speedReset' => 'Ripristina velocitÃ ',
 			'hotkeys.actions.subSeekNext' => 'Vai al sottotitolo successivo',
 			'hotkeys.actions.subSeekPrev' => 'Vai al sottotitolo precedente',
 			'hotkeys.actions.shaderToggle' => 'Attiva/disattiva shader',
@@ -1544,7 +1574,7 @@ extension on TranslationsIt {
 			'fileInfo.frameRate' => 'Frame Rate',
 			'fileInfo.aspectRatio' => 'Aspect Ratio',
 			'fileInfo.profile' => 'Profilo',
-			'fileInfo.bitDepth' => 'Profondità colore',
+			'fileInfo.bitDepth' => 'ProfonditÃ  colore',
 			'fileInfo.colorSpace' => 'Spazio colore',
 			'fileInfo.colorRange' => 'Gamma colori',
 			'fileInfo.colorPrimaries' => 'Colori primari',
@@ -1564,7 +1594,7 @@ extension on TranslationsIt {
 			'mediaMenu.shufflePlay' => 'Riproduzione casuale',
 			'mediaMenu.fileInfo' => 'Info sul file',
 			'mediaMenu.deleteFromServer' => 'Elimina dal server',
-			'mediaMenu.confirmDelete' => 'Questo eliminerà permanentemente questo contenuto e i suoi file dal tuo server. Questa azione non può essere annullata.',
+			'mediaMenu.confirmDelete' => 'Questo eliminerÃ  permanentemente questo contenuto e i suoi file dal tuo server. Questa azione non puÃ² essere annullata.',
 			'mediaMenu.deleteMultipleWarning' => 'Questo include tutti gli episodi e i loro file.',
 			'mediaMenu.mediaDeletedSuccessfully' => 'Elemento multimediale eliminato con successo',
 			'mediaMenu.mediaFailedToDelete' => 'Impossibile eliminare l\'elemento multimediale',
@@ -1595,7 +1625,7 @@ extension on TranslationsIt {
 			'videoControls.lockRotation' => 'Blocca rotazione',
 			'videoControls.unlockRotation' => 'Sblocca rotazione',
 			'videoControls.timerActive' => 'Timer attivo',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'La riproduzione si interromperà tra ${duration}',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'La riproduzione si interromperÃ  tra ${duration}',
 			'videoControls.sleepTimerCompleted' => 'Timer di spegnimento completato - riproduzione in pausa',
 			'videoControls.stillWatching' => 'Stai ancora guardando?',
 			'videoControls.pausingIn' => ({required Object seconds}) => 'Pausa tra ${seconds}s',
@@ -1618,7 +1648,7 @@ extension on TranslationsIt {
 			'videoControls.tracksButton' => 'Audio e sottotitoli',
 			'videoControls.chaptersButton' => 'Capitoli',
 			'videoControls.versionsButton' => 'Versioni video',
-			'videoControls.pipButton' => 'Modalità Picture-in-Picture',
+			'videoControls.pipButton' => 'ModalitÃ  Picture-in-Picture',
 			'videoControls.aspectRatioButton' => 'Proporzioni',
 			'videoControls.ambientLighting' => 'Illuminazione ambientale',
 			'videoControls.ambientLightingOn' => 'Attiva illuminazione ambientale',
@@ -1631,14 +1661,14 @@ extension on TranslationsIt {
 			'videoControls.volumeSlider' => 'Livello volume',
 			'videoControls.endsAt' => ({required Object time}) => 'Finisce alle ${time}',
 			'videoControls.pipActive' => 'Riproduzione in Picture-in-Picture',
-			'videoControls.pipFailed' => 'Impossibile avviare la modalità Picture-in-Picture',
+			'videoControls.pipFailed' => 'Impossibile avviare la modalitÃ  Picture-in-Picture',
 			'videoControls.pipErrors.androidVersion' => 'Richiede Android 8.0 o versioni successive',
 			'videoControls.pipErrors.iosVersion' => 'Richiede iOS 15.0 o versioni successive',
-			'videoControls.pipErrors.permissionDisabled' => 'L\'autorizzazione Picture-in-Picture è disabilitata. Abilitala in Impostazioni > App > Plezy > Picture-in-Picture',
-			'videoControls.pipErrors.notSupported' => 'Questo dispositivo non supporta la modalità Picture-in-Picture',
+			'videoControls.pipErrors.permissionDisabled' => 'L\'autorizzazione Picture-in-Picture Ã¨ disabilitata. Abilitala in Impostazioni > App > Plezy > Picture-in-Picture',
+			'videoControls.pipErrors.notSupported' => 'Questo dispositivo non supporta la modalitÃ  Picture-in-Picture',
 			'videoControls.pipErrors.voSwitchFailed' => 'Impossibile cambiare l\'uscita video per Picture-in-Picture',
-			'videoControls.pipErrors.failed' => 'Impossibile avviare la modalità Picture-in-Picture',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Si è verificato un errore: ${error}',
+			'videoControls.pipErrors.failed' => 'Impossibile avviare la modalitÃ  Picture-in-Picture',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'Si Ã¨ verificato un errore: ${error}',
 			'videoControls.chapters' => 'Capitoli',
 			'videoControls.noChaptersAvailable' => 'Nessun capitolo disponibile',
 			'videoControls.queue' => 'Queue',
@@ -1657,7 +1687,7 @@ extension on TranslationsIt {
 			'messages.errorLoadingFileInfo' => ({required Object error}) => 'Errore caricamento informazioni sul file: ${error}',
 			'messages.errorLoadingSeries' => 'Errore caricamento serie',
 			'messages.errorLoadingSeason' => 'Errore caricamento stagione',
-			'messages.musicNotSupported' => 'La riproduzione musicale non è ancora supportata',
+			'messages.musicNotSupported' => 'La riproduzione musicale non Ã¨ ancora supportata',
 			'messages.logsCleared' => 'Log eliminati',
 			'messages.logsCopied' => 'Log copiati negli appunti',
 			'messages.noLogsAvailable' => 'Nessun log disponibile',
@@ -1685,7 +1715,7 @@ extension on TranslationsIt {
 			'subtitlingStyling.textColor' => 'Colore testo',
 			'subtitlingStyling.borderSize' => 'Dimensione bordo',
 			'subtitlingStyling.borderColor' => 'Colore bordo',
-			'subtitlingStyling.backgroundOpacity' => 'Opacità sfondo',
+			'subtitlingStyling.backgroundOpacity' => 'OpacitÃ  sfondo',
 			'subtitlingStyling.backgroundColor' => 'Colore sfondo',
 			'subtitlingStyling.position' => 'Position',
 			'mpvConfig.title' => 'Configurazione mpv',
@@ -1745,7 +1775,7 @@ extension on TranslationsIt {
 			'libraries.analysisStarted' => ({required Object title}) => 'Analisi iniziata per "${title}"',
 			'libraries.failedToAnalyze' => ({required Object error}) => 'Impossibile analizzare libreria: ${error}',
 			'libraries.noLibrariesFound' => 'Nessuna libreria trovata',
-			'libraries.thisLibraryIsEmpty' => 'Questa libreria è vuota',
+			'libraries.thisLibraryIsEmpty' => 'Questa libreria Ã¨ vuota',
 			'libraries.all' => 'Tutto',
 			'libraries.clearAll' => 'Cancella tutto',
 			'libraries.scanLibraryConfirm' => ({required Object title}) => 'Sei sicuro di voler scansionare "${title}"?',
@@ -1841,7 +1871,7 @@ extension on TranslationsIt {
 			'downloads.downloadQueued' => 'Download in coda',
 			'downloads.episodesQueued' => ({required Object count}) => '${count} episodi in coda per il download',
 			'downloads.downloadDeleted' => 'Download eliminato',
-			'downloads.deleteConfirm' => ({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Il file scaricato verrà rimosso dal tuo dispositivo.',
+			'downloads.deleteConfirm' => ({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Il file scaricato verrÃ  rimosso dal tuo dispositivo.',
 			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'Eliminazione di ${title}... (${current} di ${total})',
 			'downloads.noDownloadsTree' => 'Nessun download',
 			'downloads.pauseAll' => 'Metti tutto in pausa',
@@ -1857,7 +1887,7 @@ extension on TranslationsIt {
 			'playlists.smartPlaylist' => 'Playlist intelligente',
 			'playlists.itemCount' => ({required Object count}) => '${count} elementi',
 			'playlists.oneItem' => '1 elemento',
-			'playlists.emptyPlaylist' => 'Questa playlist è vuota',
+			'playlists.emptyPlaylist' => 'Questa playlist Ã¨ vuota',
 			'playlists.deleteConfirm' => 'Eliminare playlist?',
 			'playlists.deleteMessage' => ({required Object name}) => 'Sei sicuro di voler eliminare "${name}"?',
 			'playlists.created' => 'Playlist creata',
@@ -1874,10 +1904,10 @@ extension on TranslationsIt {
 			'playlists.playlist' => 'Playlist',
 			'collections.title' => 'Raccolte',
 			'collections.collection' => 'Raccolta',
-			'collections.empty' => 'La raccolta è vuota',
+			'collections.empty' => 'La raccolta Ã¨ vuota',
 			'collections.unknownLibrarySection' => 'Impossibile eliminare: sezione libreria sconosciuta',
 			'collections.deleteCollection' => 'Elimina raccolta',
-			'collections.deleteConfirm' => ({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Questa azione non può essere annullata.',
+			'collections.deleteConfirm' => ({required Object title}) => 'Sei sicuro di voler eliminare "${title}"? Questa azione non puÃ² essere annullata.',
 			'collections.deleted' => 'Raccolta eliminata',
 			'collections.deleteFailed' => 'Impossibile eliminare la raccolta',
 			'collections.deleteFailedWithError' => ({required Object error}) => 'Impossibile eliminare la raccolta: ${error}',
@@ -1899,8 +1929,8 @@ extension on TranslationsIt {
 			'watchTogether.creating' => 'Creazione...',
 			'watchTogether.joinSession' => 'Unisciti alla Sessione',
 			'watchTogether.joining' => 'Connessione...',
-			'watchTogether.controlMode' => 'Modalità di Controllo',
-			'watchTogether.controlModeQuestion' => 'Chi può controllare la riproduzione?',
+			'watchTogether.controlMode' => 'ModalitÃ  di Controllo',
+			'watchTogether.controlModeQuestion' => 'Chi puÃ² controllare la riproduzione?',
 			'watchTogether.hostOnly' => 'Solo Host',
 			'watchTogether.anyone' => 'Tutti',
 			'watchTogether.hostingSession' => 'Hosting Sessione',
@@ -1919,9 +1949,9 @@ extension on TranslationsIt {
 			'watchTogether.leaveSession' => 'Lascia Sessione',
 			'watchTogether.endSessionQuestion' => 'Terminare la Sessione?',
 			'watchTogether.leaveSessionQuestion' => 'Lasciare la Sessione?',
-			'watchTogether.endSessionConfirm' => 'Questo terminerà la sessione per tutti i partecipanti.',
+			'watchTogether.endSessionConfirm' => 'Questo terminerÃ  la sessione per tutti i partecipanti.',
 			'watchTogether.leaveSessionConfirm' => 'Sarai rimosso dalla sessione.',
-			'watchTogether.endSessionConfirmOverlay' => 'Questo terminerà la sessione di visione per tutti i partecipanti.',
+			'watchTogether.endSessionConfirmOverlay' => 'Questo terminerÃ  la sessione di visione per tutti i partecipanti.',
 			'watchTogether.leaveSessionConfirmOverlay' => 'Sarai disconnesso dalla sessione di visione.',
 			'watchTogether.end' => 'Termina',
 			'watchTogether.leave' => 'Lascia',
@@ -1935,16 +1965,36 @@ extension on TranslationsIt {
 			'watchTogether.failedToCreate' => 'Impossibile creare la sessione',
 			'watchTogether.failedToJoin' => 'Impossibile unirsi alla sessione',
 			'watchTogether.sessionCodeCopied' => 'Codice sessione copiato negli appunti',
-			'watchTogether.relayUnreachable' => 'Il server di inoltro non è raggiungibile. Questo potrebbe essere causato dal blocco della connessione da parte del tuo provider. Puoi comunque provare, ma Watch Together potrebbe non funzionare.',
+			'watchTogether.relayUnreachable' => 'Il server di inoltro non Ã¨ raggiungibile. Questo potrebbe essere causato dal blocco della connessione da parte del tuo provider. Puoi comunque provare, ma Watch Together potrebbe non funzionare.',
 			'watchTogether.reconnectingToHost' => 'Riconnessione all\'host...',
-			'watchTogether.participantJoined' => ({required Object name}) => '${name} si è unito',
-			'watchTogether.participantLeft' => ({required Object name}) => '${name} se ne è andato',
+			'watchTogether.participantJoined' => ({required Object name}) => '${name} si Ã¨ unito',
+			'watchTogether.participantLeft' => ({required Object name}) => '${name} left',
+			'watchTogether.invitations.button' => 'Invitations',
+			'watchTogether.invitations.buttonWithCount' => ({required Object count}) => 'Invitations (${count})',
+			'watchTogether.invitations.inviteFriend' => 'Invite friend',
+			'watchTogether.invitations.invitationSent' => 'Invitation sent',
+			'watchTogether.invitations.searchFriends' => 'Search friends',
+			'watchTogether.invitations.searchHint' => 'Type a name',
+			'watchTogether.invitations.noFriendsFound' => 'No friends found for this account',
+			'watchTogether.invitations.homeBadge' => 'Home',
+			'watchTogether.invitations.friendBadge' => 'Friend',
+			'watchTogether.invitations.inboxTitle' => 'Session invitations',
+			'watchTogether.invitations.noPending' => 'No pending invitations',
+			'watchTogether.invitations.sessionLine' => ({required Object sessionId}) => 'Session: ${sessionId}',
+			'watchTogether.invitations.mediaLine' => ({required Object mediaTitle}) => 'Media: ${mediaTitle}',
+			'watchTogether.invitations.incomingTitle' => 'Watch Together invitation',
+			'watchTogether.invitations.incomingBodyWithMedia' => ({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"',
+			'watchTogether.invitations.incomingBodyWithoutMedia' => ({required Object fromName}) => '${fromName} invited you to a Watch Together session',
+			'watchTogether.invitations.later' => 'Later',
+			'watchTogether.invitations.decline' => 'Decline',
+			'watchTogether.invitations.join' => 'Join',
+			'watchTogether.invitations.close' => 'Close',
 			'shaders.title' => 'Shader',
 			'shaders.noShaderDescription' => 'Nessun miglioramento video',
-			'shaders.nvscalerDescription' => 'Ridimensionamento NVIDIA per video più nitido',
+			'shaders.nvscalerDescription' => 'Ridimensionamento NVIDIA per video piÃ¹ nitido',
 			'shaders.qualityFast' => 'Veloce',
-			'shaders.qualityHQ' => 'Alta qualità',
-			'shaders.mode' => 'Modalità',
+			'shaders.qualityHQ' => 'Alta qualitÃ ',
+			'shaders.mode' => 'ModalitÃ ',
 			'shaders.importShader' => 'Import Shader',
 			'shaders.customShaderDescription' => 'Custom GLSL shader',
 			'shaders.shaderImported' => 'Shader imported',
@@ -1985,7 +2035,7 @@ extension on TranslationsIt {
 			'companionRemote.pairing.tipDesktop' => 'Apri Plezy sul tuo desktop e abilita Companion Remote dalle impostazioni o dal menu',
 			'companionRemote.pairing.tipScan' => 'Usa la scheda Scansiona per associare rapidamente scansionando il QR code sul tuo desktop',
 			'companionRemote.pairing.tipWifi' => 'Assicurati che entrambi i dispositivi siano sulla stessa rete WiFi',
-			'companionRemote.pairing.cameraPermissionRequired' => 'L\'autorizzazione della fotocamera è necessaria per scansionare i QR code.\nConcedi l\'accesso alla fotocamera nelle impostazioni del dispositivo.',
+			'companionRemote.pairing.cameraPermissionRequired' => 'L\'autorizzazione della fotocamera Ã¨ necessaria per scansionare i QR code.\nConcedi l\'accesso alla fotocamera nelle impostazioni del dispositivo.',
 			'companionRemote.pairing.cameraError' => ({required Object error}) => 'Impossibile avviare la fotocamera: ${error}',
 			'companionRemote.pairing.scanInstruction' => 'Punta la fotocamera verso il QR code mostrato sul tuo desktop',
 			'companionRemote.pairing.invalidQrCode' => 'Formato QR code non valido',
@@ -2028,7 +2078,7 @@ extension on TranslationsIt {
 			'companionRemote.remote.audio' => 'Audio',
 			'companionRemote.remote.searchHint' => 'Cerca sul desktop...',
 			'videoSettings.playbackSettings' => 'Impostazioni di riproduzione',
-			'videoSettings.playbackSpeed' => 'Velocità di riproduzione',
+			'videoSettings.playbackSpeed' => 'VelocitÃ  di riproduzione',
 			'videoSettings.sleepTimer' => 'Timer di spegnimento',
 			'videoSettings.audioSync' => 'Sincronizzazione audio',
 			'videoSettings.subtitleSync' => 'Sincronizzazione sottotitoli',
@@ -2050,7 +2100,7 @@ extension on TranslationsIt {
 			'externalPlayer.customPlayer' => 'Lettore personalizzato',
 			'externalPlayer.off' => 'Disattivato',
 			'externalPlayer.launchFailed' => 'Impossibile aprire il lettore esterno',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} non è installato',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} non Ã¨ installato',
 			'externalPlayer.playInExternalPlayer' => 'Riproduci in lettore esterno',
 			'metadataEdit.editMetadata' => 'Modifica...',
 			'metadataEdit.screenTitle' => 'Modifica metadati',
@@ -2083,12 +2133,12 @@ extension on TranslationsIt {
 			'metadataEdit.accountDefault' => 'Predefinito account',
 			'metadataEdit.seriesDefault' => 'Predefinito serie',
 			'metadataEdit.episodeSorting' => 'Ordinamento episodi',
-			'metadataEdit.oldestFirst' => 'Più vecchi prima',
-			'metadataEdit.newestFirst' => 'Più recenti prima',
+			'metadataEdit.oldestFirst' => 'PiÃ¹ vecchi prima',
+			'metadataEdit.newestFirst' => 'PiÃ¹ recenti prima',
 			'metadataEdit.keep' => 'Conserva',
 			'metadataEdit.allEpisodes' => 'Tutti gli episodi',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => '${count} episodi più recenti',
-			'metadataEdit.latestEpisode' => 'Episodio più recente',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => '${count} episodi piÃ¹ recenti',
+			'metadataEdit.latestEpisode' => 'Episodio piÃ¹ recente',
 			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'Episodi aggiunti negli ultimi ${count} giorni',
 			'metadataEdit.deleteAfterPlaying' => 'Elimina episodi dopo la riproduzione',
 			'metadataEdit.never' => 'Mai',

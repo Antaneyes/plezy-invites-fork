@@ -88,6 +88,7 @@ class SettingsService extends BaseSharedPreferencesService {
   static const String _keyAudioPassthrough = 'audio_passthrough';
   static const String _keyAudioNormalization = 'audio_normalization';
   static const String _keyCustomShaderPresets = 'custom_shader_presets';
+  static const String _keyWatchTogetherInvitesEnabled = 'watch_together_invites_enabled';
 
   SettingsService._();
 
@@ -1059,7 +1060,9 @@ class SettingsService extends BaseSharedPreferencesService {
   }
 
   bool getAutoPip() {
-    if (!Platform.isAndroid && !Platform.isIOS && !Platform.isMacOS) return false;
+    if (!Platform.isAndroid && !Platform.isIOS && !Platform.isMacOS) {
+      return false;
+    }
     // Default enabled on mobile, disabled on macOS
     return prefs.getBool(_keyAutoPip) ?? !Platform.isMacOS;
   }
@@ -1282,6 +1285,15 @@ class SettingsService extends BaseSharedPreferencesService {
     return prefs.getBool(_keyAudioNormalization) ?? false;
   }
 
+  // Watch Together invitations feature flag
+  Future<void> setWatchTogetherInvitesEnabled(bool enabled) async {
+    await prefs.setBool(_keyWatchTogetherInvitesEnabled, enabled);
+  }
+
+  bool getWatchTogetherInvitesEnabled() {
+    return prefs.getBool(_keyWatchTogetherInvitesEnabled) ?? true;
+  }
+
   // Reset all settings to defaults
   Future<void> resetAllSettings() async {
     await Future.wait([
@@ -1346,6 +1358,7 @@ class SettingsService extends BaseSharedPreferencesService {
       prefs.remove(_keyAmbientLighting),
       prefs.remove(_keyAudioPassthrough),
       prefs.remove(_keyAudioNormalization),
+      prefs.remove(_keyWatchTogetherInvitesEnabled),
       prefs.remove(_keyBufferSizeMigratedToAuto),
     ]);
   }

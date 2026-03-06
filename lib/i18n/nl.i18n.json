@@ -1,4 +1,4 @@
-{
+﻿{
   "app": {
     "title": "Plezy"
   },
@@ -116,7 +116,7 @@
     "listViewDescription": "Items weergeven in een lijstindeling",
     "showHeroSection": "Toon hoofdsectie",
     "useGlobalHubs": "Plex Home-indeling gebruiken",
-    "useGlobalHubsDescription": "Toon startpagina-hubs zoals de officiële Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.",
+    "useGlobalHubsDescription": "Toon startpagina-hubs zoals de officiÃ«le Plex-client. Indien uitgeschakeld, worden in plaats daarvan aanbevelingen per bibliotheek getoond.",
     "showServerNameOnHubs": "Servernaam tonen bij hubs",
     "showServerNameOnHubsDescription": "Toon altijd de servernaam in hub-titels. Indien uitgeschakeld, alleen bij dubbele hub-namen.",
     "alwaysKeepSidebarOpen": "Zijbalk altijd open houden",
@@ -470,7 +470,7 @@
     "couldNotLaunchUrl": "Kon auth URL niet openen",
     "pleaseEnterToken": "Voer een token in",
     "invalidToken": "Ongeldig token",
-    "failedToVerifyToken": "Kon token niet verifiëren: ${error}",
+    "failedToVerifyToken": "Kon token niet verifiÃ«ren: ${error}",
     "failedToSwitchProfile": "Kon niet wisselen naar ${displayName}"
   },
   "libraries": {
@@ -682,15 +682,15 @@
     "hostBadge": "HOST",
     "youAreHost": "Jij bent de host",
     "watchingWithOthers": "Kijken met anderen",
-    "endSession": "Sessie Beëindigen",
+    "endSession": "Sessie BeÃ«indigen",
     "leaveSession": "Sessie Verlaten",
-    "endSessionQuestion": "Sessie Beëindigen?",
+    "endSessionQuestion": "Sessie BeÃ«indigen?",
     "leaveSessionQuestion": "Sessie Verlaten?",
-    "endSessionConfirm": "Dit beëindigt de sessie voor alle deelnemers.",
+    "endSessionConfirm": "Dit beÃ«indigt de sessie voor alle deelnemers.",
     "leaveSessionConfirm": "Je wordt uit de sessie verwijderd.",
-    "endSessionConfirmOverlay": "Dit beëindigt de kijksessie voor alle deelnemers.",
+    "endSessionConfirmOverlay": "Dit beÃ«indigt de kijksessie voor alle deelnemers.",
     "leaveSessionConfirmOverlay": "Je wordt losgekoppeld van de kijksessie.",
-    "end": "Beëindigen",
+    "end": "BeÃ«indigen",
     "leave": "Verlaten",
     "syncing": "Synchroniseren...",
     "joinWatchSession": "Kijksessie Deelnemen",
@@ -705,8 +705,29 @@
     "relayUnreachable": "De relayserver is niet bereikbaar. Dit kan worden veroorzaakt doordat je internetprovider de verbinding blokkeert. Je kunt het toch proberen, maar Watch Together werkt mogelijk niet.",
     "reconnectingToHost": "Opnieuw verbinden met host...",
     "participantJoined": "${name} is toegetreden",
-    "participantLeft": "${name} heeft de sessie verlaten"
-  },
+        "participantLeft": "${name} left",
+    "invitations": {
+      "button": "Invitations",
+      "buttonWithCount": "Invitations (${count})",
+      "inviteFriend": "Invite friend",
+      "invitationSent": "Invitation sent",
+      "searchFriends": "Search friends",
+      "searchHint": "Type a name",
+      "noFriendsFound": "No friends found for this account",
+      "homeBadge": "Home",
+      "friendBadge": "Friend",
+      "inboxTitle": "Session invitations",
+      "noPending": "No pending invitations",
+      "sessionLine": "Session: ${sessionId}",
+      "mediaLine": "Media: ${mediaTitle}",
+      "incomingTitle": "Watch Together invitation",
+      "incomingBodyWithMedia": "${fromName} invited you to watch \"${mediaTitle}\"",
+      "incomingBodyWithoutMedia": "${fromName} invited you to a Watch Together session",
+      "later": "Later",
+      "decline": "Decline",
+      "join": "Join",
+      "close": "Close"
+    }},
   "shaders": {
     "title": "Shaders",
     "noShaderDescription": "Geen videoverbetering",
@@ -831,7 +852,7 @@
     "customPlayer": "Aangepaste speler",
     "off": "Uit",
     "launchFailed": "Kan externe speler niet openen",
-    "appNotInstalled": "${name} is niet geïnstalleerd",
+    "appNotInstalled": "${name} is niet geÃ¯nstalleerd",
     "playInExternalPlayer": "Afspelen in externe speler"
   },
   "metadataEdit": {
@@ -896,3 +917,4 @@
     "alwaysEnabled": "Altijd ingeschakeld"
   }
 }
+

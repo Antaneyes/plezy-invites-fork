@@ -19,9 +19,9 @@ export '../../services/base_peer_service.dart' show PeerError, PeerErrorType;
 /// - Sending/receiving sync messages through the relay server
 /// - Reconnection on WebSocket drops
 class WatchTogetherPeerService with KeepaliveMixin {
-  static const String _baseUrl = 'https://ice.plezy.app';
+  static const String _baseUrl = 'https://relay.ombi.es';
   static String get healthUrl => '$_baseUrl/health';
-  static const String _relayUrl = 'wss://ice.plezy.app/relay';
+  static const String _relayUrl = 'wss://relay.ombi.es/relay';
 
   WebSocketChannel? _channel;
   StreamSubscription? _channelSubscription;
@@ -109,7 +109,8 @@ class WatchTogetherPeerService with KeepaliveMixin {
       },
       onError: (error) {
         appLogger.e('WatchTogether: WebSocket error', error: error);
-        _safeAdd(_errorController,
+        _safeAdd(
+          _errorController,
           PeerError(type: PeerErrorType.serverError, message: 'WebSocket error: $error', originalError: error),
         );
         if (setupCompleter != null && !setupCompleter.isCompleted) {
@@ -251,7 +252,8 @@ class WatchTogetherPeerService with KeepaliveMixin {
   void _attemptReconnect() {
     if (_reconnectAttempts >= _maxReconnectAttempts) {
       appLogger.e('WatchTogether: Max reconnect attempts reached');
-      _safeAdd(_errorController,
+      _safeAdd(
+        _errorController,
         const PeerError(
           type: PeerErrorType.connectionFailed,
           message: 'Lost connection to relay after multiple reconnect attempts',

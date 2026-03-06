@@ -362,15 +362,21 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
             downloadProvider: context.read<DownloadProvider>(),
           ),
           update: (_, syncService, downloadProvider, previous) {
-            return previous ??
-                OfflineWatchProvider(
-                  syncService: syncService,
-                  downloadProvider: downloadProvider,
-                );
+            return previous ?? OfflineWatchProvider(syncService: syncService, downloadProvider: downloadProvider);
           },
         ),
         // Existing providers
         ChangeNotifierProvider(create: (context) => UserProfileProvider()),
+        ChangeNotifierProxyProvider<UserProfileProvider, WatchTogetherInvitationProvider>(
+          create: (_) => WatchTogetherInvitationProvider(),
+          update: (_, userProfile, invitationProvider) {
+            final provider = invitationProvider ?? WatchTogetherInvitationProvider();
+            final user = userProfile.currentUser;
+            final invitesEnabled = SettingsService.instanceOrNull?.getWatchTogetherInvitesEnabled() ?? true;
+            provider.syncIdentity(identity: user?.uuid, displayName: user?.displayName, enabled: invitesEnabled);
+            return provider;
+          },
+        ),
         ChangeNotifierProvider(create: (context) => ThemeProvider()),
         ChangeNotifierProvider(create: (context) => SettingsProvider(), lazy: true),
         ChangeNotifierProvider(create: (context) => HiddenLibrariesProvider(), lazy: true),

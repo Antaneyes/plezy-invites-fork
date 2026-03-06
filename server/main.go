@@ -21,11 +21,13 @@ import (
 
 const (
 	maxRoomSize        = 8
+	maxPendingInvites  = 1000
 	rateBurst          = 30
 	rateSustained      = 10
 	cleanupInterval    = 5 * time.Minute
 	emptyRoomMaxAge    = 5 * time.Minute
 	roomMaxAge         = 24 * time.Hour
+	inviteMaxAge       = 30 * time.Minute
 	writeWait          = 10 * time.Second
 	pongWait           = 60 * time.Second
 	pingInterval       = 30 * time.Second
@@ -88,7 +90,11 @@ type clientMsg struct {
 	Type      string          `json:"type"`
 	SessionID string          `json:"sessionId,omitempty"`
 	PeerID    string          `json:"peerId,omitempty"`
+	Identity  string          `json:"identity,omitempty"`
+	DisplayName string        `json:"displayName,omitempty"`
 	To        string          `json:"to,omitempty"`
+	InviteID  string          `json:"inviteId,omitempty"`
+	Action    string          `json:"action,omitempty"`
 	Payload   json.RawMessage `json:"payload,omitempty"`
 }
 
@@ -97,10 +103,53 @@ type serverMsg struct {
 	SessionID string          `json:"sessionId,omitempty"`
 	PeerID    string          `json:"peerId,omitempty"`
 	From      string          `json:"from,omitempty"`
+	Identity  string          `json:"identity,omitempty"`
 	Peers     []string        `json:"peers,omitempty"`
+	Invites   []invitePayload `json:"invites,omitempty"`
+	Invite    *invitePayload  `json:"invite,omitempty"`
 	Code      string          `json:"code,omitempty"`
 	Message   string          `json:"message,omitempty"`
 	Payload   json.RawMessage `json:"payload,omitempty"`
+}
+
+// --- Invitations ---
+
+type Invitation struct {
+	ID            string
+	SessionID     string
+	FromIdentity  string
+	FromName      string
+	ToIdentity    string
+	CreatedAt     time.Time
+	ExpiresAt     time.Time
+	Status        string
+	Payload       json.RawMessage
+}
+
+type invitePayload struct {
+	ID           string          `json:"id"`
+	SessionID    string          `json:"sessionId"`
+	FromIdentity string          `json:"fromIdentity"`
+	FromName     string          `json:"fromName"`
+	ToIdentity   string          `json:"toIdentity"`
+	CreatedAt    int64           `json:"createdAt"`
+	ExpiresAt    int64           `json:"expiresAt"`
+	Status       string          `json:"status"`
+	Payload      json.RawMessage `json:"payload,omitempty"`
+}
+
+func (i *Invitation) toPayload() invitePayload {
+	return invitePayload{
+		ID:           i.ID,
+		SessionID:    i.SessionID,
+		FromIdentity: i.FromIdentity,
+		FromName:     i.FromName,
+		ToIdentity:   i.ToIdentity,
+		CreatedAt:    i.CreatedAt.UnixMilli(),
+		ExpiresAt:    i.ExpiresAt.UnixMilli(),
+		Status:       i.Status,
+		Payload:      i.Payload,
+	}
 }
 
 // --- Room ---
@@ -220,13 +269,108 @@ func (ls *logStore) cleanup() {
 type Server struct {
 	rooms map[string]*Room
 	logs  *logStore
+	identities map[string]map[*websocket.Conn]struct{}
+	connIdentity map[*websocket.Conn]string
+	invitations map[string]*Invitation
+	inviteStorePath string
 	mu    sync.RWMutex
 }
 
-func newServer(logDir string) *Server {
-	s := &Server{rooms: make(map[string]*Room), logs: newLogStore(logDir)}
+func newServer(logDir, inviteStorePath string) *Server {
+	s := &Server{
+		rooms: make(map[string]*Room),
+		logs: newLogStore(logDir),
+		identities: make(map[string]map[*websocket.Conn]struct{}),
+		connIdentity: make(map[*websocket.Conn]string),
+		invitations: make(map[string]*Invitation),
+		inviteStorePath: inviteStorePath,
+	}
+	s.loadInvitationsFromDisk()
 	go s.cleanupLoop()
 	return s
+}
+
+type invitePersisted struct {
+	ID            string          `json:"id"`
+	SessionID     string          `json:"sessionId"`
+	FromIdentity  string          `json:"fromIdentity"`
+	FromName      string          `json:"fromName"`
+	ToIdentity    string          `json:"toIdentity"`
+	CreatedAtMs   int64           `json:"createdAtMs"`
+	ExpiresAtMs   int64           `json:"expiresAtMs"`
+	Status        string          `json:"status"`
+	Payload       json.RawMessage `json:"payload,omitempty"`
+}
+
+func (s *Server) persistInvitationsLocked() {
+	if s.inviteStorePath == "" {
+		return
+	}
+	entries := make([]invitePersisted, 0, len(s.invitations))
+	for _, invite := range s.invitations {
+		if invite.Status != "pending" {
+			continue
+		}
+		entries = append(entries, invitePersisted{
+			ID:           invite.ID,
+			SessionID:    invite.SessionID,
+			FromIdentity: invite.FromIdentity,
+			FromName:     invite.FromName,
+			ToIdentity:   invite.ToIdentity,
+			CreatedAtMs:  invite.CreatedAt.UnixMilli(),
+			ExpiresAtMs:  invite.ExpiresAt.UnixMilli(),
+			Status:       invite.Status,
+			Payload:      invite.Payload,
+		})
+	}
+	data, err := json.Marshal(entries)
+	if err != nil {
+		log.Printf("invites: failed to marshal persistence payload: %v", err)
+		return
+	}
+	if err := os.WriteFile(s.inviteStorePath, data, 0644); err != nil {
+		log.Printf("invites: failed to persist to %s: %v", s.inviteStorePath, err)
+	}
+}
+
+func (s *Server) loadInvitationsFromDisk() {
+	if s.inviteStorePath == "" {
+		return
+	}
+	data, err := os.ReadFile(s.inviteStorePath)
+	if err != nil {
+		if !os.IsNotExist(err) {
+			log.Printf("invites: failed to read %s: %v", s.inviteStorePath, err)
+		}
+		return
+	}
+	var entries []invitePersisted
+	if err := json.Unmarshal(data, &entries); err != nil {
+		log.Printf("invites: failed to parse %s: %v", s.inviteStorePath, err)
+		return
+	}
+	now := time.Now()
+	for _, entry := range entries {
+		if entry.ID == "" || entry.Status != "pending" {
+			continue
+		}
+		expiresAt := time.UnixMilli(entry.ExpiresAtMs)
+		if now.After(expiresAt) {
+			continue
+		}
+		s.invitations[entry.ID] = &Invitation{
+			ID:           entry.ID,
+			SessionID:    entry.SessionID,
+			FromIdentity: entry.FromIdentity,
+			FromName:     entry.FromName,
+			ToIdentity:   entry.ToIdentity,
+			CreatedAt:    time.UnixMilli(entry.CreatedAtMs),
+			ExpiresAt:    expiresAt,
+			Status:       "pending",
+			Payload:      entry.Payload,
+		}
+	}
+	log.Printf("invites: loaded %d pending invite(s) from disk", len(s.invitations))
 }
 
 func (s *Server) cleanupLoop() {
@@ -246,8 +390,121 @@ func (s *Server) cleanupLoop() {
 				delete(s.rooms, id)
 			}
 		}
+		for id, invite := range s.invitations {
+			if invite.Status != "pending" || now.After(invite.ExpiresAt) {
+				delete(s.invitations, id)
+			}
+		}
+		if len(s.invitations) > maxPendingInvites {
+			// Back-pressure protection: drop oldest pending invites first.
+			type pair struct {
+				id string
+				t  time.Time
+			}
+			pending := make([]pair, 0, len(s.invitations))
+			for id, inv := range s.invitations {
+				if inv.Status == "pending" {
+					pending = append(pending, pair{id: id, t: inv.CreatedAt})
+				}
+			}
+			if len(pending) > 0 {
+				// Simple O(n^2) selection for small bounded set.
+				for len(s.invitations) > maxPendingInvites {
+					oldestIdx := 0
+					for idx := 1; idx < len(pending); idx++ {
+						if pending[idx].t.Before(pending[oldestIdx].t) {
+							oldestIdx = idx
+						}
+					}
+					delete(s.invitations, pending[oldestIdx].id)
+					pending = append(pending[:oldestIdx], pending[oldestIdx+1:]...)
+					if len(pending) == 0 {
+						break
+					}
+				}
+			}
+		}
+		s.persistInvitationsLocked()
 		s.mu.Unlock()
 		s.logs.cleanup()
+	}
+}
+
+func generateShortID(length int) string {
+	const chars = "abcdefghijklmnopqrstuvwxyz0123456789"
+	b := make([]byte, length)
+	for i := range b {
+		n, _ := rand.Int(rand.Reader, big.NewInt(int64(len(chars))))
+		b[i] = chars[n.Int64()]
+	}
+	return string(b)
+}
+
+func (s *Server) registerIdentity(conn *websocket.Conn, identity string) {
+	if identity == "" {
+		return
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	if prev, ok := s.connIdentity[conn]; ok && prev != identity {
+		if conns, exists := s.identities[prev]; exists {
+			delete(conns, conn)
+			if len(conns) == 0 {
+				delete(s.identities, prev)
+			}
+		}
+	}
+	if _, ok := s.identities[identity]; !ok {
+		s.identities[identity] = make(map[*websocket.Conn]struct{})
+	}
+	s.identities[identity][conn] = struct{}{}
+	s.connIdentity[conn] = identity
+}
+
+func (s *Server) unregisterIdentity(conn *websocket.Conn) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	identity, ok := s.connIdentity[conn]
+	if !ok {
+		return
+	}
+	delete(s.connIdentity, conn)
+	if conns, exists := s.identities[identity]; exists {
+		delete(conns, conn)
+		if len(conns) == 0 {
+			delete(s.identities, identity)
+		}
+	}
+}
+
+func (s *Server) pendingInvitesFor(identity string) []invitePayload {
+	s.mu.RLock()
+	defer s.mu.RUnlock()
+	now := time.Now()
+	out := make([]invitePayload, 0)
+	for _, invite := range s.invitations {
+		if invite.ToIdentity != identity {
+			continue
+		}
+		if invite.Status != "pending" || now.After(invite.ExpiresAt) {
+			continue
+		}
+		out = append(out, invite.toPayload())
+	}
+	return out
+}
+
+func (s *Server) notifyIdentity(identity string, msg serverMsg) {
+	s.mu.RLock()
+	conns := make([]*websocket.Conn, 0)
+	if peers, ok := s.identities[identity]; ok {
+		for conn := range peers {
+			conns = append(conns, conn)
+		}
+	}
+	s.mu.RUnlock()
+	for _, conn := range conns {
+		s.sendJSON(conn, msg)
 	}
 }
 
@@ -394,6 +651,7 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 	rl := newRateLimiter(rateBurst, rateSustained)
 	var currentRoom *Room
 	var currentPeerID string
+	var currentIdentity string
 
 	// Cleanup on disconnect
 	defer func() {
@@ -406,6 +664,9 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 				PeerID: currentPeerID,
 			})
 			log.Printf("peer %s left room %s", currentPeerID, currentRoom.SessionID)
+		}
+		if currentIdentity != "" {
+			s.unregisterIdentity(conn)
 		}
 	}()
 
@@ -430,6 +691,101 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 		}
 
 		switch msg.Type {
+		case "registerIdentity":
+			if msg.Identity == "" {
+				s.sendError(conn, "invalid_message", "identity required")
+				continue
+			}
+			currentIdentity = msg.Identity
+			s.registerIdentity(conn, msg.Identity)
+			s.sendJSON(conn, serverMsg{Type: "registered", Identity: msg.Identity})
+			pending := s.pendingInvitesFor(msg.Identity)
+			s.sendJSON(conn, serverMsg{Type: "invites", Invites: pending})
+
+		case "getInvites":
+			if currentIdentity == "" {
+				s.sendError(conn, "not_registered", "register identity first")
+				continue
+			}
+			pending := s.pendingInvitesFor(currentIdentity)
+			s.sendJSON(conn, serverMsg{Type: "invites", Invites: pending})
+
+		case "createInvite":
+			if currentIdentity == "" {
+				s.sendError(conn, "not_registered", "register identity first")
+				continue
+			}
+			if msg.To == "" || msg.SessionID == "" {
+				s.sendError(conn, "invalid_message", "to and sessionId required")
+				continue
+			}
+			now := time.Now()
+			invite := &Invitation{
+				ID:           generateShortID(12),
+				SessionID:    msg.SessionID,
+				FromIdentity: currentIdentity,
+				FromName:     msg.DisplayName,
+				ToIdentity:   msg.To,
+				CreatedAt:    now,
+				ExpiresAt:    now.Add(inviteMaxAge),
+				Status:       "pending",
+				Payload:      msg.Payload,
+			}
+			s.mu.Lock()
+			s.invitations[invite.ID] = invite
+			s.persistInvitationsLocked()
+			s.mu.Unlock()
+			payload := invite.toPayload()
+			s.sendJSON(conn, serverMsg{Type: "inviteCreated", Invite: &payload})
+			s.notifyIdentity(msg.To, serverMsg{Type: "inviteReceived", Invite: &payload})
+
+		case "respondInvite":
+			if currentIdentity == "" {
+				s.sendError(conn, "not_registered", "register identity first")
+				continue
+			}
+			if msg.InviteID == "" || (msg.Action != "accepted" && msg.Action != "declined") {
+				s.sendError(conn, "invalid_message", "inviteId and valid action required")
+				continue
+			}
+			var payload *invitePayload
+			var fromIdentity string
+			s.mu.Lock()
+			invite, ok := s.invitations[msg.InviteID]
+			if !ok {
+				s.mu.Unlock()
+				s.sendError(conn, "invite_not_found", "Invite does not exist")
+				continue
+			}
+			if invite.ToIdentity != currentIdentity {
+				s.mu.Unlock()
+				s.sendError(conn, "forbidden", "Invite does not belong to this identity")
+				continue
+			}
+			if time.Now().After(invite.ExpiresAt) {
+				delete(s.invitations, invite.ID)
+				s.persistInvitationsLocked()
+				s.mu.Unlock()
+				s.sendError(conn, "invite_expired", "Invite has expired")
+				continue
+			}
+			invite.Status = msg.Action
+			p := invite.toPayload()
+			payload = &p
+			fromIdentity = invite.FromIdentity
+			if msg.Action != "accepted" {
+				delete(s.invitations, invite.ID)
+			}
+			s.persistInvitationsLocked()
+			s.mu.Unlock()
+
+			s.sendJSON(conn, serverMsg{Type: "inviteUpdated", Invite: payload})
+			s.notifyIdentity(fromIdentity, serverMsg{
+				Type:     "inviteResponded",
+				Identity: currentIdentity,
+				Invite:   payload,
+			})
+
 		case "create":
 			if msg.SessionID == "" || msg.PeerID == "" {
 				s.sendError(conn, "invalid_message", "sessionId and peerId required")
@@ -529,9 +885,10 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 func main() {
 	addr := flag.String("addr", ":8080", "Listen address")
 	logDir := flag.String("log-dir", "/data/logs", "Directory for log file storage")
+	inviteFile := flag.String("invite-file", "/data/logs/invites.json", "Path for persisted pending invites")
 	flag.Parse()
 
-	srv := newServer(*logDir)
+	srv := newServer(*logDir, *inviteFile)
 
 	mux := http.NewServeMux()
 	mux.HandleFunc("/relay", srv.handleWS)

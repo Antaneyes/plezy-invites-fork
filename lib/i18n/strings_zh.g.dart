@@ -94,16 +94,16 @@ class _TranslationsAuthZh implements TranslationsAuthEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get signInWithPlex => '使用 Plex 登录';
-	@override String get showQRCode => '显示二维码';
-	@override String get authenticate => '验证';
-	@override String get debugEnterToken => '调试：输入 Plex Token';
-	@override String get plexTokenLabel => 'Plex 授权令牌 (Auth Token)';
-	@override String get plexTokenHint => '输入你的 Plex.tv 令牌';
-	@override String get authenticationTimeout => '验证超时。请重试。';
-	@override String get scanQRToSignIn => '扫描二维码登录';
-	@override String get waitingForAuth => '等待验证中...\n请在你的浏览器中完成登录。';
-	@override String get useBrowser => '使用浏览器';
+	@override String get signInWithPlex => 'ä½¿ç”¨ Plex ç™»å½•';
+	@override String get showQRCode => 'æ˜¾ç¤ºäºŒç»´ç ';
+	@override String get authenticate => 'éªŒè¯';
+	@override String get debugEnterToken => 'è°ƒè¯•ï¼šè¾“å…¥ Plex Token';
+	@override String get plexTokenLabel => 'Plex æŽˆæƒä»¤ç‰Œ (Auth Token)';
+	@override String get plexTokenHint => 'è¾“å…¥ä½ çš„ Plex.tv ä»¤ç‰Œ';
+	@override String get authenticationTimeout => 'éªŒè¯è¶…æ—¶ã€‚è¯·é‡è¯•ã€‚';
+	@override String get scanQRToSignIn => 'æ‰«æäºŒç»´ç ç™»å½•';
+	@override String get waitingForAuth => 'ç­‰å¾…éªŒè¯ä¸­...\nè¯·åœ¨ä½ çš„æµè§ˆå™¨ä¸­å®Œæˆç™»å½•ã€‚';
+	@override String get useBrowser => 'ä½¿ç”¨æµè§ˆå™¨';
 }
 
 // Path: common
@@ -113,50 +113,50 @@ class _TranslationsCommonZh implements TranslationsCommonEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get cancel => '取消';
-	@override String get save => '保存';
-	@override String get close => '关闭';
-	@override String get clear => '清除';
-	@override String get reset => '重置';
-	@override String get later => '稍后';
-	@override String get submit => '提交';
-	@override String get confirm => '确认';
-	@override String get retry => '重试';
-	@override String get logout => '登出';
-	@override String get unknown => '未知';
-	@override String get refresh => '刷新';
-	@override String get yes => '是';
-	@override String get no => '否';
-	@override String get delete => '删除';
-	@override String get shuffle => '随机播放';
-	@override String get addTo => '添加到...';
-	@override String get createNew => '新建';
-	@override String get remove => '删除';
-	@override String get paste => '粘贴';
-	@override String get connect => '连接';
-	@override String get disconnect => '断开连接';
-	@override String get play => '播放';
-	@override String get pause => '暂停';
-	@override String get resume => '继续';
-	@override String get error => '错误';
-	@override String get search => '搜索';
-	@override String get home => '首页';
-	@override String get back => '返回';
-	@override String get settings => '设置';
-	@override String get mute => '静音';
-	@override String get ok => '确定';
-	@override String get loading => '加载中...';
-	@override String get reconnect => '重新连接';
-	@override String get exitConfirmTitle => '退出应用？';
-	@override String get exitConfirmMessage => '确定要退出吗？';
-	@override String get dontAskAgain => '不再询问';
-	@override String get exit => '退出';
-	@override String get viewAll => '查看全部';
-	@override String get checkingNetwork => '正在检查网络...';
-	@override String get refreshingServers => '正在刷新服务器...';
-	@override String get loadingServers => '正在加载服务器...';
-	@override String get connectingToServers => '正在连接服务器...';
-	@override String get startingOfflineMode => '正在启动离线模式...';
+	@override String get cancel => 'å–æ¶ˆ';
+	@override String get save => 'ä¿å­˜';
+	@override String get close => 'å…³é—­';
+	@override String get clear => 'æ¸…é™¤';
+	@override String get reset => 'é‡ç½®';
+	@override String get later => 'ç¨åŽ';
+	@override String get submit => 'æäº¤';
+	@override String get confirm => 'ç¡®è®¤';
+	@override String get retry => 'é‡è¯•';
+	@override String get logout => 'ç™»å‡º';
+	@override String get unknown => 'æœªçŸ¥';
+	@override String get refresh => 'åˆ·æ–°';
+	@override String get yes => 'æ˜¯';
+	@override String get no => 'å¦';
+	@override String get delete => 'åˆ é™¤';
+	@override String get shuffle => 'éšæœºæ’­æ”¾';
+	@override String get addTo => 'æ·»åŠ åˆ°...';
+	@override String get createNew => 'æ–°å»º';
+	@override String get remove => 'åˆ é™¤';
+	@override String get paste => 'ç²˜è´´';
+	@override String get connect => 'è¿žæŽ¥';
+	@override String get disconnect => 'æ–­å¼€è¿žæŽ¥';
+	@override String get play => 'æ’­æ”¾';
+	@override String get pause => 'æš‚åœ';
+	@override String get resume => 'ç»§ç»­';
+	@override String get error => 'é”™è¯¯';
+	@override String get search => 'æœç´¢';
+	@override String get home => 'é¦–é¡µ';
+	@override String get back => 'è¿”å›ž';
+	@override String get settings => 'è®¾ç½®';
+	@override String get mute => 'é™éŸ³';
+	@override String get ok => 'ç¡®å®š';
+	@override String get loading => 'åŠ è½½ä¸­...';
+	@override String get reconnect => 'é‡æ–°è¿žæŽ¥';
+	@override String get exitConfirmTitle => 'é€€å‡ºåº”ç”¨ï¼Ÿ';
+	@override String get exitConfirmMessage => 'ç¡®å®šè¦é€€å‡ºå—ï¼Ÿ';
+	@override String get dontAskAgain => 'ä¸å†è¯¢é—®';
+	@override String get exit => 'é€€å‡º';
+	@override String get viewAll => 'æŸ¥çœ‹å…¨éƒ¨';
+	@override String get checkingNetwork => 'æ­£åœ¨æ£€æŸ¥ç½‘ç»œ...';
+	@override String get refreshingServers => 'æ­£åœ¨åˆ·æ–°æœåŠ¡å™¨...';
+	@override String get loadingServers => 'æ­£åœ¨åŠ è½½æœåŠ¡å™¨...';
+	@override String get connectingToServers => 'æ­£åœ¨è¿žæŽ¥æœåŠ¡å™¨...';
+	@override String get startingOfflineMode => 'æ­£åœ¨å¯åŠ¨ç¦»çº¿æ¨¡å¼...';
 }
 
 // Path: screens
@@ -166,11 +166,11 @@ class _TranslationsScreensZh implements TranslationsScreensEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get licenses => '许可证';
-	@override String get switchProfile => '切换用户';
-	@override String get subtitleStyling => '字幕样式';
+	@override String get licenses => 'è®¸å¯è¯';
+	@override String get switchProfile => 'åˆ‡æ¢ç”¨æˆ·';
+	@override String get subtitleStyling => 'å­—å¹•æ ·å¼';
 	@override String get mpvConfig => 'mpv.conf';
-	@override String get logs => '日志';
+	@override String get logs => 'æ—¥å¿—';
 }
 
 // Path: update
@@ -180,13 +180,13 @@ class _TranslationsUpdateZh implements TranslationsUpdateEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get available => '有可用更新';
-	@override String versionAvailable({required Object version}) => '版本 ${version} 已发布';
-	@override String currentVersion({required Object version}) => '当前版本: ${version}';
-	@override String get skipVersion => '跳过此版本';
-	@override String get viewRelease => '查看发布详情';
-	@override String get latestVersion => '已安装的版本是可用的最新版本';
-	@override String get checkFailed => '无法检查更新';
+	@override String get available => 'æœ‰å¯ç”¨æ›´æ–°';
+	@override String versionAvailable({required Object version}) => 'ç‰ˆæœ¬ ${version} å·²å‘å¸ƒ';
+	@override String currentVersion({required Object version}) => 'å½“å‰ç‰ˆæœ¬: ${version}';
+	@override String get skipVersion => 'è·³è¿‡æ­¤ç‰ˆæœ¬';
+	@override String get viewRelease => 'æŸ¥çœ‹å‘å¸ƒè¯¦æƒ…';
+	@override String get latestVersion => 'å·²å®‰è£…çš„ç‰ˆæœ¬æ˜¯å¯ç”¨çš„æœ€æ–°ç‰ˆæœ¬';
+	@override String get checkFailed => 'æ— æ³•æ£€æŸ¥æ›´æ–°';
 }
 
 // Path: settings
@@ -196,141 +196,141 @@ class _TranslationsSettingsZh implements TranslationsSettingsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '设置';
-	@override String get language => '语言';
-	@override String get theme => '主题';
-	@override String get appearance => '外观';
-	@override String get videoPlayback => '视频播放';
-	@override String get advanced => '高级';
-	@override String get episodePosterMode => '剧集海报样式';
-	@override String get seriesPoster => '剧集海报';
-	@override String get seriesPosterDescription => '为所有剧集显示剧集海报';
-	@override String get seasonPoster => '季海报';
-	@override String get seasonPosterDescription => '为剧集显示特定季的海报';
-	@override String get episodeThumbnail => '剧集缩略图';
-	@override String get episodeThumbnailDescription => '显示16:9剧集截图缩略图';
-	@override String get showHeroSectionDescription => '在主屏幕上显示精选内容轮播区';
-	@override String get secondsLabel => '秒';
-	@override String get minutesLabel => '分钟';
+	@override String get title => 'è®¾ç½®';
+	@override String get language => 'è¯­è¨€';
+	@override String get theme => 'ä¸»é¢˜';
+	@override String get appearance => 'å¤–è§‚';
+	@override String get videoPlayback => 'è§†é¢‘æ’­æ”¾';
+	@override String get advanced => 'é«˜çº§';
+	@override String get episodePosterMode => 'å‰§é›†æµ·æŠ¥æ ·å¼';
+	@override String get seriesPoster => 'å‰§é›†æµ·æŠ¥';
+	@override String get seriesPosterDescription => 'ä¸ºæ‰€æœ‰å‰§é›†æ˜¾ç¤ºå‰§é›†æµ·æŠ¥';
+	@override String get seasonPoster => 'å­£æµ·æŠ¥';
+	@override String get seasonPosterDescription => 'ä¸ºå‰§é›†æ˜¾ç¤ºç‰¹å®šå­£çš„æµ·æŠ¥';
+	@override String get episodeThumbnail => 'å‰§é›†ç¼©ç•¥å›¾';
+	@override String get episodeThumbnailDescription => 'æ˜¾ç¤º16:9å‰§é›†æˆªå›¾ç¼©ç•¥å›¾';
+	@override String get showHeroSectionDescription => 'åœ¨ä¸»å±å¹•ä¸Šæ˜¾ç¤ºç²¾é€‰å†…å®¹è½®æ’­åŒº';
+	@override String get secondsLabel => 'ç§’';
+	@override String get minutesLabel => 'åˆ†é’Ÿ';
 	@override String get secondsShort => 's';
 	@override String get minutesShort => 'm';
-	@override String durationHint({required Object min, required Object max}) => '输入时长 (${min}-${max})';
-	@override String get systemTheme => '系统';
-	@override String get systemThemeDescription => '跟随系统设置';
-	@override String get lightTheme => '浅色';
-	@override String get darkTheme => '深色';
+	@override String durationHint({required Object min, required Object max}) => 'è¾“å…¥æ—¶é•¿ (${min}-${max})';
+	@override String get systemTheme => 'ç³»ç»Ÿ';
+	@override String get systemThemeDescription => 'è·Ÿéšç³»ç»Ÿè®¾ç½®';
+	@override String get lightTheme => 'æµ…è‰²';
+	@override String get darkTheme => 'æ·±è‰²';
 	@override String get oledTheme => 'OLED';
-	@override String get oledThemeDescription => '纯黑色适用于 OLED 屏幕';
-	@override String get libraryDensity => '媒体库密度';
-	@override String get compact => '紧凑';
-	@override String get compactDescription => '卡片更小，显示更多项目';
-	@override String get normal => '标准';
-	@override String get normalDescription => '默认尺寸';
-	@override String get comfortable => '舒适';
-	@override String get comfortableDescription => '卡片更大，显示更少项目';
-	@override String get viewMode => '视图模式';
-	@override String get gridView => '网格视图';
-	@override String get gridViewDescription => '以网格布局显示项目';
-	@override String get listView => '列表视图';
-	@override String get listViewDescription => '以列表布局显示项目';
-	@override String get showHeroSection => '显示主要精选区';
-	@override String get useGlobalHubs => '使用 Plex 主页布局';
-	@override String get useGlobalHubsDescription => '显示与官方 Plex 客户端相同的主页推荐。关闭时将显示按媒体库分类的推荐。';
-	@override String get showServerNameOnHubs => '在推荐栏显示服务器名称';
-	@override String get showServerNameOnHubsDescription => '始终在推荐栏标题中显示服务器名称。关闭时仅在推荐栏名称重复时显示。';
-	@override String get alwaysKeepSidebarOpen => '始终保持侧边栏展开';
-	@override String get alwaysKeepSidebarOpenDescription => '侧边栏保持展开状态，内容区域自动调整';
-	@override String get showUnwatchedCount => '显示未观看数量';
-	@override String get showUnwatchedCountDescription => '在剧集和季上显示未观看的集数';
-	@override String get hideSpoilers => '隐藏未看剧集的剧透内容';
-	@override String get hideSpoilersDescription => '模糊未观看剧集的缩略图并隐藏其描述';
-	@override String get playerBackend => '播放器引擎';
-	@override String get exoPlayer => 'ExoPlayer（推荐）';
-	@override String get exoPlayerDescription => 'Android 原生播放器，硬件支持更好';
+	@override String get oledThemeDescription => 'çº¯é»‘è‰²é€‚ç”¨äºŽ OLED å±å¹•';
+	@override String get libraryDensity => 'åª’ä½“åº“å¯†åº¦';
+	@override String get compact => 'ç´§å‡‘';
+	@override String get compactDescription => 'å¡ç‰‡æ›´å°ï¼Œæ˜¾ç¤ºæ›´å¤šé¡¹ç›®';
+	@override String get normal => 'æ ‡å‡†';
+	@override String get normalDescription => 'é»˜è®¤å°ºå¯¸';
+	@override String get comfortable => 'èˆ’é€‚';
+	@override String get comfortableDescription => 'å¡ç‰‡æ›´å¤§ï¼Œæ˜¾ç¤ºæ›´å°‘é¡¹ç›®';
+	@override String get viewMode => 'è§†å›¾æ¨¡å¼';
+	@override String get gridView => 'ç½‘æ ¼è§†å›¾';
+	@override String get gridViewDescription => 'ä»¥ç½‘æ ¼å¸ƒå±€æ˜¾ç¤ºé¡¹ç›®';
+	@override String get listView => 'åˆ—è¡¨è§†å›¾';
+	@override String get listViewDescription => 'ä»¥åˆ—è¡¨å¸ƒå±€æ˜¾ç¤ºé¡¹ç›®';
+	@override String get showHeroSection => 'æ˜¾ç¤ºä¸»è¦ç²¾é€‰åŒº';
+	@override String get useGlobalHubs => 'ä½¿ç”¨ Plex ä¸»é¡µå¸ƒå±€';
+	@override String get useGlobalHubsDescription => 'æ˜¾ç¤ºä¸Žå®˜æ–¹ Plex å®¢æˆ·ç«¯ç›¸åŒçš„ä¸»é¡µæŽ¨èã€‚å…³é—­æ—¶å°†æ˜¾ç¤ºæŒ‰åª’ä½“åº“åˆ†ç±»çš„æŽ¨èã€‚';
+	@override String get showServerNameOnHubs => 'åœ¨æŽ¨èæ æ˜¾ç¤ºæœåŠ¡å™¨åç§°';
+	@override String get showServerNameOnHubsDescription => 'å§‹ç»ˆåœ¨æŽ¨èæ æ ‡é¢˜ä¸­æ˜¾ç¤ºæœåŠ¡å™¨åç§°ã€‚å…³é—­æ—¶ä»…åœ¨æŽ¨èæ åç§°é‡å¤æ—¶æ˜¾ç¤ºã€‚';
+	@override String get alwaysKeepSidebarOpen => 'å§‹ç»ˆä¿æŒä¾§è¾¹æ å±•å¼€';
+	@override String get alwaysKeepSidebarOpenDescription => 'ä¾§è¾¹æ ä¿æŒå±•å¼€çŠ¶æ€ï¼Œå†…å®¹åŒºåŸŸè‡ªåŠ¨è°ƒæ•´';
+	@override String get showUnwatchedCount => 'æ˜¾ç¤ºæœªè§‚çœ‹æ•°é‡';
+	@override String get showUnwatchedCountDescription => 'åœ¨å‰§é›†å’Œå­£ä¸Šæ˜¾ç¤ºæœªè§‚çœ‹çš„é›†æ•°';
+	@override String get hideSpoilers => 'éšè—æœªçœ‹å‰§é›†çš„å‰§é€å†…å®¹';
+	@override String get hideSpoilersDescription => 'æ¨¡ç³Šæœªè§‚çœ‹å‰§é›†çš„ç¼©ç•¥å›¾å¹¶éšè—å…¶æè¿°';
+	@override String get playerBackend => 'æ’­æ”¾å™¨å¼•æ“Ž';
+	@override String get exoPlayer => 'ExoPlayerï¼ˆæŽ¨èï¼‰';
+	@override String get exoPlayerDescription => 'Android åŽŸç”Ÿæ’­æ”¾å™¨ï¼Œç¡¬ä»¶æ”¯æŒæ›´å¥½';
 	@override String get mpv => 'mpv';
-	@override String get mpvDescription => '功能更多的高级播放器，支持 ASS 字幕';
-	@override String get hardwareDecoding => '硬件解码';
-	@override String get hardwareDecodingDescription => '如果可用，使用硬件加速';
-	@override String get bufferSize => '缓冲区大小';
+	@override String get mpvDescription => 'åŠŸèƒ½æ›´å¤šçš„é«˜çº§æ’­æ”¾å™¨ï¼Œæ”¯æŒ ASS å­—å¹•';
+	@override String get hardwareDecoding => 'ç¡¬ä»¶è§£ç ';
+	@override String get hardwareDecodingDescription => 'å¦‚æžœå¯ç”¨ï¼Œä½¿ç”¨ç¡¬ä»¶åŠ é€Ÿ';
+	@override String get bufferSize => 'ç¼“å†²åŒºå¤§å°';
 	@override String bufferSizeMB({required Object size}) => '${size}MB';
-	@override String get bufferSizeAuto => '自动（推荐）';
-	@override String bufferSizeWarning({required Object heap, required Object size}) => '您的设备有 ${heap}MB 内存。${size}MB 的缓冲区可能导致播放问题。';
-	@override String get subtitleStyling => '字幕样式';
-	@override String get subtitleStylingDescription => '调整字幕外观';
-	@override String get smallSkipDuration => '短跳过时长';
-	@override String get largeSkipDuration => '长跳过时长';
-	@override String secondsUnit({required Object seconds}) => '${seconds} 秒';
-	@override String get defaultSleepTimer => '默认睡眠定时器';
-	@override String minutesUnit({required Object minutes}) => '${minutes} 分钟';
-	@override String get rememberTrackSelections => '记住每个剧集/电影的音轨选择';
-	@override String get rememberTrackSelectionsDescription => '在播放过程中更改音轨时自动保存音频和字幕语言偏好';
-	@override String get clickVideoTogglesPlayback => '点击视频可切换播放/暂停';
-	@override String get clickVideoTogglesPlaybackDescription => '如果启用此选项，点击视频播放器将播放或暂停视频。否则，点击将显示或隐藏播放控件';
-	@override String get videoPlayerControls => '视频播放器控制';
-	@override String get keyboardShortcuts => '键盘快捷键';
-	@override String get keyboardShortcutsDescription => '自定义键盘快捷键';
-	@override String get videoPlayerNavigation => '视频播放器导航';
-	@override String get videoPlayerNavigationDescription => '使用方向键导航视频播放器控件';
-	@override String get crashReporting => '崩溃报告';
-	@override String get crashReportingDescription => '发送崩溃报告以帮助改进应用';
-	@override String get debugLogging => '调试日志';
-	@override String get debugLoggingDescription => '启用详细日志记录以便故障排除';
-	@override String get viewLogs => '查看日志';
-	@override String get viewLogsDescription => '查看应用程序日志';
-	@override String get clearCache => '清除缓存';
-	@override String get clearCacheDescription => '这将清除所有缓存的图片和数据。清除缓存后，应用程序加载内容可能会变慢。';
-	@override String get clearCacheSuccess => '缓存清除成功';
-	@override String get resetSettings => '重置设置';
-	@override String get resetSettingsDescription => '这会将所有设置重置为其默认值。此操作无法撤销。';
-	@override String get resetSettingsSuccess => '设置重置成功';
-	@override String get shortcutsReset => '快捷键已重置为默认值';
-	@override String get about => '关于';
-	@override String get aboutDescription => '应用程序信息和许可证';
-	@override String get updates => '更新';
-	@override String get updateAvailable => '有可用更新';
-	@override String get checkForUpdates => '检查更新';
-	@override String get validationErrorEnterNumber => '请输入一个有效的数字';
-	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => '时长必须介于 ${min} 和 ${max} ${unit} 之间';
-	@override String shortcutAlreadyAssigned({required Object action}) => '快捷键已被分配给 ${action}';
-	@override String shortcutUpdated({required Object action}) => '快捷键已为 ${action} 更新';
-	@override String get autoSkip => '自动跳过';
-	@override String get autoSkipIntro => '自动跳过片头';
-	@override String get autoSkipIntroDescription => '几秒钟后自动跳过片头标记';
-	@override String get autoSkipCredits => '自动跳过片尾';
-	@override String get autoSkipCreditsDescription => '自动跳过片尾并播放下一集';
-	@override String get autoSkipDelay => '自动跳过延迟';
-	@override String autoSkipDelayDescription({required Object seconds}) => '自动跳过前等待 ${seconds} 秒';
-	@override String get downloads => '下载';
-	@override String get downloadLocationDescription => '选择下载内容的存储位置';
-	@override String get downloadLocationDefault => '默认（应用存储）';
-	@override String get downloadLocationCustom => '自定义位置';
-	@override String get selectFolder => '选择文件夹';
-	@override String get resetToDefault => '重置为默认';
-	@override String currentPath({required Object path}) => '当前: ${path}';
-	@override String get downloadLocationChanged => '下载位置已更改';
-	@override String get downloadLocationReset => '下载位置已重置为默认';
-	@override String get downloadLocationInvalid => '所选文件夹不可写入';
-	@override String get downloadLocationSelectError => '选择文件夹失败';
-	@override String get downloadOnWifiOnly => '仅在 WiFi 时下载';
-	@override String get downloadOnWifiOnlyDescription => '使用蜂窝数据时禁止下载';
-	@override String get cellularDownloadBlocked => '蜂窝数据下已禁用下载。请连接 WiFi 或更改设置。';
-	@override String get maxVolume => '最大音量';
-	@override String get maxVolumeDescription => '允许音量超过 100% 以适应安静的媒体';
+	@override String get bufferSizeAuto => 'è‡ªåŠ¨ï¼ˆæŽ¨èï¼‰';
+	@override String bufferSizeWarning({required Object heap, required Object size}) => 'æ‚¨çš„è®¾å¤‡æœ‰ ${heap}MB å†…å­˜ã€‚${size}MB çš„ç¼“å†²åŒºå¯èƒ½å¯¼è‡´æ’­æ”¾é—®é¢˜ã€‚';
+	@override String get subtitleStyling => 'å­—å¹•æ ·å¼';
+	@override String get subtitleStylingDescription => 'è°ƒæ•´å­—å¹•å¤–è§‚';
+	@override String get smallSkipDuration => 'çŸ­è·³è¿‡æ—¶é•¿';
+	@override String get largeSkipDuration => 'é•¿è·³è¿‡æ—¶é•¿';
+	@override String secondsUnit({required Object seconds}) => '${seconds} ç§’';
+	@override String get defaultSleepTimer => 'é»˜è®¤ç¡çœ å®šæ—¶å™¨';
+	@override String minutesUnit({required Object minutes}) => '${minutes} åˆ†é’Ÿ';
+	@override String get rememberTrackSelections => 'è®°ä½æ¯ä¸ªå‰§é›†/ç”µå½±çš„éŸ³è½¨é€‰æ‹©';
+	@override String get rememberTrackSelectionsDescription => 'åœ¨æ’­æ”¾è¿‡ç¨‹ä¸­æ›´æ”¹éŸ³è½¨æ—¶è‡ªåŠ¨ä¿å­˜éŸ³é¢‘å’Œå­—å¹•è¯­è¨€åå¥½';
+	@override String get clickVideoTogglesPlayback => 'ç‚¹å‡»è§†é¢‘å¯åˆ‡æ¢æ’­æ”¾/æš‚åœ';
+	@override String get clickVideoTogglesPlaybackDescription => 'å¦‚æžœå¯ç”¨æ­¤é€‰é¡¹ï¼Œç‚¹å‡»è§†é¢‘æ’­æ”¾å™¨å°†æ’­æ”¾æˆ–æš‚åœè§†é¢‘ã€‚å¦åˆ™ï¼Œç‚¹å‡»å°†æ˜¾ç¤ºæˆ–éšè—æ’­æ”¾æŽ§ä»¶';
+	@override String get videoPlayerControls => 'è§†é¢‘æ’­æ”¾å™¨æŽ§åˆ¶';
+	@override String get keyboardShortcuts => 'é”®ç›˜å¿«æ·é”®';
+	@override String get keyboardShortcutsDescription => 'è‡ªå®šä¹‰é”®ç›˜å¿«æ·é”®';
+	@override String get videoPlayerNavigation => 'è§†é¢‘æ’­æ”¾å™¨å¯¼èˆª';
+	@override String get videoPlayerNavigationDescription => 'ä½¿ç”¨æ–¹å‘é”®å¯¼èˆªè§†é¢‘æ’­æ”¾å™¨æŽ§ä»¶';
+	@override String get crashReporting => 'å´©æºƒæŠ¥å‘Š';
+	@override String get crashReportingDescription => 'å‘é€å´©æºƒæŠ¥å‘Šä»¥å¸®åŠ©æ”¹è¿›åº”ç”¨';
+	@override String get debugLogging => 'è°ƒè¯•æ—¥å¿—';
+	@override String get debugLoggingDescription => 'å¯ç”¨è¯¦ç»†æ—¥å¿—è®°å½•ä»¥ä¾¿æ•…éšœæŽ’é™¤';
+	@override String get viewLogs => 'æŸ¥çœ‹æ—¥å¿—';
+	@override String get viewLogsDescription => 'æŸ¥çœ‹åº”ç”¨ç¨‹åºæ—¥å¿—';
+	@override String get clearCache => 'æ¸…é™¤ç¼“å­˜';
+	@override String get clearCacheDescription => 'è¿™å°†æ¸…é™¤æ‰€æœ‰ç¼“å­˜çš„å›¾ç‰‡å’Œæ•°æ®ã€‚æ¸…é™¤ç¼“å­˜åŽï¼Œåº”ç”¨ç¨‹åºåŠ è½½å†…å®¹å¯èƒ½ä¼šå˜æ…¢ã€‚';
+	@override String get clearCacheSuccess => 'ç¼“å­˜æ¸…é™¤æˆåŠŸ';
+	@override String get resetSettings => 'é‡ç½®è®¾ç½®';
+	@override String get resetSettingsDescription => 'è¿™ä¼šå°†æ‰€æœ‰è®¾ç½®é‡ç½®ä¸ºå…¶é»˜è®¤å€¼ã€‚æ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚';
+	@override String get resetSettingsSuccess => 'è®¾ç½®é‡ç½®æˆåŠŸ';
+	@override String get shortcutsReset => 'å¿«æ·é”®å·²é‡ç½®ä¸ºé»˜è®¤å€¼';
+	@override String get about => 'å…³äºŽ';
+	@override String get aboutDescription => 'åº”ç”¨ç¨‹åºä¿¡æ¯å’Œè®¸å¯è¯';
+	@override String get updates => 'æ›´æ–°';
+	@override String get updateAvailable => 'æœ‰å¯ç”¨æ›´æ–°';
+	@override String get checkForUpdates => 'æ£€æŸ¥æ›´æ–°';
+	@override String get validationErrorEnterNumber => 'è¯·è¾“å…¥ä¸€ä¸ªæœ‰æ•ˆçš„æ•°å­—';
+	@override String validationErrorDuration({required Object min, required Object max, required Object unit}) => 'æ—¶é•¿å¿…é¡»ä»‹äºŽ ${min} å’Œ ${max} ${unit} ä¹‹é—´';
+	@override String shortcutAlreadyAssigned({required Object action}) => 'å¿«æ·é”®å·²è¢«åˆ†é…ç»™ ${action}';
+	@override String shortcutUpdated({required Object action}) => 'å¿«æ·é”®å·²ä¸º ${action} æ›´æ–°';
+	@override String get autoSkip => 'è‡ªåŠ¨è·³è¿‡';
+	@override String get autoSkipIntro => 'è‡ªåŠ¨è·³è¿‡ç‰‡å¤´';
+	@override String get autoSkipIntroDescription => 'å‡ ç§’é’ŸåŽè‡ªåŠ¨è·³è¿‡ç‰‡å¤´æ ‡è®°';
+	@override String get autoSkipCredits => 'è‡ªåŠ¨è·³è¿‡ç‰‡å°¾';
+	@override String get autoSkipCreditsDescription => 'è‡ªåŠ¨è·³è¿‡ç‰‡å°¾å¹¶æ’­æ”¾ä¸‹ä¸€é›†';
+	@override String get autoSkipDelay => 'è‡ªåŠ¨è·³è¿‡å»¶è¿Ÿ';
+	@override String autoSkipDelayDescription({required Object seconds}) => 'è‡ªåŠ¨è·³è¿‡å‰ç­‰å¾… ${seconds} ç§’';
+	@override String get downloads => 'ä¸‹è½½';
+	@override String get downloadLocationDescription => 'é€‰æ‹©ä¸‹è½½å†…å®¹çš„å­˜å‚¨ä½ç½®';
+	@override String get downloadLocationDefault => 'é»˜è®¤ï¼ˆåº”ç”¨å­˜å‚¨ï¼‰';
+	@override String get downloadLocationCustom => 'è‡ªå®šä¹‰ä½ç½®';
+	@override String get selectFolder => 'é€‰æ‹©æ–‡ä»¶å¤¹';
+	@override String get resetToDefault => 'é‡ç½®ä¸ºé»˜è®¤';
+	@override String currentPath({required Object path}) => 'å½“å‰: ${path}';
+	@override String get downloadLocationChanged => 'ä¸‹è½½ä½ç½®å·²æ›´æ”¹';
+	@override String get downloadLocationReset => 'ä¸‹è½½ä½ç½®å·²é‡ç½®ä¸ºé»˜è®¤';
+	@override String get downloadLocationInvalid => 'æ‰€é€‰æ–‡ä»¶å¤¹ä¸å¯å†™å…¥';
+	@override String get downloadLocationSelectError => 'é€‰æ‹©æ–‡ä»¶å¤¹å¤±è´¥';
+	@override String get downloadOnWifiOnly => 'ä»…åœ¨ WiFi æ—¶ä¸‹è½½';
+	@override String get downloadOnWifiOnlyDescription => 'ä½¿ç”¨èœ‚çªæ•°æ®æ—¶ç¦æ­¢ä¸‹è½½';
+	@override String get cellularDownloadBlocked => 'èœ‚çªæ•°æ®ä¸‹å·²ç¦ç”¨ä¸‹è½½ã€‚è¯·è¿žæŽ¥ WiFi æˆ–æ›´æ”¹è®¾ç½®ã€‚';
+	@override String get maxVolume => 'æœ€å¤§éŸ³é‡';
+	@override String get maxVolumeDescription => 'å…è®¸éŸ³é‡è¶…è¿‡ 100% ä»¥é€‚åº”å®‰é™çš„åª’ä½“';
 	@override String maxVolumePercent({required Object percent}) => '${percent}%';
-	@override String get discordRichPresence => 'Discord 动态状态';
-	@override String get discordRichPresenceDescription => '在 Discord 上显示您正在观看的内容';
-	@override String get autoPip => '自动画中画';
-	@override String get autoPipDescription => '在播放期间离开应用时自动进入画中画模式';
-	@override String get matchContentFrameRate => '匹配内容帧率';
-	@override String get matchContentFrameRateDescription => '调整显示刷新率以匹配视频内容，减少画面抖动并节省电量';
+	@override String get discordRichPresence => 'Discord åŠ¨æ€çŠ¶æ€';
+	@override String get discordRichPresenceDescription => 'åœ¨ Discord ä¸Šæ˜¾ç¤ºæ‚¨æ­£åœ¨è§‚çœ‹çš„å†…å®¹';
+	@override String get autoPip => 'è‡ªåŠ¨ç”»ä¸­ç”»';
+	@override String get autoPipDescription => 'åœ¨æ’­æ”¾æœŸé—´ç¦»å¼€åº”ç”¨æ—¶è‡ªåŠ¨è¿›å…¥ç”»ä¸­ç”»æ¨¡å¼';
+	@override String get matchContentFrameRate => 'åŒ¹é…å†…å®¹å¸§çŽ‡';
+	@override String get matchContentFrameRateDescription => 'è°ƒæ•´æ˜¾ç¤ºåˆ·æ–°çŽ‡ä»¥åŒ¹é…è§†é¢‘å†…å®¹ï¼Œå‡å°‘ç”»é¢æŠ–åŠ¨å¹¶èŠ‚çœç”µé‡';
 	@override String get tunneledPlayback => 'Tunneled Playback';
 	@override String get tunneledPlaybackDescription => 'Use hardware-accelerated video tunneling. Disable if you see a black screen with audio on HDR content';
-	@override String get requireProfileSelectionOnOpen => '打开应用时询问配置文件';
-	@override String get requireProfileSelectionOnOpenDescription => '每次打开应用时显示配置文件选择';
-	@override String get confirmExitOnBack => '退出前确认';
-	@override String get confirmExitOnBackDescription => '按返回键退出应用时显示确认对话框';
-	@override String get showNavBarLabels => '显示导航栏标签';
-	@override String get showNavBarLabelsDescription => '在导航栏图标下方显示文字标签';
+	@override String get requireProfileSelectionOnOpen => 'æ‰“å¼€åº”ç”¨æ—¶è¯¢é—®é…ç½®æ–‡ä»¶';
+	@override String get requireProfileSelectionOnOpenDescription => 'æ¯æ¬¡æ‰“å¼€åº”ç”¨æ—¶æ˜¾ç¤ºé…ç½®æ–‡ä»¶é€‰æ‹©';
+	@override String get confirmExitOnBack => 'é€€å‡ºå‰ç¡®è®¤';
+	@override String get confirmExitOnBackDescription => 'æŒ‰è¿”å›žé”®é€€å‡ºåº”ç”¨æ—¶æ˜¾ç¤ºç¡®è®¤å¯¹è¯æ¡†';
+	@override String get showNavBarLabels => 'æ˜¾ç¤ºå¯¼èˆªæ æ ‡ç­¾';
+	@override String get showNavBarLabelsDescription => 'åœ¨å¯¼èˆªæ å›¾æ ‡ä¸‹æ–¹æ˜¾ç¤ºæ–‡å­—æ ‡ç­¾';
 }
 
 // Path: search
@@ -340,10 +340,10 @@ class _TranslationsSearchZh implements TranslationsSearchEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get hint => '搜索电影、系列、音乐...';
-	@override String get tryDifferentTerm => '尝试不同的搜索词';
-	@override String get searchYourMedia => '搜索媒体';
-	@override String get enterTitleActorOrKeyword => '输入标题、演员或关键词';
+	@override String get hint => 'æœç´¢ç”µå½±ã€ç³»åˆ—ã€éŸ³ä¹...';
+	@override String get tryDifferentTerm => 'å°è¯•ä¸åŒçš„æœç´¢è¯';
+	@override String get searchYourMedia => 'æœç´¢åª’ä½“';
+	@override String get enterTitleActorOrKeyword => 'è¾“å…¥æ ‡é¢˜ã€æ¼”å‘˜æˆ–å…³é”®è¯';
 }
 
 // Path: hotkeys
@@ -353,8 +353,8 @@ class _TranslationsHotkeysZh implements TranslationsHotkeysEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String setShortcutFor({required Object actionName}) => '为 ${actionName} 设置快捷键';
-	@override String get clearShortcut => '清除快捷键';
+	@override String setShortcutFor({required Object actionName}) => 'ä¸º ${actionName} è®¾ç½®å¿«æ·é”®';
+	@override String get clearShortcut => 'æ¸…é™¤å¿«æ·é”®';
 	@override late final _TranslationsHotkeysActionsZh actions = _TranslationsHotkeysActionsZh._(_root);
 }
 
@@ -365,9 +365,9 @@ class _TranslationsPinEntryZh implements TranslationsPinEntryEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get enterPin => '输入 PIN';
-	@override String get showPin => '显示 PIN';
-	@override String get hidePin => '隐藏 PIN';
+	@override String get enterPin => 'è¾“å…¥ PIN';
+	@override String get showPin => 'æ˜¾ç¤º PIN';
+	@override String get hidePin => 'éšè— PIN';
 }
 
 // Path: fileInfo
@@ -377,29 +377,29 @@ class _TranslationsFileInfoZh implements TranslationsFileInfoEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '文件信息';
-	@override String get video => '视频';
-	@override String get audio => '音频';
-	@override String get file => '文件';
-	@override String get advanced => '高级';
-	@override String get codec => '编解码器';
-	@override String get resolution => '分辨率';
-	@override String get bitrate => '比特率';
-	@override String get frameRate => '帧率';
-	@override String get aspectRatio => '宽高比';
-	@override String get profile => '配置文件';
-	@override String get bitDepth => '位深度';
-	@override String get colorSpace => '色彩空间';
-	@override String get colorRange => '色彩范围';
-	@override String get colorPrimaries => '颜色原色';
-	@override String get chromaSubsampling => '色度子采样';
-	@override String get channels => '声道';
-	@override String get path => '路径';
-	@override String get size => '大小';
-	@override String get container => '容器';
-	@override String get duration => '时长';
-	@override String get optimizedForStreaming => '已优化用于流媒体';
-	@override String get has64bitOffsets => '64位偏移量';
+	@override String get title => 'æ–‡ä»¶ä¿¡æ¯';
+	@override String get video => 'è§†é¢‘';
+	@override String get audio => 'éŸ³é¢‘';
+	@override String get file => 'æ–‡ä»¶';
+	@override String get advanced => 'é«˜çº§';
+	@override String get codec => 'ç¼–è§£ç å™¨';
+	@override String get resolution => 'åˆ†è¾¨çŽ‡';
+	@override String get bitrate => 'æ¯”ç‰¹çŽ‡';
+	@override String get frameRate => 'å¸§çŽ‡';
+	@override String get aspectRatio => 'å®½é«˜æ¯”';
+	@override String get profile => 'é…ç½®æ–‡ä»¶';
+	@override String get bitDepth => 'ä½æ·±åº¦';
+	@override String get colorSpace => 'è‰²å½©ç©ºé—´';
+	@override String get colorRange => 'è‰²å½©èŒƒå›´';
+	@override String get colorPrimaries => 'é¢œè‰²åŽŸè‰²';
+	@override String get chromaSubsampling => 'è‰²åº¦å­é‡‡æ ·';
+	@override String get channels => 'å£°é“';
+	@override String get path => 'è·¯å¾„';
+	@override String get size => 'å¤§å°';
+	@override String get container => 'å®¹å™¨';
+	@override String get duration => 'æ—¶é•¿';
+	@override String get optimizedForStreaming => 'å·²ä¼˜åŒ–ç”¨äºŽæµåª’ä½“';
+	@override String get has64bitOffsets => '64ä½åç§»é‡';
 }
 
 // Path: mediaMenu
@@ -409,19 +409,19 @@ class _TranslationsMediaMenuZh implements TranslationsMediaMenuEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get markAsWatched => '标记为已观看';
-	@override String get markAsUnwatched => '标记为未观看';
-	@override String get removeFromContinueWatching => '从继续观看中移除';
-	@override String get goToSeries => '转到系列';
-	@override String get goToSeason => '转到季';
-	@override String get shufflePlay => '随机播放';
-	@override String get fileInfo => '文件信息';
-	@override String get deleteFromServer => '从服务器删除';
-	@override String get confirmDelete => '这将永久删除此媒体及其文件。此操作无法撤销。';
-	@override String get deleteMultipleWarning => '这包括所有剧集及其文件。';
-	@override String get mediaDeletedSuccessfully => '媒体项已成功删除';
-	@override String get mediaFailedToDelete => '删除媒体项失败';
-	@override String get rate => '评分';
+	@override String get markAsWatched => 'æ ‡è®°ä¸ºå·²è§‚çœ‹';
+	@override String get markAsUnwatched => 'æ ‡è®°ä¸ºæœªè§‚çœ‹';
+	@override String get removeFromContinueWatching => 'ä»Žç»§ç»­è§‚çœ‹ä¸­ç§»é™¤';
+	@override String get goToSeries => 'è½¬åˆ°ç³»åˆ—';
+	@override String get goToSeason => 'è½¬åˆ°å­£';
+	@override String get shufflePlay => 'éšæœºæ’­æ”¾';
+	@override String get fileInfo => 'æ–‡ä»¶ä¿¡æ¯';
+	@override String get deleteFromServer => 'ä»ŽæœåŠ¡å™¨åˆ é™¤';
+	@override String get confirmDelete => 'è¿™å°†æ°¸ä¹…åˆ é™¤æ­¤åª’ä½“åŠå…¶æ–‡ä»¶ã€‚æ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚';
+	@override String get deleteMultipleWarning => 'è¿™åŒ…æ‹¬æ‰€æœ‰å‰§é›†åŠå…¶æ–‡ä»¶ã€‚';
+	@override String get mediaDeletedSuccessfully => 'åª’ä½“é¡¹å·²æˆåŠŸåˆ é™¤';
+	@override String get mediaFailedToDelete => 'åˆ é™¤åª’ä½“é¡¹å¤±è´¥';
+	@override String get rate => 'è¯„åˆ†';
 }
 
 // Path: accessibility
@@ -431,14 +431,14 @@ class _TranslationsAccessibilityZh implements TranslationsAccessibilityEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String mediaCardMovie({required Object title}) => '${title}, 电影';
-	@override String mediaCardShow({required Object title}) => '${title}, 电视剧';
+	@override String mediaCardMovie({required Object title}) => '${title}, ç”µå½±';
+	@override String mediaCardShow({required Object title}) => '${title}, ç”µè§†å‰§';
 	@override String mediaCardEpisode({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}';
 	@override String mediaCardSeason({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}';
-	@override String get mediaCardWatched => '已观看';
-	@override String mediaCardPartiallyWatched({required Object percent}) => '已观看 ${percent} 百分比';
-	@override String get mediaCardUnwatched => '未观看';
-	@override String get tapToPlay => '点击播放';
+	@override String get mediaCardWatched => 'å·²è§‚çœ‹';
+	@override String mediaCardPartiallyWatched({required Object percent}) => 'å·²è§‚çœ‹ ${percent} ç™¾åˆ†æ¯”';
+	@override String get mediaCardUnwatched => 'æœªè§‚çœ‹';
+	@override String get tapToPlay => 'ç‚¹å‡»æ’­æ”¾';
 }
 
 // Path: tooltips
@@ -448,10 +448,10 @@ class _TranslationsTooltipsZh implements TranslationsTooltipsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get shufflePlay => '随机播放';
-	@override String get playTrailer => '播放预告片';
-	@override String get markAsWatched => '标记为已观看';
-	@override String get markAsUnwatched => '标记为未观看';
+	@override String get shufflePlay => 'éšæœºæ’­æ”¾';
+	@override String get playTrailer => 'æ’­æ”¾é¢„å‘Šç‰‡';
+	@override String get markAsWatched => 'æ ‡è®°ä¸ºå·²è§‚çœ‹';
+	@override String get markAsUnwatched => 'æ ‡è®°ä¸ºæœªè§‚çœ‹';
 }
 
 // Path: videoControls
@@ -461,60 +461,60 @@ class _TranslationsVideoControlsZh implements TranslationsVideoControlsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get audioLabel => '音频';
-	@override String get subtitlesLabel => '字幕';
-	@override String get resetToZero => '重置为 0ms';
+	@override String get audioLabel => 'éŸ³é¢‘';
+	@override String get subtitlesLabel => 'å­—å¹•';
+	@override String get resetToZero => 'é‡ç½®ä¸º 0ms';
 	@override String addTime({required Object amount, required Object unit}) => '+${amount}${unit}';
 	@override String minusTime({required Object amount, required Object unit}) => '-${amount}${unit}';
-	@override String playsLater({required Object label}) => '${label} 播放较晚';
-	@override String playsEarlier({required Object label}) => '${label} 播放较早';
-	@override String get noOffset => '无偏移';
-	@override String get letterbox => '信箱模式（Letterbox）';
-	@override String get fillScreen => '填充屏幕';
-	@override String get stretch => '拉伸';
-	@override String get lockRotation => '锁定旋转';
-	@override String get unlockRotation => '解锁旋转';
-	@override String get timerActive => '定时器已激活';
-	@override String playbackWillPauseIn({required Object duration}) => '播放将在 ${duration} 后暂停';
-	@override String get sleepTimerCompleted => '睡眠定时器已完成 - 播放已暂停';
-	@override String get stillWatching => '还在看吗？';
-	@override String pausingIn({required Object seconds}) => '${seconds}秒后暂停';
-	@override String get continueWatching => '继续';
-	@override String get autoPlayNext => '自动播放下一集';
-	@override String get playNext => '播放下一集';
-	@override String get playButton => '播放';
-	@override String get pauseButton => '暂停';
-	@override String seekBackwardButton({required Object seconds}) => '后退 ${seconds} 秒';
-	@override String seekForwardButton({required Object seconds}) => '前进 ${seconds} 秒';
-	@override String get previousButton => '上一集';
-	@override String get nextButton => '下一集';
-	@override String get previousChapterButton => '上一章节';
-	@override String get nextChapterButton => '下一章节';
-	@override String get muteButton => '静音';
-	@override String get unmuteButton => '取消静音';
-	@override String get settingsButton => '视频设置';
-	@override String get audioTrackButton => '音轨';
-	@override String get subtitlesButton => '字幕';
-	@override String get tracksButton => '音频和字幕';
-	@override String get chaptersButton => '章节';
-	@override String get versionsButton => '视频版本';
-	@override String get pipButton => '画中画模式';
-	@override String get aspectRatioButton => '宽高比';
-	@override String get ambientLighting => '氛围灯光';
-	@override String get ambientLightingOn => '开启氛围灯光';
-	@override String get ambientLightingOff => '关闭氛围灯光';
-	@override String get fullscreenButton => '进入全屏';
-	@override String get exitFullscreenButton => '退出全屏';
-	@override String get alwaysOnTopButton => '置顶窗口';
-	@override String get rotationLockButton => '旋转锁定';
-	@override String get timelineSlider => '视频时间轴';
-	@override String get volumeSlider => '音量调节';
-	@override String endsAt({required Object time}) => '${time} 结束';
-	@override String get pipActive => '正在画中画模式中播放';
-	@override String get pipFailed => '画中画启动失败';
+	@override String playsLater({required Object label}) => '${label} æ’­æ”¾è¾ƒæ™š';
+	@override String playsEarlier({required Object label}) => '${label} æ’­æ”¾è¾ƒæ—©';
+	@override String get noOffset => 'æ— åç§»';
+	@override String get letterbox => 'ä¿¡ç®±æ¨¡å¼ï¼ˆLetterboxï¼‰';
+	@override String get fillScreen => 'å¡«å……å±å¹•';
+	@override String get stretch => 'æ‹‰ä¼¸';
+	@override String get lockRotation => 'é”å®šæ—‹è½¬';
+	@override String get unlockRotation => 'è§£é”æ—‹è½¬';
+	@override String get timerActive => 'å®šæ—¶å™¨å·²æ¿€æ´»';
+	@override String playbackWillPauseIn({required Object duration}) => 'æ’­æ”¾å°†åœ¨ ${duration} åŽæš‚åœ';
+	@override String get sleepTimerCompleted => 'ç¡çœ å®šæ—¶å™¨å·²å®Œæˆ - æ’­æ”¾å·²æš‚åœ';
+	@override String get stillWatching => 'è¿˜åœ¨çœ‹å—ï¼Ÿ';
+	@override String pausingIn({required Object seconds}) => '${seconds}ç§’åŽæš‚åœ';
+	@override String get continueWatching => 'ç»§ç»­';
+	@override String get autoPlayNext => 'è‡ªåŠ¨æ’­æ”¾ä¸‹ä¸€é›†';
+	@override String get playNext => 'æ’­æ”¾ä¸‹ä¸€é›†';
+	@override String get playButton => 'æ’­æ”¾';
+	@override String get pauseButton => 'æš‚åœ';
+	@override String seekBackwardButton({required Object seconds}) => 'åŽé€€ ${seconds} ç§’';
+	@override String seekForwardButton({required Object seconds}) => 'å‰è¿› ${seconds} ç§’';
+	@override String get previousButton => 'ä¸Šä¸€é›†';
+	@override String get nextButton => 'ä¸‹ä¸€é›†';
+	@override String get previousChapterButton => 'ä¸Šä¸€ç« èŠ‚';
+	@override String get nextChapterButton => 'ä¸‹ä¸€ç« èŠ‚';
+	@override String get muteButton => 'é™éŸ³';
+	@override String get unmuteButton => 'å–æ¶ˆé™éŸ³';
+	@override String get settingsButton => 'è§†é¢‘è®¾ç½®';
+	@override String get audioTrackButton => 'éŸ³è½¨';
+	@override String get subtitlesButton => 'å­—å¹•';
+	@override String get tracksButton => 'éŸ³é¢‘å’Œå­—å¹•';
+	@override String get chaptersButton => 'ç« èŠ‚';
+	@override String get versionsButton => 'è§†é¢‘ç‰ˆæœ¬';
+	@override String get pipButton => 'ç”»ä¸­ç”»æ¨¡å¼';
+	@override String get aspectRatioButton => 'å®½é«˜æ¯”';
+	@override String get ambientLighting => 'æ°›å›´ç¯å…‰';
+	@override String get ambientLightingOn => 'å¼€å¯æ°›å›´ç¯å…‰';
+	@override String get ambientLightingOff => 'å…³é—­æ°›å›´ç¯å…‰';
+	@override String get fullscreenButton => 'è¿›å…¥å…¨å±';
+	@override String get exitFullscreenButton => 'é€€å‡ºå…¨å±';
+	@override String get alwaysOnTopButton => 'ç½®é¡¶çª—å£';
+	@override String get rotationLockButton => 'æ—‹è½¬é”å®š';
+	@override String get timelineSlider => 'è§†é¢‘æ—¶é—´è½´';
+	@override String get volumeSlider => 'éŸ³é‡è°ƒèŠ‚';
+	@override String endsAt({required Object time}) => '${time} ç»“æŸ';
+	@override String get pipActive => 'æ­£åœ¨ç”»ä¸­ç”»æ¨¡å¼ä¸­æ’­æ”¾';
+	@override String get pipFailed => 'ç”»ä¸­ç”»å¯åŠ¨å¤±è´¥';
 	@override late final _TranslationsVideoControlsPipErrorsZh pipErrors = _TranslationsVideoControlsPipErrorsZh._(_root);
-	@override String get chapters => '章节';
-	@override String get noChaptersAvailable => '没有可用的章节';
+	@override String get chapters => 'ç« èŠ‚';
+	@override String get noChaptersAvailable => 'æ²¡æœ‰å¯ç”¨çš„ç« èŠ‚';
 	@override String get queue => 'Queue';
 	@override String get noQueueItems => 'No items in queue';
 }
@@ -526,10 +526,10 @@ class _TranslationsUserStatusZh implements TranslationsUserStatusEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get admin => '管理员';
-	@override String get restricted => '受限';
-	@override String get protected => '受保护';
-	@override String get current => '当前';
+	@override String get admin => 'ç®¡ç†å‘˜';
+	@override String get restricted => 'å—é™';
+	@override String get protected => 'å—ä¿æŠ¤';
+	@override String get current => 'å½“å‰';
 }
 
 // Path: messages
@@ -539,36 +539,36 @@ class _TranslationsMessagesZh implements TranslationsMessagesEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get markedAsWatched => '已标记为已观看';
-	@override String get markedAsUnwatched => '已标记为未观看';
-	@override String get markedAsWatchedOffline => '已标记为已观看 (将在联网时同步)';
-	@override String get markedAsUnwatchedOffline => '已标记为未观看 (将在联网时同步)';
-	@override String get removedFromContinueWatching => '已从继续观看中移除';
-	@override String errorLoading({required Object error}) => '错误: ${error}';
-	@override String get fileInfoNotAvailable => '文件信息不可用';
-	@override String errorLoadingFileInfo({required Object error}) => '加载文件信息时出错: ${error}';
-	@override String get errorLoadingSeries => '加载系列时出错';
-	@override String get errorLoadingSeason => '加载季时出错';
-	@override String get musicNotSupported => '尚不支持播放音乐';
-	@override String get logsCleared => '日志已清除';
-	@override String get logsCopied => '日志已复制到剪贴板';
-	@override String get noLogsAvailable => '没有可用日志';
-	@override String libraryScanning({required Object title}) => '正在扫描 “${title}”...';
-	@override String libraryScanStarted({required Object title}) => '已开始扫描 “${title}” 媒体库';
-	@override String libraryScanFailed({required Object error}) => '无法扫描媒体库: ${error}';
-	@override String metadataRefreshing({required Object title}) => '正在刷新 “${title}” 的元数据...';
-	@override String metadataRefreshStarted({required Object title}) => '已开始刷新 “${title}” 的元数据';
-	@override String metadataRefreshFailed({required Object error}) => '无法刷新元数据: ${error}';
-	@override String get logoutConfirm => '你确定要登出吗？';
-	@override String get noSeasonsFound => '未找到季';
-	@override String get noEpisodesFound => '在第一季中未找到剧集';
-	@override String get noEpisodesFoundGeneral => '未找到剧集';
-	@override String get noResultsFound => '未找到结果';
-	@override String sleepTimerSet({required Object label}) => '睡眠定时器已设置为 ${label}';
-	@override String get noItemsAvailable => '没有可用的项目';
-	@override String get failedToCreatePlayQueueNoItems => '创建播放队列失败 - 没有项目';
-	@override String failedPlayback({required Object action, required Object error}) => '无法${action}: ${error}';
-	@override String get switchingToCompatiblePlayer => '正在切换到兼容的播放器...';
+	@override String get markedAsWatched => 'å·²æ ‡è®°ä¸ºå·²è§‚çœ‹';
+	@override String get markedAsUnwatched => 'å·²æ ‡è®°ä¸ºæœªè§‚çœ‹';
+	@override String get markedAsWatchedOffline => 'å·²æ ‡è®°ä¸ºå·²è§‚çœ‹ (å°†åœ¨è”ç½‘æ—¶åŒæ­¥)';
+	@override String get markedAsUnwatchedOffline => 'å·²æ ‡è®°ä¸ºæœªè§‚çœ‹ (å°†åœ¨è”ç½‘æ—¶åŒæ­¥)';
+	@override String get removedFromContinueWatching => 'å·²ä»Žç»§ç»­è§‚çœ‹ä¸­ç§»é™¤';
+	@override String errorLoading({required Object error}) => 'é”™è¯¯: ${error}';
+	@override String get fileInfoNotAvailable => 'æ–‡ä»¶ä¿¡æ¯ä¸å¯ç”¨';
+	@override String errorLoadingFileInfo({required Object error}) => 'åŠ è½½æ–‡ä»¶ä¿¡æ¯æ—¶å‡ºé”™: ${error}';
+	@override String get errorLoadingSeries => 'åŠ è½½ç³»åˆ—æ—¶å‡ºé”™';
+	@override String get errorLoadingSeason => 'åŠ è½½å­£æ—¶å‡ºé”™';
+	@override String get musicNotSupported => 'å°šä¸æ”¯æŒæ’­æ”¾éŸ³ä¹';
+	@override String get logsCleared => 'æ—¥å¿—å·²æ¸…é™¤';
+	@override String get logsCopied => 'æ—¥å¿—å·²å¤åˆ¶åˆ°å‰ªè´´æ¿';
+	@override String get noLogsAvailable => 'æ²¡æœ‰å¯ç”¨æ—¥å¿—';
+	@override String libraryScanning({required Object title}) => 'æ­£åœ¨æ‰«æ â€œ${title}â€...';
+	@override String libraryScanStarted({required Object title}) => 'å·²å¼€å§‹æ‰«æ â€œ${title}â€ åª’ä½“åº“';
+	@override String libraryScanFailed({required Object error}) => 'æ— æ³•æ‰«æåª’ä½“åº“: ${error}';
+	@override String metadataRefreshing({required Object title}) => 'æ­£åœ¨åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®...';
+	@override String metadataRefreshStarted({required Object title}) => 'å·²å¼€å§‹åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®';
+	@override String metadataRefreshFailed({required Object error}) => 'æ— æ³•åˆ·æ–°å…ƒæ•°æ®: ${error}';
+	@override String get logoutConfirm => 'ä½ ç¡®å®šè¦ç™»å‡ºå—ï¼Ÿ';
+	@override String get noSeasonsFound => 'æœªæ‰¾åˆ°å­£';
+	@override String get noEpisodesFound => 'åœ¨ç¬¬ä¸€å­£ä¸­æœªæ‰¾åˆ°å‰§é›†';
+	@override String get noEpisodesFoundGeneral => 'æœªæ‰¾åˆ°å‰§é›†';
+	@override String get noResultsFound => 'æœªæ‰¾åˆ°ç»“æžœ';
+	@override String sleepTimerSet({required Object label}) => 'ç¡çœ å®šæ—¶å™¨å·²è®¾ç½®ä¸º ${label}';
+	@override String get noItemsAvailable => 'æ²¡æœ‰å¯ç”¨çš„é¡¹ç›®';
+	@override String get failedToCreatePlayQueueNoItems => 'åˆ›å»ºæ’­æ”¾é˜Ÿåˆ—å¤±è´¥ - æ²¡æœ‰é¡¹ç›®';
+	@override String failedPlayback({required Object action, required Object error}) => 'æ— æ³•${action}: ${error}';
+	@override String get switchingToCompatiblePlayer => 'æ­£åœ¨åˆ‡æ¢åˆ°å…¼å®¹çš„æ’­æ”¾å™¨...';
 	@override String get logsUploaded => 'Logs uploaded';
 	@override String get logsUploadFailed => 'Failed to upload logs';
 	@override String get logId => 'Log ID';
@@ -581,13 +581,13 @@ class _TranslationsSubtitlingStylingZh implements TranslationsSubtitlingStylingE
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get stylingOptions => '样式选项';
-	@override String get fontSize => '字号';
-	@override String get textColor => '文本颜色';
-	@override String get borderSize => '边框大小';
-	@override String get borderColor => '边框颜色';
-	@override String get backgroundOpacity => '背景不透明度';
-	@override String get backgroundColor => '背景颜色';
+	@override String get stylingOptions => 'æ ·å¼é€‰é¡¹';
+	@override String get fontSize => 'å­—å·';
+	@override String get textColor => 'æ–‡æœ¬é¢œè‰²';
+	@override String get borderSize => 'è¾¹æ¡†å¤§å°';
+	@override String get borderColor => 'è¾¹æ¡†é¢œè‰²';
+	@override String get backgroundOpacity => 'èƒŒæ™¯ä¸é€æ˜Žåº¦';
+	@override String get backgroundColor => 'èƒŒæ™¯é¢œè‰²';
 	@override String get position => 'Position';
 }
 
@@ -598,19 +598,19 @@ class _TranslationsMpvConfigZh implements TranslationsMpvConfigEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => 'mpv 配置';
-	@override String get description => '高级视频播放器设置';
-	@override String get presets => '预设';
-	@override String get noPresets => '没有保存的预设';
-	@override String get saveAsPreset => '保存为预设...';
-	@override String get presetName => '预设名称';
-	@override String get presetNameHint => '输入此预设的名称';
-	@override String get loadPreset => '加载';
-	@override String get deletePreset => '删除';
-	@override String get presetSaved => '预设已保存';
-	@override String get presetLoaded => '预设已加载';
-	@override String get presetDeleted => '预设已删除';
-	@override String get confirmDeletePreset => '确定要删除此预设吗？';
+	@override String get title => 'mpv é…ç½®';
+	@override String get description => 'é«˜çº§è§†é¢‘æ’­æ”¾å™¨è®¾ç½®';
+	@override String get presets => 'é¢„è®¾';
+	@override String get noPresets => 'æ²¡æœ‰ä¿å­˜çš„é¢„è®¾';
+	@override String get saveAsPreset => 'ä¿å­˜ä¸ºé¢„è®¾...';
+	@override String get presetName => 'é¢„è®¾åç§°';
+	@override String get presetNameHint => 'è¾“å…¥æ­¤é¢„è®¾çš„åç§°';
+	@override String get loadPreset => 'åŠ è½½';
+	@override String get deletePreset => 'åˆ é™¤';
+	@override String get presetSaved => 'é¢„è®¾å·²ä¿å­˜';
+	@override String get presetLoaded => 'é¢„è®¾å·²åŠ è½½';
+	@override String get presetDeleted => 'é¢„è®¾å·²åˆ é™¤';
+	@override String get confirmDeletePreset => 'ç¡®å®šè¦åˆ é™¤æ­¤é¢„è®¾å—ï¼Ÿ';
 	@override String get configPlaceholder => 'gpu-api=vulkan\nhwdec=auto\n# comment';
 }
 
@@ -621,7 +621,7 @@ class _TranslationsDialogZh implements TranslationsDialogEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get confirmAction => '确认操作';
+	@override String get confirmAction => 'ç¡®è®¤æ“ä½œ';
 }
 
 // Path: discover
@@ -631,23 +631,23 @@ class _TranslationsDiscoverZh implements TranslationsDiscoverEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '发现';
-	@override String get switchProfile => '切换用户';
-	@override String get noContentAvailable => '没有可用内容';
-	@override String get addMediaToLibraries => '请向你的媒体库添加一些媒体';
-	@override String get continueWatching => '继续观看';
+	@override String get title => 'å‘çŽ°';
+	@override String get switchProfile => 'åˆ‡æ¢ç”¨æˆ·';
+	@override String get noContentAvailable => 'æ²¡æœ‰å¯ç”¨å†…å®¹';
+	@override String get addMediaToLibraries => 'è¯·å‘ä½ çš„åª’ä½“åº“æ·»åŠ ä¸€äº›åª’ä½“';
+	@override String get continueWatching => 'ç»§ç»­è§‚çœ‹';
 	@override String playEpisode({required Object season, required Object episode}) => 'S${season}E${episode}';
-	@override String get overview => '概述';
-	@override String get cast => '演员表';
-	@override String get extras => '预告片与花絮';
-	@override String get seasons => '季数';
-	@override String get studio => '制作公司';
-	@override String get rating => '年龄分级';
-	@override String episodeCount({required Object count}) => '${count} 集';
-	@override String watchedProgress({required Object watched, required Object total}) => '已观看 ${watched}/${total} 集';
-	@override String get movie => '电影';
-	@override String get tvShow => '电视剧';
-	@override String minutesLeft({required Object minutes}) => '剩余 ${minutes} 分钟';
+	@override String get overview => 'æ¦‚è¿°';
+	@override String get cast => 'æ¼”å‘˜è¡¨';
+	@override String get extras => 'é¢„å‘Šç‰‡ä¸ŽèŠ±çµ®';
+	@override String get seasons => 'å­£æ•°';
+	@override String get studio => 'åˆ¶ä½œå…¬å¸';
+	@override String get rating => 'å¹´é¾„åˆ†çº§';
+	@override String episodeCount({required Object count}) => '${count} é›†';
+	@override String watchedProgress({required Object watched, required Object total}) => 'å·²è§‚çœ‹ ${watched}/${total} é›†';
+	@override String get movie => 'ç”µå½±';
+	@override String get tvShow => 'ç”µè§†å‰§';
+	@override String minutesLeft({required Object minutes}) => 'å‰©ä½™ ${minutes} åˆ†é’Ÿ';
 }
 
 // Path: errors
@@ -657,17 +657,17 @@ class _TranslationsErrorsZh implements TranslationsErrorsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String searchFailed({required Object error}) => '搜索失败: ${error}';
-	@override String connectionTimeout({required Object context}) => '加载 ${context} 时连接超时';
-	@override String get connectionFailed => '无法连接到 Plex 服务器';
-	@override String failedToLoad({required Object context, required Object error}) => '无法加载 ${context}: ${error}';
-	@override String get noClientAvailable => '没有可用客户端';
-	@override String authenticationFailed({required Object error}) => '验证失败: ${error}';
-	@override String get couldNotLaunchUrl => '无法打开授权 URL';
-	@override String get pleaseEnterToken => '请输入一个令牌';
-	@override String get invalidToken => '令牌无效';
-	@override String failedToVerifyToken({required Object error}) => '无法验证令牌: ${error}';
-	@override String failedToSwitchProfile({required Object displayName}) => '无法切换到 ${displayName}';
+	@override String searchFailed({required Object error}) => 'æœç´¢å¤±è´¥: ${error}';
+	@override String connectionTimeout({required Object context}) => 'åŠ è½½ ${context} æ—¶è¿žæŽ¥è¶…æ—¶';
+	@override String get connectionFailed => 'æ— æ³•è¿žæŽ¥åˆ° Plex æœåŠ¡å™¨';
+	@override String failedToLoad({required Object context, required Object error}) => 'æ— æ³•åŠ è½½ ${context}: ${error}';
+	@override String get noClientAvailable => 'æ²¡æœ‰å¯ç”¨å®¢æˆ·ç«¯';
+	@override String authenticationFailed({required Object error}) => 'éªŒè¯å¤±è´¥: ${error}';
+	@override String get couldNotLaunchUrl => 'æ— æ³•æ‰“å¼€æŽˆæƒ URL';
+	@override String get pleaseEnterToken => 'è¯·è¾“å…¥ä¸€ä¸ªä»¤ç‰Œ';
+	@override String get invalidToken => 'ä»¤ç‰Œæ— æ•ˆ';
+	@override String failedToVerifyToken({required Object error}) => 'æ— æ³•éªŒè¯ä»¤ç‰Œ: ${error}';
+	@override String failedToSwitchProfile({required Object displayName}) => 'æ— æ³•åˆ‡æ¢åˆ° ${displayName}';
 }
 
 // Path: libraries
@@ -677,42 +677,42 @@ class _TranslationsLibrariesZh implements TranslationsLibrariesEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '媒体库';
-	@override String get scanLibraryFiles => '扫描媒体库文件';
-	@override String get scanLibrary => '扫描媒体库';
-	@override String get analyze => '分析';
-	@override String get analyzeLibrary => '分析媒体库';
-	@override String get refreshMetadata => '刷新元数据';
-	@override String get emptyTrash => '清空回收站';
-	@override String emptyingTrash({required Object title}) => '正在清空 “${title}” 的回收站...';
-	@override String trashEmptied({required Object title}) => '已清空 “${title}” 的回收站';
-	@override String failedToEmptyTrash({required Object error}) => '无法清空回收站: ${error}';
-	@override String analyzing({required Object title}) => '正在分析 “${title}”...';
-	@override String analysisStarted({required Object title}) => '已开始分析 “${title}”';
-	@override String failedToAnalyze({required Object error}) => '无法分析媒体库: ${error}';
-	@override String get noLibrariesFound => '未找到媒体库';
-	@override String get thisLibraryIsEmpty => '此媒体库为空';
-	@override String get all => '全部';
-	@override String get clearAll => '全部清除';
-	@override String scanLibraryConfirm({required Object title}) => '确定要扫描 “${title}” 吗？';
-	@override String analyzeLibraryConfirm({required Object title}) => '确定要分析 “${title}” 吗？';
-	@override String refreshMetadataConfirm({required Object title}) => '确定要刷新 “${title}” 的元数据吗？';
-	@override String emptyTrashConfirm({required Object title}) => '确定要清空 “${title}” 的回收站吗？';
-	@override String get manageLibraries => '管理媒体库';
-	@override String get sort => '排序';
-	@override String get sortBy => '排序依据';
-	@override String get filters => '筛选器';
-	@override String get confirmActionMessage => '确定要执行此操作吗？';
-	@override String get showLibrary => '显示媒体库';
-	@override String get hideLibrary => '隐藏媒体库';
-	@override String get libraryOptions => '媒体库选项';
-	@override String get content => '媒体库内容';
-	@override String get selectLibrary => '选择媒体库';
-	@override String filtersWithCount({required Object count}) => '筛选器（${count}）';
-	@override String get noRecommendations => '暂无推荐';
-	@override String get noCollections => '此媒体库中没有合集';
-	@override String get noFoldersFound => '未找到文件夹';
-	@override String get folders => '文件夹';
+	@override String get title => 'åª’ä½“åº“';
+	@override String get scanLibraryFiles => 'æ‰«æåª’ä½“åº“æ–‡ä»¶';
+	@override String get scanLibrary => 'æ‰«æåª’ä½“åº“';
+	@override String get analyze => 'åˆ†æž';
+	@override String get analyzeLibrary => 'åˆ†æžåª’ä½“åº“';
+	@override String get refreshMetadata => 'åˆ·æ–°å…ƒæ•°æ®';
+	@override String get emptyTrash => 'æ¸…ç©ºå›žæ”¶ç«™';
+	@override String emptyingTrash({required Object title}) => 'æ­£åœ¨æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™...';
+	@override String trashEmptied({required Object title}) => 'å·²æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™';
+	@override String failedToEmptyTrash({required Object error}) => 'æ— æ³•æ¸…ç©ºå›žæ”¶ç«™: ${error}';
+	@override String analyzing({required Object title}) => 'æ­£åœ¨åˆ†æž â€œ${title}â€...';
+	@override String analysisStarted({required Object title}) => 'å·²å¼€å§‹åˆ†æž â€œ${title}â€';
+	@override String failedToAnalyze({required Object error}) => 'æ— æ³•åˆ†æžåª’ä½“åº“: ${error}';
+	@override String get noLibrariesFound => 'æœªæ‰¾åˆ°åª’ä½“åº“';
+	@override String get thisLibraryIsEmpty => 'æ­¤åª’ä½“åº“ä¸ºç©º';
+	@override String get all => 'å…¨éƒ¨';
+	@override String get clearAll => 'å…¨éƒ¨æ¸…é™¤';
+	@override String scanLibraryConfirm({required Object title}) => 'ç¡®å®šè¦æ‰«æ â€œ${title}â€ å—ï¼Ÿ';
+	@override String analyzeLibraryConfirm({required Object title}) => 'ç¡®å®šè¦åˆ†æž â€œ${title}â€ å—ï¼Ÿ';
+	@override String refreshMetadataConfirm({required Object title}) => 'ç¡®å®šè¦åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®å—ï¼Ÿ';
+	@override String emptyTrashConfirm({required Object title}) => 'ç¡®å®šè¦æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™å—ï¼Ÿ';
+	@override String get manageLibraries => 'ç®¡ç†åª’ä½“åº“';
+	@override String get sort => 'æŽ’åº';
+	@override String get sortBy => 'æŽ’åºä¾æ®';
+	@override String get filters => 'ç­›é€‰å™¨';
+	@override String get confirmActionMessage => 'ç¡®å®šè¦æ‰§è¡Œæ­¤æ“ä½œå—ï¼Ÿ';
+	@override String get showLibrary => 'æ˜¾ç¤ºåª’ä½“åº“';
+	@override String get hideLibrary => 'éšè—åª’ä½“åº“';
+	@override String get libraryOptions => 'åª’ä½“åº“é€‰é¡¹';
+	@override String get content => 'åª’ä½“åº“å†…å®¹';
+	@override String get selectLibrary => 'é€‰æ‹©åª’ä½“åº“';
+	@override String filtersWithCount({required Object count}) => 'ç­›é€‰å™¨ï¼ˆ${count}ï¼‰';
+	@override String get noRecommendations => 'æš‚æ— æŽ¨è';
+	@override String get noCollections => 'æ­¤åª’ä½“åº“ä¸­æ²¡æœ‰åˆé›†';
+	@override String get noFoldersFound => 'æœªæ‰¾åˆ°æ–‡ä»¶å¤¹';
+	@override String get folders => 'æ–‡ä»¶å¤¹';
 	@override late final _TranslationsLibrariesTabsZh tabs = _TranslationsLibrariesTabsZh._(_root);
 	@override late final _TranslationsLibrariesGroupingsZh groupings = _TranslationsLibrariesGroupingsZh._(_root);
 }
@@ -724,11 +724,11 @@ class _TranslationsAboutZh implements TranslationsAboutEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '关于';
-	@override String get openSourceLicenses => '开源许可证';
-	@override String versionLabel({required Object version}) => '版本 ${version}';
-	@override String get appDescription => '一款精美的 Flutter Plex 客户端';
-	@override String get viewLicensesDescription => '查看第三方库的许可证';
+	@override String get title => 'å…³äºŽ';
+	@override String get openSourceLicenses => 'å¼€æºè®¸å¯è¯';
+	@override String versionLabel({required Object version}) => 'ç‰ˆæœ¬ ${version}';
+	@override String get appDescription => 'ä¸€æ¬¾ç²¾ç¾Žçš„ Flutter Plex å®¢æˆ·ç«¯';
+	@override String get viewLicensesDescription => 'æŸ¥çœ‹ç¬¬ä¸‰æ–¹åº“çš„è®¸å¯è¯';
 }
 
 // Path: serverSelection
@@ -738,9 +738,9 @@ class _TranslationsServerSelectionZh implements TranslationsServerSelectionEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get allServerConnectionsFailed => '无法连接到任何服务器。请检查你的网络并重试。';
-	@override String noServersFoundForAccount({required Object username, required Object email}) => '未找到 ${username} (${email}) 的服务器';
-	@override String failedToLoadServers({required Object error}) => '无法加载服务器: ${error}';
+	@override String get allServerConnectionsFailed => 'æ— æ³•è¿žæŽ¥åˆ°ä»»ä½•æœåŠ¡å™¨ã€‚è¯·æ£€æŸ¥ä½ çš„ç½‘ç»œå¹¶é‡è¯•ã€‚';
+	@override String noServersFoundForAccount({required Object username, required Object email}) => 'æœªæ‰¾åˆ° ${username} (${email}) çš„æœåŠ¡å™¨';
+	@override String failedToLoadServers({required Object error}) => 'æ— æ³•åŠ è½½æœåŠ¡å™¨: ${error}';
 }
 
 // Path: hubDetail
@@ -750,11 +750,11 @@ class _TranslationsHubDetailZh implements TranslationsHubDetailEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '标题';
-	@override String get releaseYear => '发行年份';
-	@override String get dateAdded => '添加日期';
-	@override String get rating => '评分';
-	@override String get noItemsFound => '未找到项目';
+	@override String get title => 'æ ‡é¢˜';
+	@override String get releaseYear => 'å‘è¡Œå¹´ä»½';
+	@override String get dateAdded => 'æ·»åŠ æ—¥æœŸ';
+	@override String get rating => 'è¯„åˆ†';
+	@override String get noItemsFound => 'æœªæ‰¾åˆ°é¡¹ç›®';
 }
 
 // Path: logs
@@ -764,11 +764,11 @@ class _TranslationsLogsZh implements TranslationsLogsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get clearLogs => '清除日志';
-	@override String get copyLogs => '复制日志';
+	@override String get clearLogs => 'æ¸…é™¤æ—¥å¿—';
+	@override String get copyLogs => 'å¤åˆ¶æ—¥å¿—';
 	@override String get uploadLogs => 'Upload Logs';
-	@override String get error => '错误:';
-	@override String get stackTrace => '堆栈跟踪 (Stack Trace):';
+	@override String get error => 'é”™è¯¯:';
+	@override String get stackTrace => 'å †æ ˆè·Ÿè¸ª (Stack Trace):';
 }
 
 // Path: licenses
@@ -778,10 +778,10 @@ class _TranslationsLicensesZh implements TranslationsLicensesEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get relatedPackages => '相关软件包';
-	@override String get license => '许可证';
-	@override String licenseNumber({required Object number}) => '许可证 ${number}';
-	@override String licensesCount({required Object count}) => '${count} 个许可证';
+	@override String get relatedPackages => 'ç›¸å…³è½¯ä»¶åŒ…';
+	@override String get license => 'è®¸å¯è¯';
+	@override String licenseNumber({required Object number}) => 'è®¸å¯è¯ ${number}';
+	@override String licensesCount({required Object count}) => '${count} ä¸ªè®¸å¯è¯';
 }
 
 // Path: navigation
@@ -791,9 +791,9 @@ class _TranslationsNavigationZh implements TranslationsNavigationEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get libraries => '媒体库';
-	@override String get downloads => '下载';
-	@override String get liveTv => '电视直播';
+	@override String get libraries => 'åª’ä½“åº“';
+	@override String get downloads => 'ä¸‹è½½';
+	@override String get liveTv => 'ç”µè§†ç›´æ’­';
 }
 
 // Path: liveTv
@@ -803,31 +803,31 @@ class _TranslationsLiveTvZh implements TranslationsLiveTvEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '电视直播';
-	@override String get channels => '频道';
-	@override String get guide => '节目指南';
-	@override String get noChannels => '没有可用的频道';
-	@override String get noDvr => '没有服务器配置了DVR';
-	@override String get tuneFailed => '无法调谐频道';
-	@override String get loading => '正在加载频道...';
-	@override String get nowPlaying => '正在播放';
-	@override String get noPrograms => '没有可用的节目数据';
-	@override String channelNumber({required Object number}) => '频道 ${number}';
-	@override String get live => '直播';
-	@override String get hd => '高清';
-	@override String get premiere => '新';
-	@override String get reloadGuide => '重新加载节目指南';
-	@override String get allChannels => '所有频道';
-	@override String get now => '现在';
-	@override String get today => '今天';
-	@override String get midnight => '午夜';
-	@override String get overnight => '凌晨';
-	@override String get morning => '上午';
-	@override String get daytime => '白天';
-	@override String get evening => '晚上';
-	@override String get lateNight => '深夜';
-	@override String get whatsOn => '正在播出';
-	@override String get watchChannel => '观看频道';
+	@override String get title => 'ç”µè§†ç›´æ’­';
+	@override String get channels => 'é¢‘é“';
+	@override String get guide => 'èŠ‚ç›®æŒ‡å—';
+	@override String get noChannels => 'æ²¡æœ‰å¯ç”¨çš„é¢‘é“';
+	@override String get noDvr => 'æ²¡æœ‰æœåŠ¡å™¨é…ç½®äº†DVR';
+	@override String get tuneFailed => 'æ— æ³•è°ƒè°é¢‘é“';
+	@override String get loading => 'æ­£åœ¨åŠ è½½é¢‘é“...';
+	@override String get nowPlaying => 'æ­£åœ¨æ’­æ”¾';
+	@override String get noPrograms => 'æ²¡æœ‰å¯ç”¨çš„èŠ‚ç›®æ•°æ®';
+	@override String channelNumber({required Object number}) => 'é¢‘é“ ${number}';
+	@override String get live => 'ç›´æ’­';
+	@override String get hd => 'é«˜æ¸…';
+	@override String get premiere => 'æ–°';
+	@override String get reloadGuide => 'é‡æ–°åŠ è½½èŠ‚ç›®æŒ‡å—';
+	@override String get allChannels => 'æ‰€æœ‰é¢‘é“';
+	@override String get now => 'çŽ°åœ¨';
+	@override String get today => 'ä»Šå¤©';
+	@override String get midnight => 'åˆå¤œ';
+	@override String get overnight => 'å‡Œæ™¨';
+	@override String get morning => 'ä¸Šåˆ';
+	@override String get daytime => 'ç™½å¤©';
+	@override String get evening => 'æ™šä¸Š';
+	@override String get lateNight => 'æ·±å¤œ';
+	@override String get whatsOn => 'æ­£åœ¨æ’­å‡º';
+	@override String get watchChannel => 'è§‚çœ‹é¢‘é“';
 }
 
 // Path: downloads
@@ -837,24 +837,24 @@ class _TranslationsDownloadsZh implements TranslationsDownloadsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '下载';
-	@override String get manage => '管理';
-	@override String get tvShows => '电视剧';
-	@override String get movies => '电影';
-	@override String get noDownloads => '暂无下载';
-	@override String get noDownloadsDescription => '下载的内容将在此处显示以供离线观看';
-	@override String get downloadNow => '下载';
-	@override String get deleteDownload => '删除下载';
-	@override String get retryDownload => '重试下载';
-	@override String get downloadQueued => '下载已排队';
-	@override String episodesQueued({required Object count}) => '${count} 集已加入下载队列';
-	@override String get downloadDeleted => '下载已删除';
-	@override String deleteConfirm({required Object title}) => '确定要删除 "${title}" 吗？下载的文件将从您的设备中删除。';
-	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => '正在删除 ${title}... (${current}/${total})';
-	@override String get noDownloadsTree => '暂无下载';
-	@override String get pauseAll => '全部暂停';
-	@override String get resumeAll => '全部继续';
-	@override String get deleteAll => '全部删除';
+	@override String get title => 'ä¸‹è½½';
+	@override String get manage => 'ç®¡ç†';
+	@override String get tvShows => 'ç”µè§†å‰§';
+	@override String get movies => 'ç”µå½±';
+	@override String get noDownloads => 'æš‚æ— ä¸‹è½½';
+	@override String get noDownloadsDescription => 'ä¸‹è½½çš„å†…å®¹å°†åœ¨æ­¤å¤„æ˜¾ç¤ºä»¥ä¾›ç¦»çº¿è§‚çœ‹';
+	@override String get downloadNow => 'ä¸‹è½½';
+	@override String get deleteDownload => 'åˆ é™¤ä¸‹è½½';
+	@override String get retryDownload => 'é‡è¯•ä¸‹è½½';
+	@override String get downloadQueued => 'ä¸‹è½½å·²æŽ’é˜Ÿ';
+	@override String episodesQueued({required Object count}) => '${count} é›†å·²åŠ å…¥ä¸‹è½½é˜Ÿåˆ—';
+	@override String get downloadDeleted => 'ä¸‹è½½å·²åˆ é™¤';
+	@override String deleteConfirm({required Object title}) => 'ç¡®å®šè¦åˆ é™¤ "${title}" å—ï¼Ÿä¸‹è½½çš„æ–‡ä»¶å°†ä»Žæ‚¨çš„è®¾å¤‡ä¸­åˆ é™¤ã€‚';
+	@override String deletingWithProgress({required Object title, required Object current, required Object total}) => 'æ­£åœ¨åˆ é™¤ ${title}... (${current}/${total})';
+	@override String get noDownloadsTree => 'æš‚æ— ä¸‹è½½';
+	@override String get pauseAll => 'å…¨éƒ¨æš‚åœ';
+	@override String get resumeAll => 'å…¨éƒ¨ç»§ç»­';
+	@override String get deleteAll => 'å…¨éƒ¨åˆ é™¤';
 }
 
 // Path: playlists
@@ -864,31 +864,31 @@ class _TranslationsPlaylistsZh implements TranslationsPlaylistsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '播放列表';
-	@override String get noPlaylists => '未找到播放列表';
-	@override String get create => '创建播放列表';
-	@override String get playlistName => '播放列表名称';
-	@override String get enterPlaylistName => '输入播放列表名称';
-	@override String get delete => '删除播放列表';
-	@override String get removeItem => '从播放列表中移除';
-	@override String get smartPlaylist => '智能播放列表';
-	@override String itemCount({required Object count}) => '${count} 个项目';
-	@override String get oneItem => '1 个项目';
-	@override String get emptyPlaylist => '此播放列表为空';
-	@override String get deleteConfirm => '删除播放列表？';
-	@override String deleteMessage({required Object name}) => '确定要删除 "${name}" 吗？';
-	@override String get created => '播放列表已创建';
-	@override String get deleted => '播放列表已删除';
-	@override String get itemAdded => '已添加到播放列表';
-	@override String get itemRemoved => '已从播放列表中移除';
-	@override String get selectPlaylist => '选择播放列表';
-	@override String get errorCreating => '创建播放列表失败';
-	@override String get errorDeleting => '删除播放列表失败';
-	@override String get errorLoading => '加载播放列表失败';
-	@override String get errorAdding => '添加到播放列表失败';
-	@override String get errorReordering => '重新排序播放列表项目失败';
-	@override String get errorRemoving => '从播放列表中移除失败';
-	@override String get playlist => '播放列表';
+	@override String get title => 'æ’­æ”¾åˆ—è¡¨';
+	@override String get noPlaylists => 'æœªæ‰¾åˆ°æ’­æ”¾åˆ—è¡¨';
+	@override String get create => 'åˆ›å»ºæ’­æ”¾åˆ—è¡¨';
+	@override String get playlistName => 'æ’­æ”¾åˆ—è¡¨åç§°';
+	@override String get enterPlaylistName => 'è¾“å…¥æ’­æ”¾åˆ—è¡¨åç§°';
+	@override String get delete => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨';
+	@override String get removeItem => 'ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤';
+	@override String get smartPlaylist => 'æ™ºèƒ½æ’­æ”¾åˆ—è¡¨';
+	@override String itemCount({required Object count}) => '${count} ä¸ªé¡¹ç›®';
+	@override String get oneItem => '1 ä¸ªé¡¹ç›®';
+	@override String get emptyPlaylist => 'æ­¤æ’­æ”¾åˆ—è¡¨ä¸ºç©º';
+	@override String get deleteConfirm => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨ï¼Ÿ';
+	@override String deleteMessage({required Object name}) => 'ç¡®å®šè¦åˆ é™¤ "${name}" å—ï¼Ÿ';
+	@override String get created => 'æ’­æ”¾åˆ—è¡¨å·²åˆ›å»º';
+	@override String get deleted => 'æ’­æ”¾åˆ—è¡¨å·²åˆ é™¤';
+	@override String get itemAdded => 'å·²æ·»åŠ åˆ°æ’­æ”¾åˆ—è¡¨';
+	@override String get itemRemoved => 'å·²ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤';
+	@override String get selectPlaylist => 'é€‰æ‹©æ’­æ”¾åˆ—è¡¨';
+	@override String get errorCreating => 'åˆ›å»ºæ’­æ”¾åˆ—è¡¨å¤±è´¥';
+	@override String get errorDeleting => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨å¤±è´¥';
+	@override String get errorLoading => 'åŠ è½½æ’­æ”¾åˆ—è¡¨å¤±è´¥';
+	@override String get errorAdding => 'æ·»åŠ åˆ°æ’­æ”¾åˆ—è¡¨å¤±è´¥';
+	@override String get errorReordering => 'é‡æ–°æŽ’åºæ’­æ”¾åˆ—è¡¨é¡¹ç›®å¤±è´¥';
+	@override String get errorRemoving => 'ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤å¤±è´¥';
+	@override String get playlist => 'æ’­æ”¾åˆ—è¡¨';
 }
 
 // Path: collections
@@ -898,27 +898,27 @@ class _TranslationsCollectionsZh implements TranslationsCollectionsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '合集';
-	@override String get collection => '合集';
-	@override String get empty => '合集为空';
-	@override String get unknownLibrarySection => '无法删除：未知的媒体库分区';
-	@override String get deleteCollection => '删除合集';
-	@override String deleteConfirm({required Object title}) => '确定要删除"${title}"吗？此操作无法撤销。';
-	@override String get deleted => '已删除合集';
-	@override String get deleteFailed => '删除合集失败';
-	@override String deleteFailedWithError({required Object error}) => '删除合集失败：${error}';
-	@override String failedToLoadItems({required Object error}) => '加载合集项目失败：${error}';
-	@override String get selectCollection => '选择合集';
-	@override String get collectionName => '合集名称';
-	@override String get enterCollectionName => '输入合集名称';
-	@override String get addedToCollection => '已添加到合集';
-	@override String get errorAddingToCollection => '添加到合集失败';
-	@override String get created => '已创建合集';
-	@override String get removeFromCollection => '从合集移除';
-	@override String removeFromCollectionConfirm({required Object title}) => '将“${title}”从此合集移除？';
-	@override String get removedFromCollection => '已从合集移除';
-	@override String get removeFromCollectionFailed => '从合集移除失败';
-	@override String removeFromCollectionError({required Object error}) => '从合集移除时出错：${error}';
+	@override String get title => 'åˆé›†';
+	@override String get collection => 'åˆé›†';
+	@override String get empty => 'åˆé›†ä¸ºç©º';
+	@override String get unknownLibrarySection => 'æ— æ³•åˆ é™¤ï¼šæœªçŸ¥çš„åª’ä½“åº“åˆ†åŒº';
+	@override String get deleteCollection => 'åˆ é™¤åˆé›†';
+	@override String deleteConfirm({required Object title}) => 'ç¡®å®šè¦åˆ é™¤"${title}"å—ï¼Ÿæ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚';
+	@override String get deleted => 'å·²åˆ é™¤åˆé›†';
+	@override String get deleteFailed => 'åˆ é™¤åˆé›†å¤±è´¥';
+	@override String deleteFailedWithError({required Object error}) => 'åˆ é™¤åˆé›†å¤±è´¥ï¼š${error}';
+	@override String failedToLoadItems({required Object error}) => 'åŠ è½½åˆé›†é¡¹ç›®å¤±è´¥ï¼š${error}';
+	@override String get selectCollection => 'é€‰æ‹©åˆé›†';
+	@override String get collectionName => 'åˆé›†åç§°';
+	@override String get enterCollectionName => 'è¾“å…¥åˆé›†åç§°';
+	@override String get addedToCollection => 'å·²æ·»åŠ åˆ°åˆé›†';
+	@override String get errorAddingToCollection => 'æ·»åŠ åˆ°åˆé›†å¤±è´¥';
+	@override String get created => 'å·²åˆ›å»ºåˆé›†';
+	@override String get removeFromCollection => 'ä»Žåˆé›†ç§»é™¤';
+	@override String removeFromCollectionConfirm({required Object title}) => 'å°†â€œ${title}â€ä»Žæ­¤åˆé›†ç§»é™¤ï¼Ÿ';
+	@override String get removedFromCollection => 'å·²ä»Žåˆé›†ç§»é™¤';
+	@override String get removeFromCollectionFailed => 'ä»Žåˆé›†ç§»é™¤å¤±è´¥';
+	@override String removeFromCollectionError({required Object error}) => 'ä»Žåˆé›†ç§»é™¤æ—¶å‡ºé”™ï¼š${error}';
 }
 
 // Path: watchTogether
@@ -928,52 +928,53 @@ class _TranslationsWatchTogetherZh implements TranslationsWatchTogetherEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '一起看';
-	@override String get description => '与朋友和家人同步观看内容';
-	@override String get createSession => '创建会话';
-	@override String get creating => '创建中...';
-	@override String get joinSession => '加入会话';
-	@override String get joining => '加入中...';
-	@override String get controlMode => '控制模式';
-	@override String get controlModeQuestion => '谁可以控制播放？';
-	@override String get hostOnly => '仅主持人';
-	@override String get anyone => '任何人';
-	@override String get hostingSession => '主持会话';
-	@override String get inSession => '在会话中';
-	@override String get sessionCode => '会话代码';
-	@override String get hostControlsPlayback => '主持人控制播放';
-	@override String get anyoneCanControl => '任何人都可以控制播放';
-	@override String get hostControls => '主持人控制';
-	@override String get anyoneControls => '任何人控制';
-	@override String get participants => '参与者';
-	@override String get host => '主持人';
-	@override String get hostBadge => '主持人';
-	@override String get youAreHost => '你是主持人';
-	@override String get watchingWithOthers => '与他人一起观看';
-	@override String get endSession => '结束会话';
-	@override String get leaveSession => '离开会话';
-	@override String get endSessionQuestion => '结束会话？';
-	@override String get leaveSessionQuestion => '离开会话？';
-	@override String get endSessionConfirm => '这将为所有参与者结束会话。';
-	@override String get leaveSessionConfirm => '你将被移出会话。';
-	@override String get endSessionConfirmOverlay => '这将为所有参与者结束观看会话。';
-	@override String get leaveSessionConfirmOverlay => '你将断开与观看会话的连接。';
-	@override String get end => '结束';
-	@override String get leave => '离开';
-	@override String get syncing => '同步中...';
-	@override String get joinWatchSession => '加入观看会话';
-	@override String get enterCodeHint => '输入8位代码';
-	@override String get pasteFromClipboard => '从剪贴板粘贴';
-	@override String get pleaseEnterCode => '请输入会话代码';
-	@override String get codeMustBe8Chars => '会话代码必须是8个字符';
-	@override String get joinInstructions => '输入主持人分享的会话代码以加入他们的观看会话。';
-	@override String get failedToCreate => '创建会话失败';
-	@override String get failedToJoin => '加入会话失败';
-	@override String get sessionCodeCopied => '会话代码已复制到剪贴板';
-	@override String get relayUnreachable => '无法连接到中继服务器。这可能是由于您的网络运营商屏蔽了连接。您仍然可以尝试，但一起观看功能可能无法正常使用。';
-	@override String get reconnectingToHost => '正在重新连接到主持人...';
-	@override String participantJoined({required Object name}) => '${name} 加入了';
-	@override String participantLeft({required Object name}) => '${name} 离开了';
+	@override String get title => 'ä¸€èµ·çœ‹';
+	@override String get description => 'ä¸Žæœ‹å‹å’Œå®¶äººåŒæ­¥è§‚çœ‹å†…å®¹';
+	@override String get createSession => 'åˆ›å»ºä¼šè¯';
+	@override String get creating => 'åˆ›å»ºä¸­...';
+	@override String get joinSession => 'åŠ å…¥ä¼šè¯';
+	@override String get joining => 'åŠ å…¥ä¸­...';
+	@override String get controlMode => 'æŽ§åˆ¶æ¨¡å¼';
+	@override String get controlModeQuestion => 'è°å¯ä»¥æŽ§åˆ¶æ’­æ”¾ï¼Ÿ';
+	@override String get hostOnly => 'ä»…ä¸»æŒäºº';
+	@override String get anyone => 'ä»»ä½•äºº';
+	@override String get hostingSession => 'ä¸»æŒä¼šè¯';
+	@override String get inSession => 'åœ¨ä¼šè¯ä¸­';
+	@override String get sessionCode => 'ä¼šè¯ä»£ç ';
+	@override String get hostControlsPlayback => 'ä¸»æŒäººæŽ§åˆ¶æ’­æ”¾';
+	@override String get anyoneCanControl => 'ä»»ä½•äººéƒ½å¯ä»¥æŽ§åˆ¶æ’­æ”¾';
+	@override String get hostControls => 'ä¸»æŒäººæŽ§åˆ¶';
+	@override String get anyoneControls => 'ä»»ä½•äººæŽ§åˆ¶';
+	@override String get participants => 'å‚ä¸Žè€…';
+	@override String get host => 'ä¸»æŒäºº';
+	@override String get hostBadge => 'ä¸»æŒäºº';
+	@override String get youAreHost => 'ä½ æ˜¯ä¸»æŒäºº';
+	@override String get watchingWithOthers => 'ä¸Žä»–äººä¸€èµ·è§‚çœ‹';
+	@override String get endSession => 'ç»“æŸä¼šè¯';
+	@override String get leaveSession => 'ç¦»å¼€ä¼šè¯';
+	@override String get endSessionQuestion => 'ç»“æŸä¼šè¯ï¼Ÿ';
+	@override String get leaveSessionQuestion => 'ç¦»å¼€ä¼šè¯ï¼Ÿ';
+	@override String get endSessionConfirm => 'è¿™å°†ä¸ºæ‰€æœ‰å‚ä¸Žè€…ç»“æŸä¼šè¯ã€‚';
+	@override String get leaveSessionConfirm => 'ä½ å°†è¢«ç§»å‡ºä¼šè¯ã€‚';
+	@override String get endSessionConfirmOverlay => 'è¿™å°†ä¸ºæ‰€æœ‰å‚ä¸Žè€…ç»“æŸè§‚çœ‹ä¼šè¯ã€‚';
+	@override String get leaveSessionConfirmOverlay => 'ä½ å°†æ–­å¼€ä¸Žè§‚çœ‹ä¼šè¯çš„è¿žæŽ¥ã€‚';
+	@override String get end => 'ç»“æŸ';
+	@override String get leave => 'ç¦»å¼€';
+	@override String get syncing => 'åŒæ­¥ä¸­...';
+	@override String get joinWatchSession => 'åŠ å…¥è§‚çœ‹ä¼šè¯';
+	@override String get enterCodeHint => 'è¾“å…¥8ä½ä»£ç ';
+	@override String get pasteFromClipboard => 'ä»Žå‰ªè´´æ¿ç²˜è´´';
+	@override String get pleaseEnterCode => 'è¯·è¾“å…¥ä¼šè¯ä»£ç ';
+	@override String get codeMustBe8Chars => 'ä¼šè¯ä»£ç å¿…é¡»æ˜¯8ä¸ªå­—ç¬¦';
+	@override String get joinInstructions => 'è¾“å…¥ä¸»æŒäººåˆ†äº«çš„ä¼šè¯ä»£ç ä»¥åŠ å…¥ä»–ä»¬çš„è§‚çœ‹ä¼šè¯ã€‚';
+	@override String get failedToCreate => 'åˆ›å»ºä¼šè¯å¤±è´¥';
+	@override String get failedToJoin => 'åŠ å…¥ä¼šè¯å¤±è´¥';
+	@override String get sessionCodeCopied => 'ä¼šè¯ä»£ç å·²å¤åˆ¶åˆ°å‰ªè´´æ¿';
+	@override String get relayUnreachable => 'æ— æ³•è¿žæŽ¥åˆ°ä¸­ç»§æœåŠ¡å™¨ã€‚è¿™å¯èƒ½æ˜¯ç”±äºŽæ‚¨çš„ç½‘ç»œè¿è¥å•†å±è”½äº†è¿žæŽ¥ã€‚æ‚¨ä»ç„¶å¯ä»¥å°è¯•ï¼Œä½†ä¸€èµ·è§‚çœ‹åŠŸèƒ½å¯èƒ½æ— æ³•æ­£å¸¸ä½¿ç”¨ã€‚';
+	@override String get reconnectingToHost => 'æ­£åœ¨é‡æ–°è¿žæŽ¥åˆ°ä¸»æŒäºº...';
+	@override String participantJoined({required Object name}) => '${name} åŠ å…¥äº†';
+	@override String participantLeft({required Object name}) => '${name} left';
+	@override late final _TranslationsWatchTogetherInvitationsZh invitations = _TranslationsWatchTogetherInvitationsZh._(_root);
 }
 
 // Path: shaders
@@ -983,12 +984,12 @@ class _TranslationsShadersZh implements TranslationsShadersEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '着色器';
-	@override String get noShaderDescription => '无视频增强';
-	@override String get nvscalerDescription => 'NVIDIA 图像缩放，使视频更清晰';
-	@override String get qualityFast => '快速';
-	@override String get qualityHQ => '高质量';
-	@override String get mode => '模式';
+	@override String get title => 'ç€è‰²å™¨';
+	@override String get noShaderDescription => 'æ— è§†é¢‘å¢žå¼º';
+	@override String get nvscalerDescription => 'NVIDIA å›¾åƒç¼©æ”¾ï¼Œä½¿è§†é¢‘æ›´æ¸…æ™°';
+	@override String get qualityFast => 'å¿«é€Ÿ';
+	@override String get qualityHQ => 'é«˜è´¨é‡';
+	@override String get mode => 'æ¨¡å¼';
 	@override String get importShader => 'Import Shader';
 	@override String get customShaderDescription => 'Custom GLSL shader';
 	@override String get shaderImported => 'Shader imported';
@@ -1005,12 +1006,12 @@ class _TranslationsCompanionRemoteZh implements TranslationsCompanionRemoteEn {
 
 	// Translations
 	@override String get title => 'Companion Remote';
-	@override String get connectToDevice => '连接到设备';
-	@override String get hostRemoteSession => '创建远程会话';
-	@override String get controlThisDevice => '使用手机控制此设备';
-	@override String get remoteControl => '远程控制';
-	@override String get controlDesktop => '控制桌面设备';
-	@override String connectedTo({required Object name}) => '已连接到 ${name}';
+	@override String get connectToDevice => 'è¿žæŽ¥åˆ°è®¾å¤‡';
+	@override String get hostRemoteSession => 'åˆ›å»ºè¿œç¨‹ä¼šè¯';
+	@override String get controlThisDevice => 'ä½¿ç”¨æ‰‹æœºæŽ§åˆ¶æ­¤è®¾å¤‡';
+	@override String get remoteControl => 'è¿œç¨‹æŽ§åˆ¶';
+	@override String get controlDesktop => 'æŽ§åˆ¶æ¡Œé¢è®¾å¤‡';
+	@override String connectedTo({required Object name}) => 'å·²è¿žæŽ¥åˆ° ${name}';
 	@override late final _TranslationsCompanionRemoteSessionZh session = _TranslationsCompanionRemoteSessionZh._(_root);
 	@override late final _TranslationsCompanionRemotePairingZh pairing = _TranslationsCompanionRemotePairingZh._(_root);
 	@override late final _TranslationsCompanionRemoteRemoteZh remote = _TranslationsCompanionRemoteRemoteZh._(_root);
@@ -1023,16 +1024,16 @@ class _TranslationsVideoSettingsZh implements TranslationsVideoSettingsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get playbackSettings => '播放设置';
-	@override String get playbackSpeed => '播放速度';
-	@override String get sleepTimer => '睡眠定时器';
-	@override String get audioSync => '音频同步';
-	@override String get subtitleSync => '字幕同步';
+	@override String get playbackSettings => 'æ’­æ”¾è®¾ç½®';
+	@override String get playbackSpeed => 'æ’­æ”¾é€Ÿåº¦';
+	@override String get sleepTimer => 'ç¡çœ å®šæ—¶å™¨';
+	@override String get audioSync => 'éŸ³é¢‘åŒæ­¥';
+	@override String get subtitleSync => 'å­—å¹•åŒæ­¥';
 	@override String get hdr => 'HDR';
-	@override String get audioOutput => '音频输出';
-	@override String get performanceOverlay => '性能监控';
-	@override String get audioPassthrough => '音频直通';
-	@override String get audioNormalization => '音频标准化';
+	@override String get audioOutput => 'éŸ³é¢‘è¾“å‡º';
+	@override String get performanceOverlay => 'æ€§èƒ½ç›‘æŽ§';
+	@override String get audioPassthrough => 'éŸ³é¢‘ç›´é€š';
+	@override String get audioNormalization => 'éŸ³é¢‘æ ‡å‡†åŒ–';
 }
 
 // Path: externalPlayer
@@ -1042,21 +1043,21 @@ class _TranslationsExternalPlayerZh implements TranslationsExternalPlayerEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get title => '外部播放器';
-	@override String get useExternalPlayer => '使用外部播放器';
-	@override String get useExternalPlayerDescription => '在外部应用中打开视频，而不是使用内置播放器';
-	@override String get selectPlayer => '选择播放器';
-	@override String get systemDefault => '系统默认';
-	@override String get addCustomPlayer => '添加自定义播放器';
-	@override String get playerName => '播放器名称';
-	@override String get playerCommand => '命令';
-	@override String get playerPackage => '包名';
-	@override String get playerUrlScheme => 'URL 方案';
-	@override String get customPlayer => '自定义播放器';
-	@override String get off => '关闭';
-	@override String get launchFailed => '无法打开外部播放器';
-	@override String appNotInstalled({required Object name}) => '${name} 未安装';
-	@override String get playInExternalPlayer => '在外部播放器中播放';
+	@override String get title => 'å¤–éƒ¨æ’­æ”¾å™¨';
+	@override String get useExternalPlayer => 'ä½¿ç”¨å¤–éƒ¨æ’­æ”¾å™¨';
+	@override String get useExternalPlayerDescription => 'åœ¨å¤–éƒ¨åº”ç”¨ä¸­æ‰“å¼€è§†é¢‘ï¼Œè€Œä¸æ˜¯ä½¿ç”¨å†…ç½®æ’­æ”¾å™¨';
+	@override String get selectPlayer => 'é€‰æ‹©æ’­æ”¾å™¨';
+	@override String get systemDefault => 'ç³»ç»Ÿé»˜è®¤';
+	@override String get addCustomPlayer => 'æ·»åŠ è‡ªå®šä¹‰æ’­æ”¾å™¨';
+	@override String get playerName => 'æ’­æ”¾å™¨åç§°';
+	@override String get playerCommand => 'å‘½ä»¤';
+	@override String get playerPackage => 'åŒ…å';
+	@override String get playerUrlScheme => 'URL æ–¹æ¡ˆ';
+	@override String get customPlayer => 'è‡ªå®šä¹‰æ’­æ”¾å™¨';
+	@override String get off => 'å…³é—­';
+	@override String get launchFailed => 'æ— æ³•æ‰“å¼€å¤–éƒ¨æ’­æ”¾å™¨';
+	@override String appNotInstalled({required Object name}) => '${name} æœªå®‰è£…';
+	@override String get playInExternalPlayer => 'åœ¨å¤–éƒ¨æ’­æ”¾å™¨ä¸­æ’­æ”¾';
 }
 
 // Path: metadataEdit
@@ -1066,65 +1067,65 @@ class _TranslationsMetadataEditZh implements TranslationsMetadataEditEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get editMetadata => '编辑...';
-	@override String get screenTitle => '编辑元数据';
-	@override String get basicInfo => '基本信息';
-	@override String get artwork => '封面图片';
-	@override String get advancedSettings => '高级设置';
-	@override String get title => '标题';
-	@override String get sortTitle => '排序标题';
-	@override String get originalTitle => '原始标题';
-	@override String get releaseDate => '上映日期';
-	@override String get contentRating => '内容分级';
-	@override String get studio => '制片厂';
-	@override String get tagline => '标语';
-	@override String get summary => '简介';
-	@override String get poster => '海报';
-	@override String get background => '背景';
-	@override String get selectPoster => '选择海报';
-	@override String get selectBackground => '选择背景';
-	@override String get fromUrl => '从 URL';
-	@override String get uploadFile => '上传文件';
-	@override String get enterImageUrl => '输入图片 URL';
-	@override String get imageUrl => '图片 URL';
-	@override String get metadataUpdated => '元数据已更新';
-	@override String get metadataUpdateFailed => '元数据更新失败';
-	@override String get artworkUpdated => '封面图片已更新';
-	@override String get artworkUpdateFailed => '封面图片更新失败';
-	@override String get noArtworkAvailable => '没有可用的封面图片';
-	@override String get notSet => '未设置';
-	@override String get libraryDefault => '媒体库默认';
-	@override String get accountDefault => '账户默认';
-	@override String get seriesDefault => '剧集默认';
-	@override String get episodeSorting => '剧集排序';
-	@override String get oldestFirst => '最旧优先';
-	@override String get newestFirst => '最新优先';
-	@override String get keep => '保留';
-	@override String get allEpisodes => '所有剧集';
-	@override String latestEpisodes({required Object count}) => '最新 ${count} 集';
-	@override String get latestEpisode => '最新一集';
-	@override String episodesAddedPastDays({required Object count}) => '过去 ${count} 天内添加的剧集';
-	@override String get deleteAfterPlaying => '播放后删除剧集';
-	@override String get never => '从不';
-	@override String get afterADay => '一天后';
-	@override String get afterAWeek => '一周后';
-	@override String get afterAMonth => '一个月后';
-	@override String get onNextRefresh => '下次刷新时';
-	@override String get seasons => '季';
-	@override String get show => '显示';
-	@override String get hide => '隐藏';
-	@override String get episodeOrdering => '剧集排列顺序';
-	@override String get tmdbAiring => 'The Movie Database（播出顺序）';
-	@override String get tvdbAiring => 'TheTVDB（播出顺序）';
-	@override String get tvdbAbsolute => 'TheTVDB（绝对顺序）';
-	@override String get metadataLanguage => '元数据语言';
-	@override String get useOriginalTitle => '使用原始标题';
-	@override String get preferredAudioLanguage => '首选音频语言';
-	@override String get preferredSubtitleLanguage => '首选字幕语言';
-	@override String get subtitleMode => '自动选择字幕模式';
-	@override String get manuallySelected => '手动选择';
-	@override String get shownWithForeignAudio => '外语音频时显示';
-	@override String get alwaysEnabled => '始终启用';
+	@override String get editMetadata => 'ç¼–è¾‘...';
+	@override String get screenTitle => 'ç¼–è¾‘å…ƒæ•°æ®';
+	@override String get basicInfo => 'åŸºæœ¬ä¿¡æ¯';
+	@override String get artwork => 'å°é¢å›¾ç‰‡';
+	@override String get advancedSettings => 'é«˜çº§è®¾ç½®';
+	@override String get title => 'æ ‡é¢˜';
+	@override String get sortTitle => 'æŽ’åºæ ‡é¢˜';
+	@override String get originalTitle => 'åŽŸå§‹æ ‡é¢˜';
+	@override String get releaseDate => 'ä¸Šæ˜ æ—¥æœŸ';
+	@override String get contentRating => 'å†…å®¹åˆ†çº§';
+	@override String get studio => 'åˆ¶ç‰‡åŽ‚';
+	@override String get tagline => 'æ ‡è¯­';
+	@override String get summary => 'ç®€ä»‹';
+	@override String get poster => 'æµ·æŠ¥';
+	@override String get background => 'èƒŒæ™¯';
+	@override String get selectPoster => 'é€‰æ‹©æµ·æŠ¥';
+	@override String get selectBackground => 'é€‰æ‹©èƒŒæ™¯';
+	@override String get fromUrl => 'ä»Ž URL';
+	@override String get uploadFile => 'ä¸Šä¼ æ–‡ä»¶';
+	@override String get enterImageUrl => 'è¾“å…¥å›¾ç‰‡ URL';
+	@override String get imageUrl => 'å›¾ç‰‡ URL';
+	@override String get metadataUpdated => 'å…ƒæ•°æ®å·²æ›´æ–°';
+	@override String get metadataUpdateFailed => 'å…ƒæ•°æ®æ›´æ–°å¤±è´¥';
+	@override String get artworkUpdated => 'å°é¢å›¾ç‰‡å·²æ›´æ–°';
+	@override String get artworkUpdateFailed => 'å°é¢å›¾ç‰‡æ›´æ–°å¤±è´¥';
+	@override String get noArtworkAvailable => 'æ²¡æœ‰å¯ç”¨çš„å°é¢å›¾ç‰‡';
+	@override String get notSet => 'æœªè®¾ç½®';
+	@override String get libraryDefault => 'åª’ä½“åº“é»˜è®¤';
+	@override String get accountDefault => 'è´¦æˆ·é»˜è®¤';
+	@override String get seriesDefault => 'å‰§é›†é»˜è®¤';
+	@override String get episodeSorting => 'å‰§é›†æŽ’åº';
+	@override String get oldestFirst => 'æœ€æ—§ä¼˜å…ˆ';
+	@override String get newestFirst => 'æœ€æ–°ä¼˜å…ˆ';
+	@override String get keep => 'ä¿ç•™';
+	@override String get allEpisodes => 'æ‰€æœ‰å‰§é›†';
+	@override String latestEpisodes({required Object count}) => 'æœ€æ–° ${count} é›†';
+	@override String get latestEpisode => 'æœ€æ–°ä¸€é›†';
+	@override String episodesAddedPastDays({required Object count}) => 'è¿‡åŽ» ${count} å¤©å†…æ·»åŠ çš„å‰§é›†';
+	@override String get deleteAfterPlaying => 'æ’­æ”¾åŽåˆ é™¤å‰§é›†';
+	@override String get never => 'ä»Žä¸';
+	@override String get afterADay => 'ä¸€å¤©åŽ';
+	@override String get afterAWeek => 'ä¸€å‘¨åŽ';
+	@override String get afterAMonth => 'ä¸€ä¸ªæœˆåŽ';
+	@override String get onNextRefresh => 'ä¸‹æ¬¡åˆ·æ–°æ—¶';
+	@override String get seasons => 'å­£';
+	@override String get show => 'æ˜¾ç¤º';
+	@override String get hide => 'éšè—';
+	@override String get episodeOrdering => 'å‰§é›†æŽ’åˆ—é¡ºåº';
+	@override String get tmdbAiring => 'The Movie Databaseï¼ˆæ’­å‡ºé¡ºåºï¼‰';
+	@override String get tvdbAiring => 'TheTVDBï¼ˆæ’­å‡ºé¡ºåºï¼‰';
+	@override String get tvdbAbsolute => 'TheTVDBï¼ˆç»å¯¹é¡ºåºï¼‰';
+	@override String get metadataLanguage => 'å…ƒæ•°æ®è¯­è¨€';
+	@override String get useOriginalTitle => 'ä½¿ç”¨åŽŸå§‹æ ‡é¢˜';
+	@override String get preferredAudioLanguage => 'é¦–é€‰éŸ³é¢‘è¯­è¨€';
+	@override String get preferredSubtitleLanguage => 'é¦–é€‰å­—å¹•è¯­è¨€';
+	@override String get subtitleMode => 'è‡ªåŠ¨é€‰æ‹©å­—å¹•æ¨¡å¼';
+	@override String get manuallySelected => 'æ‰‹åŠ¨é€‰æ‹©';
+	@override String get shownWithForeignAudio => 'å¤–è¯­éŸ³é¢‘æ—¶æ˜¾ç¤º';
+	@override String get alwaysEnabled => 'å§‹ç»ˆå¯ç”¨';
 }
 
 // Path: hotkeys.actions
@@ -1134,25 +1135,25 @@ class _TranslationsHotkeysActionsZh implements TranslationsHotkeysActionsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get playPause => '播放/暂停';
-	@override String get volumeUp => '增大音量';
-	@override String get volumeDown => '减小音量';
-	@override String seekForward({required Object seconds}) => '快进 (${seconds}秒)';
-	@override String seekBackward({required Object seconds}) => '快退 (${seconds}秒)';
-	@override String get fullscreenToggle => '切换全屏';
-	@override String get muteToggle => '切换静音';
-	@override String get subtitleToggle => '切换字幕';
-	@override String get audioTrackNext => '下一音轨';
-	@override String get subtitleTrackNext => '下一字幕轨';
-	@override String get chapterNext => '下一章节';
-	@override String get chapterPrevious => '上一章节';
-	@override String get speedIncrease => '加速';
-	@override String get speedDecrease => '减速';
-	@override String get speedReset => '重置速度';
-	@override String get subSeekNext => '跳转到下一字幕';
-	@override String get subSeekPrev => '跳转到上一字幕';
-	@override String get shaderToggle => '切换着色器';
-	@override String get skipMarker => '跳过片头/片尾';
+	@override String get playPause => 'æ’­æ”¾/æš‚åœ';
+	@override String get volumeUp => 'å¢žå¤§éŸ³é‡';
+	@override String get volumeDown => 'å‡å°éŸ³é‡';
+	@override String seekForward({required Object seconds}) => 'å¿«è¿› (${seconds}ç§’)';
+	@override String seekBackward({required Object seconds}) => 'å¿«é€€ (${seconds}ç§’)';
+	@override String get fullscreenToggle => 'åˆ‡æ¢å…¨å±';
+	@override String get muteToggle => 'åˆ‡æ¢é™éŸ³';
+	@override String get subtitleToggle => 'åˆ‡æ¢å­—å¹•';
+	@override String get audioTrackNext => 'ä¸‹ä¸€éŸ³è½¨';
+	@override String get subtitleTrackNext => 'ä¸‹ä¸€å­—å¹•è½¨';
+	@override String get chapterNext => 'ä¸‹ä¸€ç« èŠ‚';
+	@override String get chapterPrevious => 'ä¸Šä¸€ç« èŠ‚';
+	@override String get speedIncrease => 'åŠ é€Ÿ';
+	@override String get speedDecrease => 'å‡é€Ÿ';
+	@override String get speedReset => 'é‡ç½®é€Ÿåº¦';
+	@override String get subSeekNext => 'è·³è½¬åˆ°ä¸‹ä¸€å­—å¹•';
+	@override String get subSeekPrev => 'è·³è½¬åˆ°ä¸Šä¸€å­—å¹•';
+	@override String get shaderToggle => 'åˆ‡æ¢ç€è‰²å™¨';
+	@override String get skipMarker => 'è·³è¿‡ç‰‡å¤´/ç‰‡å°¾';
 }
 
 // Path: videoControls.pipErrors
@@ -1162,13 +1163,13 @@ class _TranslationsVideoControlsPipErrorsZh implements TranslationsVideoControls
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get androidVersion => '需要 Android 8.0 或更高版本';
-	@override String get iosVersion => '需要 iOS 15.0 或更高版本';
-	@override String get permissionDisabled => '画中画权限已禁用。请在设置 > 应用 > Plezy > 画中画中启用';
-	@override String get notSupported => '此设备不支持画中画模式';
-	@override String get voSwitchFailed => '无法切换画中画的视频输出';
-	@override String get failed => '画中画启动失败';
-	@override String unknown({required Object error}) => '发生错误：${error}';
+	@override String get androidVersion => 'éœ€è¦ Android 8.0 æˆ–æ›´é«˜ç‰ˆæœ¬';
+	@override String get iosVersion => 'éœ€è¦ iOS 15.0 æˆ–æ›´é«˜ç‰ˆæœ¬';
+	@override String get permissionDisabled => 'ç”»ä¸­ç”»æƒé™å·²ç¦ç”¨ã€‚è¯·åœ¨è®¾ç½® > åº”ç”¨ > Plezy > ç”»ä¸­ç”»ä¸­å¯ç”¨';
+	@override String get notSupported => 'æ­¤è®¾å¤‡ä¸æ”¯æŒç”»ä¸­ç”»æ¨¡å¼';
+	@override String get voSwitchFailed => 'æ— æ³•åˆ‡æ¢ç”»ä¸­ç”»çš„è§†é¢‘è¾“å‡º';
+	@override String get failed => 'ç”»ä¸­ç”»å¯åŠ¨å¤±è´¥';
+	@override String unknown({required Object error}) => 'å‘ç”Ÿé”™è¯¯ï¼š${error}';
 }
 
 // Path: libraries.tabs
@@ -1178,10 +1179,10 @@ class _TranslationsLibrariesTabsZh implements TranslationsLibrariesTabsEn {
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get recommended => '推荐';
-	@override String get browse => '浏览';
-	@override String get collections => '合集';
-	@override String get playlists => '播放列表';
+	@override String get recommended => 'æŽ¨è';
+	@override String get browse => 'æµè§ˆ';
+	@override String get collections => 'åˆé›†';
+	@override String get playlists => 'æ’­æ”¾åˆ—è¡¨';
 }
 
 // Path: libraries.groupings
@@ -1191,12 +1192,41 @@ class _TranslationsLibrariesGroupingsZh implements TranslationsLibrariesGrouping
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get all => '全部';
-	@override String get movies => '电影';
-	@override String get shows => '剧集';
-	@override String get seasons => '季';
-	@override String get episodes => '集';
-	@override String get folders => '文件夹';
+	@override String get all => 'å…¨éƒ¨';
+	@override String get movies => 'ç”µå½±';
+	@override String get shows => 'å‰§é›†';
+	@override String get seasons => 'å­£';
+	@override String get episodes => 'é›†';
+	@override String get folders => 'æ–‡ä»¶å¤¹';
+}
+
+// Path: watchTogether.invitations
+class _TranslationsWatchTogetherInvitationsZh implements TranslationsWatchTogetherInvitationsEn {
+	_TranslationsWatchTogetherInvitationsZh._(this._root);
+
+	final TranslationsZh _root; // ignore: unused_field
+
+	// Translations
+	@override String get button => 'Invitations';
+	@override String buttonWithCount({required Object count}) => 'Invitations (${count})';
+	@override String get inviteFriend => 'Invite friend';
+	@override String get invitationSent => 'Invitation sent';
+	@override String get searchFriends => 'Search friends';
+	@override String get searchHint => 'Type a name';
+	@override String get noFriendsFound => 'No friends found for this account';
+	@override String get homeBadge => 'Home';
+	@override String get friendBadge => 'Friend';
+	@override String get inboxTitle => 'Session invitations';
+	@override String get noPending => 'No pending invitations';
+	@override String sessionLine({required Object sessionId}) => 'Session: ${sessionId}';
+	@override String mediaLine({required Object mediaTitle}) => 'Media: ${mediaTitle}';
+	@override String get incomingTitle => 'Watch Together invitation';
+	@override String incomingBodyWithMedia({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"';
+	@override String incomingBodyWithoutMedia({required Object fromName}) => '${fromName} invited you to a Watch Together session';
+	@override String get later => 'Later';
+	@override String get decline => 'Decline';
+	@override String get join => 'Join';
+	@override String get close => 'Close';
 }
 
 // Path: companionRemote.session
@@ -1206,21 +1236,21 @@ class _TranslationsCompanionRemoteSessionZh implements TranslationsCompanionRemo
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get creatingSession => '正在创建远程会话...';
-	@override String get failedToCreate => '创建远程会话失败：';
-	@override String get noSession => '没有可用的会话';
-	@override String get scanQrCode => '扫描 QR 码';
-	@override String get orEnterManually => '或手动输入';
-	@override String get hostAddress => '主机地址';
-	@override String get sessionId => '会话 ID';
+	@override String get creatingSession => 'æ­£åœ¨åˆ›å»ºè¿œç¨‹ä¼šè¯...';
+	@override String get failedToCreate => 'åˆ›å»ºè¿œç¨‹ä¼šè¯å¤±è´¥ï¼š';
+	@override String get noSession => 'æ²¡æœ‰å¯ç”¨çš„ä¼šè¯';
+	@override String get scanQrCode => 'æ‰«æ QR ç ';
+	@override String get orEnterManually => 'æˆ–æ‰‹åŠ¨è¾“å…¥';
+	@override String get hostAddress => 'ä¸»æœºåœ°å€';
+	@override String get sessionId => 'ä¼šè¯ ID';
 	@override String get pin => 'PIN';
-	@override String get connected => '已连接';
-	@override String get waitingForConnection => '等待连接中...';
-	@override String get usePhoneToControl => '使用移动设备控制此应用';
-	@override String copiedToClipboard({required Object label}) => '${label}已复制到剪贴板';
-	@override String get copyToClipboard => '复制到剪贴板';
-	@override String get newSession => '新建会话';
-	@override String get minimize => '最小化';
+	@override String get connected => 'å·²è¿žæŽ¥';
+	@override String get waitingForConnection => 'ç­‰å¾…è¿žæŽ¥ä¸­...';
+	@override String get usePhoneToControl => 'ä½¿ç”¨ç§»åŠ¨è®¾å¤‡æŽ§åˆ¶æ­¤åº”ç”¨';
+	@override String copiedToClipboard({required Object label}) => '${label}å·²å¤åˆ¶åˆ°å‰ªè´´æ¿';
+	@override String get copyToClipboard => 'å¤åˆ¶åˆ°å‰ªè´´æ¿';
+	@override String get newSession => 'æ–°å»ºä¼šè¯';
+	@override String get minimize => 'æœ€å°åŒ–';
 }
 
 // Path: companionRemote.pairing
@@ -1230,31 +1260,31 @@ class _TranslationsCompanionRemotePairingZh implements TranslationsCompanionRemo
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get scan => '扫描';
-	@override String get manual => '手动';
-	@override String get pairWithDesktop => '与桌面配对';
-	@override String get enterSessionDetails => '输入桌面设备上显示的会话信息';
+	@override String get scan => 'æ‰«æ';
+	@override String get manual => 'æ‰‹åŠ¨';
+	@override String get pairWithDesktop => 'ä¸Žæ¡Œé¢é…å¯¹';
+	@override String get enterSessionDetails => 'è¾“å…¥æ¡Œé¢è®¾å¤‡ä¸Šæ˜¾ç¤ºçš„ä¼šè¯ä¿¡æ¯';
 	@override String get hostAddressHint => '192.168.1.100:48632';
-	@override String get sessionIdHint => '输入8位会话 ID';
-	@override String get pinHint => '输入6位 PIN';
-	@override String get connecting => '连接中...';
-	@override String get tips => '提示';
-	@override String get tipDesktop => '在桌面上打开 Plezy，并从设置或菜单中启用 Companion Remote';
-	@override String get tipScan => '使用扫描选项卡扫描桌面上的 QR 码以快速配对';
-	@override String get tipWifi => '请确保两台设备连接到同一个 WiFi 网络';
-	@override String get cameraPermissionRequired => '扫描 QR 码需要相机权限。\n请在设备设置中授予相机访问权限。';
-	@override String cameraError({required Object error}) => '无法启动相机：${error}';
-	@override String get scanInstruction => '将相机对准桌面上显示的 QR 码';
-	@override String get invalidQrCode => '无效的 QR 码格式';
-	@override String get validationHostRequired => '请输入主机地址';
-	@override String get validationHostFormat => '格式必须为 IP:端口（例如 192.168.1.100:48632）';
-	@override String get validationSessionIdRequired => '请输入会话 ID';
-	@override String get validationSessionIdLength => '会话 ID 必须为8个字符';
-	@override String get validationPinRequired => '请输入 PIN';
-	@override String get validationPinLength => 'PIN 必须为6位数字';
-	@override String get connectionTimedOut => '连接超时。请检查会话 ID 和 PIN。';
-	@override String get sessionNotFound => '找不到会话。请检查您的凭据。';
-	@override String failedToConnect({required Object error}) => '连接失败：${error}';
+	@override String get sessionIdHint => 'è¾“å…¥8ä½ä¼šè¯ ID';
+	@override String get pinHint => 'è¾“å…¥6ä½ PIN';
+	@override String get connecting => 'è¿žæŽ¥ä¸­...';
+	@override String get tips => 'æç¤º';
+	@override String get tipDesktop => 'åœ¨æ¡Œé¢ä¸Šæ‰“å¼€ Plezyï¼Œå¹¶ä»Žè®¾ç½®æˆ–èœå•ä¸­å¯ç”¨ Companion Remote';
+	@override String get tipScan => 'ä½¿ç”¨æ‰«æé€‰é¡¹å¡æ‰«ææ¡Œé¢ä¸Šçš„ QR ç ä»¥å¿«é€Ÿé…å¯¹';
+	@override String get tipWifi => 'è¯·ç¡®ä¿ä¸¤å°è®¾å¤‡è¿žæŽ¥åˆ°åŒä¸€ä¸ª WiFi ç½‘ç»œ';
+	@override String get cameraPermissionRequired => 'æ‰«æ QR ç éœ€è¦ç›¸æœºæƒé™ã€‚\nè¯·åœ¨è®¾å¤‡è®¾ç½®ä¸­æŽˆäºˆç›¸æœºè®¿é—®æƒé™ã€‚';
+	@override String cameraError({required Object error}) => 'æ— æ³•å¯åŠ¨ç›¸æœºï¼š${error}';
+	@override String get scanInstruction => 'å°†ç›¸æœºå¯¹å‡†æ¡Œé¢ä¸Šæ˜¾ç¤ºçš„ QR ç ';
+	@override String get invalidQrCode => 'æ— æ•ˆçš„ QR ç æ ¼å¼';
+	@override String get validationHostRequired => 'è¯·è¾“å…¥ä¸»æœºåœ°å€';
+	@override String get validationHostFormat => 'æ ¼å¼å¿…é¡»ä¸º IP:ç«¯å£ï¼ˆä¾‹å¦‚ 192.168.1.100:48632ï¼‰';
+	@override String get validationSessionIdRequired => 'è¯·è¾“å…¥ä¼šè¯ ID';
+	@override String get validationSessionIdLength => 'ä¼šè¯ ID å¿…é¡»ä¸º8ä¸ªå­—ç¬¦';
+	@override String get validationPinRequired => 'è¯·è¾“å…¥ PIN';
+	@override String get validationPinLength => 'PIN å¿…é¡»ä¸º6ä½æ•°å­—';
+	@override String get connectionTimedOut => 'è¿žæŽ¥è¶…æ—¶ã€‚è¯·æ£€æŸ¥ä¼šè¯ ID å’Œ PINã€‚';
+	@override String get sessionNotFound => 'æ‰¾ä¸åˆ°ä¼šè¯ã€‚è¯·æ£€æŸ¥æ‚¨çš„å‡­æ®ã€‚';
+	@override String failedToConnect({required Object error}) => 'è¿žæŽ¥å¤±è´¥ï¼š${error}';
 }
 
 // Path: companionRemote.remote
@@ -1264,35 +1294,35 @@ class _TranslationsCompanionRemoteRemoteZh implements TranslationsCompanionRemot
 	final TranslationsZh _root; // ignore: unused_field
 
 	// Translations
-	@override String get disconnectConfirm => '是否要断开远程会话的连接？';
-	@override String get reconnecting => '重新连接中...';
-	@override String attemptOf({required Object current}) => '第 ${current} 次尝试，共 5 次';
-	@override String get retryNow => '立即重试';
-	@override String get connectionError => '连接错误';
-	@override String get notConnected => '未连接';
-	@override String get tabRemote => '遥控';
-	@override String get tabPlay => '播放';
-	@override String get tabMore => '更多';
-	@override String get menu => '菜单';
-	@override String get tabNavigation => '标签导航';
-	@override String get tabDiscover => '发现';
-	@override String get tabLibraries => '媒体库';
-	@override String get tabSearch => '搜索';
-	@override String get tabDownloads => '下载';
-	@override String get tabSettings => '设置';
-	@override String get previous => '上一个';
-	@override String get playPause => '播放/暂停';
-	@override String get next => '下一个';
-	@override String get seekBack => '后退';
-	@override String get stop => '停止';
-	@override String get seekForward => '快进';
-	@override String get volume => '音量';
-	@override String get volumeDown => '减小';
-	@override String get volumeUp => '增大';
-	@override String get fullscreen => '全屏';
-	@override String get subtitles => '字幕';
-	@override String get audio => '音频';
-	@override String get searchHint => '在桌面上搜索...';
+	@override String get disconnectConfirm => 'æ˜¯å¦è¦æ–­å¼€è¿œç¨‹ä¼šè¯çš„è¿žæŽ¥ï¼Ÿ';
+	@override String get reconnecting => 'é‡æ–°è¿žæŽ¥ä¸­...';
+	@override String attemptOf({required Object current}) => 'ç¬¬ ${current} æ¬¡å°è¯•ï¼Œå…± 5 æ¬¡';
+	@override String get retryNow => 'ç«‹å³é‡è¯•';
+	@override String get connectionError => 'è¿žæŽ¥é”™è¯¯';
+	@override String get notConnected => 'æœªè¿žæŽ¥';
+	@override String get tabRemote => 'é¥æŽ§';
+	@override String get tabPlay => 'æ’­æ”¾';
+	@override String get tabMore => 'æ›´å¤š';
+	@override String get menu => 'èœå•';
+	@override String get tabNavigation => 'æ ‡ç­¾å¯¼èˆª';
+	@override String get tabDiscover => 'å‘çŽ°';
+	@override String get tabLibraries => 'åª’ä½“åº“';
+	@override String get tabSearch => 'æœç´¢';
+	@override String get tabDownloads => 'ä¸‹è½½';
+	@override String get tabSettings => 'è®¾ç½®';
+	@override String get previous => 'ä¸Šä¸€ä¸ª';
+	@override String get playPause => 'æ’­æ”¾/æš‚åœ';
+	@override String get next => 'ä¸‹ä¸€ä¸ª';
+	@override String get seekBack => 'åŽé€€';
+	@override String get stop => 'åœæ­¢';
+	@override String get seekForward => 'å¿«è¿›';
+	@override String get volume => 'éŸ³é‡';
+	@override String get volumeDown => 'å‡å°';
+	@override String get volumeUp => 'å¢žå¤§';
+	@override String get fullscreen => 'å…¨å±';
+	@override String get subtitles => 'å­—å¹•';
+	@override String get audio => 'éŸ³é¢‘';
+	@override String get searchHint => 'åœ¨æ¡Œé¢ä¸Šæœç´¢...';
 }
 
 /// The flat map containing all translations for locale <zh>.
@@ -1304,647 +1334,667 @@ extension on TranslationsZh {
 	dynamic _flatMapFunction(String path) {
 		return switch (path) {
 			'app.title' => 'Plezy',
-			'auth.signInWithPlex' => '使用 Plex 登录',
-			'auth.showQRCode' => '显示二维码',
-			'auth.authenticate' => '验证',
-			'auth.debugEnterToken' => '调试：输入 Plex Token',
-			'auth.plexTokenLabel' => 'Plex 授权令牌 (Auth Token)',
-			'auth.plexTokenHint' => '输入你的 Plex.tv 令牌',
-			'auth.authenticationTimeout' => '验证超时。请重试。',
-			'auth.scanQRToSignIn' => '扫描二维码登录',
-			'auth.waitingForAuth' => '等待验证中...\n请在你的浏览器中完成登录。',
-			'auth.useBrowser' => '使用浏览器',
-			'common.cancel' => '取消',
-			'common.save' => '保存',
-			'common.close' => '关闭',
-			'common.clear' => '清除',
-			'common.reset' => '重置',
-			'common.later' => '稍后',
-			'common.submit' => '提交',
-			'common.confirm' => '确认',
-			'common.retry' => '重试',
-			'common.logout' => '登出',
-			'common.unknown' => '未知',
-			'common.refresh' => '刷新',
-			'common.yes' => '是',
-			'common.no' => '否',
-			'common.delete' => '删除',
-			'common.shuffle' => '随机播放',
-			'common.addTo' => '添加到...',
-			'common.createNew' => '新建',
-			'common.remove' => '删除',
-			'common.paste' => '粘贴',
-			'common.connect' => '连接',
-			'common.disconnect' => '断开连接',
-			'common.play' => '播放',
-			'common.pause' => '暂停',
-			'common.resume' => '继续',
-			'common.error' => '错误',
-			'common.search' => '搜索',
-			'common.home' => '首页',
-			'common.back' => '返回',
-			'common.settings' => '设置',
-			'common.mute' => '静音',
-			'common.ok' => '确定',
-			'common.loading' => '加载中...',
-			'common.reconnect' => '重新连接',
-			'common.exitConfirmTitle' => '退出应用？',
-			'common.exitConfirmMessage' => '确定要退出吗？',
-			'common.dontAskAgain' => '不再询问',
-			'common.exit' => '退出',
-			'common.viewAll' => '查看全部',
-			'common.checkingNetwork' => '正在检查网络...',
-			'common.refreshingServers' => '正在刷新服务器...',
-			'common.loadingServers' => '正在加载服务器...',
-			'common.connectingToServers' => '正在连接服务器...',
-			'common.startingOfflineMode' => '正在启动离线模式...',
-			'screens.licenses' => '许可证',
-			'screens.switchProfile' => '切换用户',
-			'screens.subtitleStyling' => '字幕样式',
+			'auth.signInWithPlex' => 'ä½¿ç”¨ Plex ç™»å½•',
+			'auth.showQRCode' => 'æ˜¾ç¤ºäºŒç»´ç ',
+			'auth.authenticate' => 'éªŒè¯',
+			'auth.debugEnterToken' => 'è°ƒè¯•ï¼šè¾“å…¥ Plex Token',
+			'auth.plexTokenLabel' => 'Plex æŽˆæƒä»¤ç‰Œ (Auth Token)',
+			'auth.plexTokenHint' => 'è¾“å…¥ä½ çš„ Plex.tv ä»¤ç‰Œ',
+			'auth.authenticationTimeout' => 'éªŒè¯è¶…æ—¶ã€‚è¯·é‡è¯•ã€‚',
+			'auth.scanQRToSignIn' => 'æ‰«æäºŒç»´ç ç™»å½•',
+			'auth.waitingForAuth' => 'ç­‰å¾…éªŒè¯ä¸­...\nè¯·åœ¨ä½ çš„æµè§ˆå™¨ä¸­å®Œæˆç™»å½•ã€‚',
+			'auth.useBrowser' => 'ä½¿ç”¨æµè§ˆå™¨',
+			'common.cancel' => 'å–æ¶ˆ',
+			'common.save' => 'ä¿å­˜',
+			'common.close' => 'å…³é—­',
+			'common.clear' => 'æ¸…é™¤',
+			'common.reset' => 'é‡ç½®',
+			'common.later' => 'ç¨åŽ',
+			'common.submit' => 'æäº¤',
+			'common.confirm' => 'ç¡®è®¤',
+			'common.retry' => 'é‡è¯•',
+			'common.logout' => 'ç™»å‡º',
+			'common.unknown' => 'æœªçŸ¥',
+			'common.refresh' => 'åˆ·æ–°',
+			'common.yes' => 'æ˜¯',
+			'common.no' => 'å¦',
+			'common.delete' => 'åˆ é™¤',
+			'common.shuffle' => 'éšæœºæ’­æ”¾',
+			'common.addTo' => 'æ·»åŠ åˆ°...',
+			'common.createNew' => 'æ–°å»º',
+			'common.remove' => 'åˆ é™¤',
+			'common.paste' => 'ç²˜è´´',
+			'common.connect' => 'è¿žæŽ¥',
+			'common.disconnect' => 'æ–­å¼€è¿žæŽ¥',
+			'common.play' => 'æ’­æ”¾',
+			'common.pause' => 'æš‚åœ',
+			'common.resume' => 'ç»§ç»­',
+			'common.error' => 'é”™è¯¯',
+			'common.search' => 'æœç´¢',
+			'common.home' => 'é¦–é¡µ',
+			'common.back' => 'è¿”å›ž',
+			'common.settings' => 'è®¾ç½®',
+			'common.mute' => 'é™éŸ³',
+			'common.ok' => 'ç¡®å®š',
+			'common.loading' => 'åŠ è½½ä¸­...',
+			'common.reconnect' => 'é‡æ–°è¿žæŽ¥',
+			'common.exitConfirmTitle' => 'é€€å‡ºåº”ç”¨ï¼Ÿ',
+			'common.exitConfirmMessage' => 'ç¡®å®šè¦é€€å‡ºå—ï¼Ÿ',
+			'common.dontAskAgain' => 'ä¸å†è¯¢é—®',
+			'common.exit' => 'é€€å‡º',
+			'common.viewAll' => 'æŸ¥çœ‹å…¨éƒ¨',
+			'common.checkingNetwork' => 'æ­£åœ¨æ£€æŸ¥ç½‘ç»œ...',
+			'common.refreshingServers' => 'æ­£åœ¨åˆ·æ–°æœåŠ¡å™¨...',
+			'common.loadingServers' => 'æ­£åœ¨åŠ è½½æœåŠ¡å™¨...',
+			'common.connectingToServers' => 'æ­£åœ¨è¿žæŽ¥æœåŠ¡å™¨...',
+			'common.startingOfflineMode' => 'æ­£åœ¨å¯åŠ¨ç¦»çº¿æ¨¡å¼...',
+			'screens.licenses' => 'è®¸å¯è¯',
+			'screens.switchProfile' => 'åˆ‡æ¢ç”¨æˆ·',
+			'screens.subtitleStyling' => 'å­—å¹•æ ·å¼',
 			'screens.mpvConfig' => 'mpv.conf',
-			'screens.logs' => '日志',
-			'update.available' => '有可用更新',
-			'update.versionAvailable' => ({required Object version}) => '版本 ${version} 已发布',
-			'update.currentVersion' => ({required Object version}) => '当前版本: ${version}',
-			'update.skipVersion' => '跳过此版本',
-			'update.viewRelease' => '查看发布详情',
-			'update.latestVersion' => '已安装的版本是可用的最新版本',
-			'update.checkFailed' => '无法检查更新',
-			'settings.title' => '设置',
-			'settings.language' => '语言',
-			'settings.theme' => '主题',
-			'settings.appearance' => '外观',
-			'settings.videoPlayback' => '视频播放',
-			'settings.advanced' => '高级',
-			'settings.episodePosterMode' => '剧集海报样式',
-			'settings.seriesPoster' => '剧集海报',
-			'settings.seriesPosterDescription' => '为所有剧集显示剧集海报',
-			'settings.seasonPoster' => '季海报',
-			'settings.seasonPosterDescription' => '为剧集显示特定季的海报',
-			'settings.episodeThumbnail' => '剧集缩略图',
-			'settings.episodeThumbnailDescription' => '显示16:9剧集截图缩略图',
-			'settings.showHeroSectionDescription' => '在主屏幕上显示精选内容轮播区',
-			'settings.secondsLabel' => '秒',
-			'settings.minutesLabel' => '分钟',
+			'screens.logs' => 'æ—¥å¿—',
+			'update.available' => 'æœ‰å¯ç”¨æ›´æ–°',
+			'update.versionAvailable' => ({required Object version}) => 'ç‰ˆæœ¬ ${version} å·²å‘å¸ƒ',
+			'update.currentVersion' => ({required Object version}) => 'å½“å‰ç‰ˆæœ¬: ${version}',
+			'update.skipVersion' => 'è·³è¿‡æ­¤ç‰ˆæœ¬',
+			'update.viewRelease' => 'æŸ¥çœ‹å‘å¸ƒè¯¦æƒ…',
+			'update.latestVersion' => 'å·²å®‰è£…çš„ç‰ˆæœ¬æ˜¯å¯ç”¨çš„æœ€æ–°ç‰ˆæœ¬',
+			'update.checkFailed' => 'æ— æ³•æ£€æŸ¥æ›´æ–°',
+			'settings.title' => 'è®¾ç½®',
+			'settings.language' => 'è¯­è¨€',
+			'settings.theme' => 'ä¸»é¢˜',
+			'settings.appearance' => 'å¤–è§‚',
+			'settings.videoPlayback' => 'è§†é¢‘æ’­æ”¾',
+			'settings.advanced' => 'é«˜çº§',
+			'settings.episodePosterMode' => 'å‰§é›†æµ·æŠ¥æ ·å¼',
+			'settings.seriesPoster' => 'å‰§é›†æµ·æŠ¥',
+			'settings.seriesPosterDescription' => 'ä¸ºæ‰€æœ‰å‰§é›†æ˜¾ç¤ºå‰§é›†æµ·æŠ¥',
+			'settings.seasonPoster' => 'å­£æµ·æŠ¥',
+			'settings.seasonPosterDescription' => 'ä¸ºå‰§é›†æ˜¾ç¤ºç‰¹å®šå­£çš„æµ·æŠ¥',
+			'settings.episodeThumbnail' => 'å‰§é›†ç¼©ç•¥å›¾',
+			'settings.episodeThumbnailDescription' => 'æ˜¾ç¤º16:9å‰§é›†æˆªå›¾ç¼©ç•¥å›¾',
+			'settings.showHeroSectionDescription' => 'åœ¨ä¸»å±å¹•ä¸Šæ˜¾ç¤ºç²¾é€‰å†…å®¹è½®æ’­åŒº',
+			'settings.secondsLabel' => 'ç§’',
+			'settings.minutesLabel' => 'åˆ†é’Ÿ',
 			'settings.secondsShort' => 's',
 			'settings.minutesShort' => 'm',
-			'settings.durationHint' => ({required Object min, required Object max}) => '输入时长 (${min}-${max})',
-			'settings.systemTheme' => '系统',
-			'settings.systemThemeDescription' => '跟随系统设置',
-			'settings.lightTheme' => '浅色',
-			'settings.darkTheme' => '深色',
+			'settings.durationHint' => ({required Object min, required Object max}) => 'è¾“å…¥æ—¶é•¿ (${min}-${max})',
+			'settings.systemTheme' => 'ç³»ç»Ÿ',
+			'settings.systemThemeDescription' => 'è·Ÿéšç³»ç»Ÿè®¾ç½®',
+			'settings.lightTheme' => 'æµ…è‰²',
+			'settings.darkTheme' => 'æ·±è‰²',
 			'settings.oledTheme' => 'OLED',
-			'settings.oledThemeDescription' => '纯黑色适用于 OLED 屏幕',
-			'settings.libraryDensity' => '媒体库密度',
-			'settings.compact' => '紧凑',
-			'settings.compactDescription' => '卡片更小，显示更多项目',
-			'settings.normal' => '标准',
-			'settings.normalDescription' => '默认尺寸',
-			'settings.comfortable' => '舒适',
-			'settings.comfortableDescription' => '卡片更大，显示更少项目',
-			'settings.viewMode' => '视图模式',
-			'settings.gridView' => '网格视图',
-			'settings.gridViewDescription' => '以网格布局显示项目',
-			'settings.listView' => '列表视图',
-			'settings.listViewDescription' => '以列表布局显示项目',
-			'settings.showHeroSection' => '显示主要精选区',
-			'settings.useGlobalHubs' => '使用 Plex 主页布局',
-			'settings.useGlobalHubsDescription' => '显示与官方 Plex 客户端相同的主页推荐。关闭时将显示按媒体库分类的推荐。',
-			'settings.showServerNameOnHubs' => '在推荐栏显示服务器名称',
-			'settings.showServerNameOnHubsDescription' => '始终在推荐栏标题中显示服务器名称。关闭时仅在推荐栏名称重复时显示。',
-			'settings.alwaysKeepSidebarOpen' => '始终保持侧边栏展开',
-			'settings.alwaysKeepSidebarOpenDescription' => '侧边栏保持展开状态，内容区域自动调整',
-			'settings.showUnwatchedCount' => '显示未观看数量',
-			'settings.showUnwatchedCountDescription' => '在剧集和季上显示未观看的集数',
-			'settings.hideSpoilers' => '隐藏未看剧集的剧透内容',
-			'settings.hideSpoilersDescription' => '模糊未观看剧集的缩略图并隐藏其描述',
-			'settings.playerBackend' => '播放器引擎',
-			'settings.exoPlayer' => 'ExoPlayer（推荐）',
-			'settings.exoPlayerDescription' => 'Android 原生播放器，硬件支持更好',
+			'settings.oledThemeDescription' => 'çº¯é»‘è‰²é€‚ç”¨äºŽ OLED å±å¹•',
+			'settings.libraryDensity' => 'åª’ä½“åº“å¯†åº¦',
+			'settings.compact' => 'ç´§å‡‘',
+			'settings.compactDescription' => 'å¡ç‰‡æ›´å°ï¼Œæ˜¾ç¤ºæ›´å¤šé¡¹ç›®',
+			'settings.normal' => 'æ ‡å‡†',
+			'settings.normalDescription' => 'é»˜è®¤å°ºå¯¸',
+			'settings.comfortable' => 'èˆ’é€‚',
+			'settings.comfortableDescription' => 'å¡ç‰‡æ›´å¤§ï¼Œæ˜¾ç¤ºæ›´å°‘é¡¹ç›®',
+			'settings.viewMode' => 'è§†å›¾æ¨¡å¼',
+			'settings.gridView' => 'ç½‘æ ¼è§†å›¾',
+			'settings.gridViewDescription' => 'ä»¥ç½‘æ ¼å¸ƒå±€æ˜¾ç¤ºé¡¹ç›®',
+			'settings.listView' => 'åˆ—è¡¨è§†å›¾',
+			'settings.listViewDescription' => 'ä»¥åˆ—è¡¨å¸ƒå±€æ˜¾ç¤ºé¡¹ç›®',
+			'settings.showHeroSection' => 'æ˜¾ç¤ºä¸»è¦ç²¾é€‰åŒº',
+			'settings.useGlobalHubs' => 'ä½¿ç”¨ Plex ä¸»é¡µå¸ƒå±€',
+			'settings.useGlobalHubsDescription' => 'æ˜¾ç¤ºä¸Žå®˜æ–¹ Plex å®¢æˆ·ç«¯ç›¸åŒçš„ä¸»é¡µæŽ¨èã€‚å…³é—­æ—¶å°†æ˜¾ç¤ºæŒ‰åª’ä½“åº“åˆ†ç±»çš„æŽ¨èã€‚',
+			'settings.showServerNameOnHubs' => 'åœ¨æŽ¨èæ æ˜¾ç¤ºæœåŠ¡å™¨åç§°',
+			'settings.showServerNameOnHubsDescription' => 'å§‹ç»ˆåœ¨æŽ¨èæ æ ‡é¢˜ä¸­æ˜¾ç¤ºæœåŠ¡å™¨åç§°ã€‚å…³é—­æ—¶ä»…åœ¨æŽ¨èæ åç§°é‡å¤æ—¶æ˜¾ç¤ºã€‚',
+			'settings.alwaysKeepSidebarOpen' => 'å§‹ç»ˆä¿æŒä¾§è¾¹æ å±•å¼€',
+			'settings.alwaysKeepSidebarOpenDescription' => 'ä¾§è¾¹æ ä¿æŒå±•å¼€çŠ¶æ€ï¼Œå†…å®¹åŒºåŸŸè‡ªåŠ¨è°ƒæ•´',
+			'settings.showUnwatchedCount' => 'æ˜¾ç¤ºæœªè§‚çœ‹æ•°é‡',
+			'settings.showUnwatchedCountDescription' => 'åœ¨å‰§é›†å’Œå­£ä¸Šæ˜¾ç¤ºæœªè§‚çœ‹çš„é›†æ•°',
+			'settings.hideSpoilers' => 'éšè—æœªçœ‹å‰§é›†çš„å‰§é€å†…å®¹',
+			'settings.hideSpoilersDescription' => 'æ¨¡ç³Šæœªè§‚çœ‹å‰§é›†çš„ç¼©ç•¥å›¾å¹¶éšè—å…¶æè¿°',
+			'settings.playerBackend' => 'æ’­æ”¾å™¨å¼•æ“Ž',
+			'settings.exoPlayer' => 'ExoPlayerï¼ˆæŽ¨èï¼‰',
+			'settings.exoPlayerDescription' => 'Android åŽŸç”Ÿæ’­æ”¾å™¨ï¼Œç¡¬ä»¶æ”¯æŒæ›´å¥½',
 			'settings.mpv' => 'mpv',
-			'settings.mpvDescription' => '功能更多的高级播放器，支持 ASS 字幕',
-			'settings.hardwareDecoding' => '硬件解码',
-			'settings.hardwareDecodingDescription' => '如果可用，使用硬件加速',
-			'settings.bufferSize' => '缓冲区大小',
+			'settings.mpvDescription' => 'åŠŸèƒ½æ›´å¤šçš„é«˜çº§æ’­æ”¾å™¨ï¼Œæ”¯æŒ ASS å­—å¹•',
+			'settings.hardwareDecoding' => 'ç¡¬ä»¶è§£ç ',
+			'settings.hardwareDecodingDescription' => 'å¦‚æžœå¯ç”¨ï¼Œä½¿ç”¨ç¡¬ä»¶åŠ é€Ÿ',
+			'settings.bufferSize' => 'ç¼“å†²åŒºå¤§å°',
 			'settings.bufferSizeMB' => ({required Object size}) => '${size}MB',
-			'settings.bufferSizeAuto' => '自动（推荐）',
-			'settings.bufferSizeWarning' => ({required Object heap, required Object size}) => '您的设备有 ${heap}MB 内存。${size}MB 的缓冲区可能导致播放问题。',
-			'settings.subtitleStyling' => '字幕样式',
-			'settings.subtitleStylingDescription' => '调整字幕外观',
-			'settings.smallSkipDuration' => '短跳过时长',
-			'settings.largeSkipDuration' => '长跳过时长',
-			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} 秒',
-			'settings.defaultSleepTimer' => '默认睡眠定时器',
-			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} 分钟',
-			'settings.rememberTrackSelections' => '记住每个剧集/电影的音轨选择',
-			'settings.rememberTrackSelectionsDescription' => '在播放过程中更改音轨时自动保存音频和字幕语言偏好',
-			'settings.clickVideoTogglesPlayback' => '点击视频可切换播放/暂停',
-			'settings.clickVideoTogglesPlaybackDescription' => '如果启用此选项，点击视频播放器将播放或暂停视频。否则，点击将显示或隐藏播放控件',
-			'settings.videoPlayerControls' => '视频播放器控制',
-			'settings.keyboardShortcuts' => '键盘快捷键',
-			'settings.keyboardShortcutsDescription' => '自定义键盘快捷键',
-			'settings.videoPlayerNavigation' => '视频播放器导航',
-			'settings.videoPlayerNavigationDescription' => '使用方向键导航视频播放器控件',
-			'settings.crashReporting' => '崩溃报告',
-			'settings.crashReportingDescription' => '发送崩溃报告以帮助改进应用',
-			'settings.debugLogging' => '调试日志',
-			'settings.debugLoggingDescription' => '启用详细日志记录以便故障排除',
-			'settings.viewLogs' => '查看日志',
-			'settings.viewLogsDescription' => '查看应用程序日志',
-			'settings.clearCache' => '清除缓存',
-			'settings.clearCacheDescription' => '这将清除所有缓存的图片和数据。清除缓存后，应用程序加载内容可能会变慢。',
-			'settings.clearCacheSuccess' => '缓存清除成功',
-			'settings.resetSettings' => '重置设置',
-			'settings.resetSettingsDescription' => '这会将所有设置重置为其默认值。此操作无法撤销。',
-			'settings.resetSettingsSuccess' => '设置重置成功',
-			'settings.shortcutsReset' => '快捷键已重置为默认值',
-			'settings.about' => '关于',
-			'settings.aboutDescription' => '应用程序信息和许可证',
-			'settings.updates' => '更新',
-			'settings.updateAvailable' => '有可用更新',
-			'settings.checkForUpdates' => '检查更新',
-			'settings.validationErrorEnterNumber' => '请输入一个有效的数字',
-			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => '时长必须介于 ${min} 和 ${max} ${unit} 之间',
-			'settings.shortcutAlreadyAssigned' => ({required Object action}) => '快捷键已被分配给 ${action}',
-			'settings.shortcutUpdated' => ({required Object action}) => '快捷键已为 ${action} 更新',
-			'settings.autoSkip' => '自动跳过',
-			'settings.autoSkipIntro' => '自动跳过片头',
-			'settings.autoSkipIntroDescription' => '几秒钟后自动跳过片头标记',
-			'settings.autoSkipCredits' => '自动跳过片尾',
-			'settings.autoSkipCreditsDescription' => '自动跳过片尾并播放下一集',
-			'settings.autoSkipDelay' => '自动跳过延迟',
-			'settings.autoSkipDelayDescription' => ({required Object seconds}) => '自动跳过前等待 ${seconds} 秒',
-			'settings.downloads' => '下载',
-			'settings.downloadLocationDescription' => '选择下载内容的存储位置',
-			'settings.downloadLocationDefault' => '默认（应用存储）',
-			'settings.downloadLocationCustom' => '自定义位置',
-			'settings.selectFolder' => '选择文件夹',
-			'settings.resetToDefault' => '重置为默认',
-			'settings.currentPath' => ({required Object path}) => '当前: ${path}',
-			'settings.downloadLocationChanged' => '下载位置已更改',
-			'settings.downloadLocationReset' => '下载位置已重置为默认',
-			'settings.downloadLocationInvalid' => '所选文件夹不可写入',
-			'settings.downloadLocationSelectError' => '选择文件夹失败',
-			'settings.downloadOnWifiOnly' => '仅在 WiFi 时下载',
-			'settings.downloadOnWifiOnlyDescription' => '使用蜂窝数据时禁止下载',
-			'settings.cellularDownloadBlocked' => '蜂窝数据下已禁用下载。请连接 WiFi 或更改设置。',
-			'settings.maxVolume' => '最大音量',
-			'settings.maxVolumeDescription' => '允许音量超过 100% 以适应安静的媒体',
+			'settings.bufferSizeAuto' => 'è‡ªåŠ¨ï¼ˆæŽ¨èï¼‰',
+			'settings.bufferSizeWarning' => ({required Object heap, required Object size}) => 'æ‚¨çš„è®¾å¤‡æœ‰ ${heap}MB å†…å­˜ã€‚${size}MB çš„ç¼“å†²åŒºå¯èƒ½å¯¼è‡´æ’­æ”¾é—®é¢˜ã€‚',
+			'settings.subtitleStyling' => 'å­—å¹•æ ·å¼',
+			'settings.subtitleStylingDescription' => 'è°ƒæ•´å­—å¹•å¤–è§‚',
+			'settings.smallSkipDuration' => 'çŸ­è·³è¿‡æ—¶é•¿',
+			'settings.largeSkipDuration' => 'é•¿è·³è¿‡æ—¶é•¿',
+			'settings.secondsUnit' => ({required Object seconds}) => '${seconds} ç§’',
+			'settings.defaultSleepTimer' => 'é»˜è®¤ç¡çœ å®šæ—¶å™¨',
+			'settings.minutesUnit' => ({required Object minutes}) => '${minutes} åˆ†é’Ÿ',
+			'settings.rememberTrackSelections' => 'è®°ä½æ¯ä¸ªå‰§é›†/ç”µå½±çš„éŸ³è½¨é€‰æ‹©',
+			'settings.rememberTrackSelectionsDescription' => 'åœ¨æ’­æ”¾è¿‡ç¨‹ä¸­æ›´æ”¹éŸ³è½¨æ—¶è‡ªåŠ¨ä¿å­˜éŸ³é¢‘å’Œå­—å¹•è¯­è¨€åå¥½',
+			'settings.clickVideoTogglesPlayback' => 'ç‚¹å‡»è§†é¢‘å¯åˆ‡æ¢æ’­æ”¾/æš‚åœ',
+			'settings.clickVideoTogglesPlaybackDescription' => 'å¦‚æžœå¯ç”¨æ­¤é€‰é¡¹ï¼Œç‚¹å‡»è§†é¢‘æ’­æ”¾å™¨å°†æ’­æ”¾æˆ–æš‚åœè§†é¢‘ã€‚å¦åˆ™ï¼Œç‚¹å‡»å°†æ˜¾ç¤ºæˆ–éšè—æ’­æ”¾æŽ§ä»¶',
+			'settings.videoPlayerControls' => 'è§†é¢‘æ’­æ”¾å™¨æŽ§åˆ¶',
+			'settings.keyboardShortcuts' => 'é”®ç›˜å¿«æ·é”®',
+			'settings.keyboardShortcutsDescription' => 'è‡ªå®šä¹‰é”®ç›˜å¿«æ·é”®',
+			'settings.videoPlayerNavigation' => 'è§†é¢‘æ’­æ”¾å™¨å¯¼èˆª',
+			'settings.videoPlayerNavigationDescription' => 'ä½¿ç”¨æ–¹å‘é”®å¯¼èˆªè§†é¢‘æ’­æ”¾å™¨æŽ§ä»¶',
+			'settings.crashReporting' => 'å´©æºƒæŠ¥å‘Š',
+			'settings.crashReportingDescription' => 'å‘é€å´©æºƒæŠ¥å‘Šä»¥å¸®åŠ©æ”¹è¿›åº”ç”¨',
+			'settings.debugLogging' => 'è°ƒè¯•æ—¥å¿—',
+			'settings.debugLoggingDescription' => 'å¯ç”¨è¯¦ç»†æ—¥å¿—è®°å½•ä»¥ä¾¿æ•…éšœæŽ’é™¤',
+			'settings.viewLogs' => 'æŸ¥çœ‹æ—¥å¿—',
+			'settings.viewLogsDescription' => 'æŸ¥çœ‹åº”ç”¨ç¨‹åºæ—¥å¿—',
+			'settings.clearCache' => 'æ¸…é™¤ç¼“å­˜',
+			'settings.clearCacheDescription' => 'è¿™å°†æ¸…é™¤æ‰€æœ‰ç¼“å­˜çš„å›¾ç‰‡å’Œæ•°æ®ã€‚æ¸…é™¤ç¼“å­˜åŽï¼Œåº”ç”¨ç¨‹åºåŠ è½½å†…å®¹å¯èƒ½ä¼šå˜æ…¢ã€‚',
+			'settings.clearCacheSuccess' => 'ç¼“å­˜æ¸…é™¤æˆåŠŸ',
+			'settings.resetSettings' => 'é‡ç½®è®¾ç½®',
+			'settings.resetSettingsDescription' => 'è¿™ä¼šå°†æ‰€æœ‰è®¾ç½®é‡ç½®ä¸ºå…¶é»˜è®¤å€¼ã€‚æ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚',
+			'settings.resetSettingsSuccess' => 'è®¾ç½®é‡ç½®æˆåŠŸ',
+			'settings.shortcutsReset' => 'å¿«æ·é”®å·²é‡ç½®ä¸ºé»˜è®¤å€¼',
+			'settings.about' => 'å…³äºŽ',
+			'settings.aboutDescription' => 'åº”ç”¨ç¨‹åºä¿¡æ¯å’Œè®¸å¯è¯',
+			'settings.updates' => 'æ›´æ–°',
+			'settings.updateAvailable' => 'æœ‰å¯ç”¨æ›´æ–°',
+			'settings.checkForUpdates' => 'æ£€æŸ¥æ›´æ–°',
+			'settings.validationErrorEnterNumber' => 'è¯·è¾“å…¥ä¸€ä¸ªæœ‰æ•ˆçš„æ•°å­—',
+			'settings.validationErrorDuration' => ({required Object min, required Object max, required Object unit}) => 'æ—¶é•¿å¿…é¡»ä»‹äºŽ ${min} å’Œ ${max} ${unit} ä¹‹é—´',
+			'settings.shortcutAlreadyAssigned' => ({required Object action}) => 'å¿«æ·é”®å·²è¢«åˆ†é…ç»™ ${action}',
+			'settings.shortcutUpdated' => ({required Object action}) => 'å¿«æ·é”®å·²ä¸º ${action} æ›´æ–°',
+			'settings.autoSkip' => 'è‡ªåŠ¨è·³è¿‡',
+			'settings.autoSkipIntro' => 'è‡ªåŠ¨è·³è¿‡ç‰‡å¤´',
+			'settings.autoSkipIntroDescription' => 'å‡ ç§’é’ŸåŽè‡ªåŠ¨è·³è¿‡ç‰‡å¤´æ ‡è®°',
+			'settings.autoSkipCredits' => 'è‡ªåŠ¨è·³è¿‡ç‰‡å°¾',
+			'settings.autoSkipCreditsDescription' => 'è‡ªåŠ¨è·³è¿‡ç‰‡å°¾å¹¶æ’­æ”¾ä¸‹ä¸€é›†',
+			'settings.autoSkipDelay' => 'è‡ªåŠ¨è·³è¿‡å»¶è¿Ÿ',
+			'settings.autoSkipDelayDescription' => ({required Object seconds}) => 'è‡ªåŠ¨è·³è¿‡å‰ç­‰å¾… ${seconds} ç§’',
+			'settings.downloads' => 'ä¸‹è½½',
+			'settings.downloadLocationDescription' => 'é€‰æ‹©ä¸‹è½½å†…å®¹çš„å­˜å‚¨ä½ç½®',
+			'settings.downloadLocationDefault' => 'é»˜è®¤ï¼ˆåº”ç”¨å­˜å‚¨ï¼‰',
+			'settings.downloadLocationCustom' => 'è‡ªå®šä¹‰ä½ç½®',
+			'settings.selectFolder' => 'é€‰æ‹©æ–‡ä»¶å¤¹',
+			'settings.resetToDefault' => 'é‡ç½®ä¸ºé»˜è®¤',
+			'settings.currentPath' => ({required Object path}) => 'å½“å‰: ${path}',
+			'settings.downloadLocationChanged' => 'ä¸‹è½½ä½ç½®å·²æ›´æ”¹',
+			'settings.downloadLocationReset' => 'ä¸‹è½½ä½ç½®å·²é‡ç½®ä¸ºé»˜è®¤',
+			'settings.downloadLocationInvalid' => 'æ‰€é€‰æ–‡ä»¶å¤¹ä¸å¯å†™å…¥',
+			'settings.downloadLocationSelectError' => 'é€‰æ‹©æ–‡ä»¶å¤¹å¤±è´¥',
+			'settings.downloadOnWifiOnly' => 'ä»…åœ¨ WiFi æ—¶ä¸‹è½½',
+			'settings.downloadOnWifiOnlyDescription' => 'ä½¿ç”¨èœ‚çªæ•°æ®æ—¶ç¦æ­¢ä¸‹è½½',
+			'settings.cellularDownloadBlocked' => 'èœ‚çªæ•°æ®ä¸‹å·²ç¦ç”¨ä¸‹è½½ã€‚è¯·è¿žæŽ¥ WiFi æˆ–æ›´æ”¹è®¾ç½®ã€‚',
+			'settings.maxVolume' => 'æœ€å¤§éŸ³é‡',
+			'settings.maxVolumeDescription' => 'å…è®¸éŸ³é‡è¶…è¿‡ 100% ä»¥é€‚åº”å®‰é™çš„åª’ä½“',
 			'settings.maxVolumePercent' => ({required Object percent}) => '${percent}%',
-			'settings.discordRichPresence' => 'Discord 动态状态',
-			'settings.discordRichPresenceDescription' => '在 Discord 上显示您正在观看的内容',
-			'settings.autoPip' => '自动画中画',
-			'settings.autoPipDescription' => '在播放期间离开应用时自动进入画中画模式',
-			'settings.matchContentFrameRate' => '匹配内容帧率',
-			'settings.matchContentFrameRateDescription' => '调整显示刷新率以匹配视频内容，减少画面抖动并节省电量',
+			'settings.discordRichPresence' => 'Discord åŠ¨æ€çŠ¶æ€',
+			'settings.discordRichPresenceDescription' => 'åœ¨ Discord ä¸Šæ˜¾ç¤ºæ‚¨æ­£åœ¨è§‚çœ‹çš„å†…å®¹',
+			'settings.autoPip' => 'è‡ªåŠ¨ç”»ä¸­ç”»',
+			'settings.autoPipDescription' => 'åœ¨æ’­æ”¾æœŸé—´ç¦»å¼€åº”ç”¨æ—¶è‡ªåŠ¨è¿›å…¥ç”»ä¸­ç”»æ¨¡å¼',
+			'settings.matchContentFrameRate' => 'åŒ¹é…å†…å®¹å¸§çŽ‡',
+			'settings.matchContentFrameRateDescription' => 'è°ƒæ•´æ˜¾ç¤ºåˆ·æ–°çŽ‡ä»¥åŒ¹é…è§†é¢‘å†…å®¹ï¼Œå‡å°‘ç”»é¢æŠ–åŠ¨å¹¶èŠ‚çœç”µé‡',
 			'settings.tunneledPlayback' => 'Tunneled Playback',
 			'settings.tunneledPlaybackDescription' => 'Use hardware-accelerated video tunneling. Disable if you see a black screen with audio on HDR content',
-			'settings.requireProfileSelectionOnOpen' => '打开应用时询问配置文件',
-			'settings.requireProfileSelectionOnOpenDescription' => '每次打开应用时显示配置文件选择',
-			'settings.confirmExitOnBack' => '退出前确认',
-			'settings.confirmExitOnBackDescription' => '按返回键退出应用时显示确认对话框',
-			'settings.showNavBarLabels' => '显示导航栏标签',
-			'settings.showNavBarLabelsDescription' => '在导航栏图标下方显示文字标签',
-			'search.hint' => '搜索电影、系列、音乐...',
-			'search.tryDifferentTerm' => '尝试不同的搜索词',
-			'search.searchYourMedia' => '搜索媒体',
-			'search.enterTitleActorOrKeyword' => '输入标题、演员或关键词',
-			'hotkeys.setShortcutFor' => ({required Object actionName}) => '为 ${actionName} 设置快捷键',
-			'hotkeys.clearShortcut' => '清除快捷键',
-			'hotkeys.actions.playPause' => '播放/暂停',
-			'hotkeys.actions.volumeUp' => '增大音量',
-			'hotkeys.actions.volumeDown' => '减小音量',
-			'hotkeys.actions.seekForward' => ({required Object seconds}) => '快进 (${seconds}秒)',
-			'hotkeys.actions.seekBackward' => ({required Object seconds}) => '快退 (${seconds}秒)',
-			'hotkeys.actions.fullscreenToggle' => '切换全屏',
-			'hotkeys.actions.muteToggle' => '切换静音',
-			'hotkeys.actions.subtitleToggle' => '切换字幕',
-			'hotkeys.actions.audioTrackNext' => '下一音轨',
-			'hotkeys.actions.subtitleTrackNext' => '下一字幕轨',
-			'hotkeys.actions.chapterNext' => '下一章节',
-			'hotkeys.actions.chapterPrevious' => '上一章节',
-			'hotkeys.actions.speedIncrease' => '加速',
-			'hotkeys.actions.speedDecrease' => '减速',
-			'hotkeys.actions.speedReset' => '重置速度',
-			'hotkeys.actions.subSeekNext' => '跳转到下一字幕',
-			'hotkeys.actions.subSeekPrev' => '跳转到上一字幕',
-			'hotkeys.actions.shaderToggle' => '切换着色器',
-			'hotkeys.actions.skipMarker' => '跳过片头/片尾',
-			'pinEntry.enterPin' => '输入 PIN',
-			'pinEntry.showPin' => '显示 PIN',
-			'pinEntry.hidePin' => '隐藏 PIN',
-			'fileInfo.title' => '文件信息',
-			'fileInfo.video' => '视频',
-			'fileInfo.audio' => '音频',
-			'fileInfo.file' => '文件',
-			'fileInfo.advanced' => '高级',
-			'fileInfo.codec' => '编解码器',
-			'fileInfo.resolution' => '分辨率',
-			'fileInfo.bitrate' => '比特率',
-			'fileInfo.frameRate' => '帧率',
-			'fileInfo.aspectRatio' => '宽高比',
-			'fileInfo.profile' => '配置文件',
-			'fileInfo.bitDepth' => '位深度',
-			'fileInfo.colorSpace' => '色彩空间',
-			'fileInfo.colorRange' => '色彩范围',
-			'fileInfo.colorPrimaries' => '颜色原色',
-			'fileInfo.chromaSubsampling' => '色度子采样',
-			'fileInfo.channels' => '声道',
-			'fileInfo.path' => '路径',
-			'fileInfo.size' => '大小',
-			'fileInfo.container' => '容器',
-			'fileInfo.duration' => '时长',
-			'fileInfo.optimizedForStreaming' => '已优化用于流媒体',
-			'fileInfo.has64bitOffsets' => '64位偏移量',
-			'mediaMenu.markAsWatched' => '标记为已观看',
-			'mediaMenu.markAsUnwatched' => '标记为未观看',
-			'mediaMenu.removeFromContinueWatching' => '从继续观看中移除',
-			'mediaMenu.goToSeries' => '转到系列',
-			'mediaMenu.goToSeason' => '转到季',
-			'mediaMenu.shufflePlay' => '随机播放',
-			'mediaMenu.fileInfo' => '文件信息',
-			'mediaMenu.deleteFromServer' => '从服务器删除',
-			'mediaMenu.confirmDelete' => '这将永久删除此媒体及其文件。此操作无法撤销。',
-			'mediaMenu.deleteMultipleWarning' => '这包括所有剧集及其文件。',
-			'mediaMenu.mediaDeletedSuccessfully' => '媒体项已成功删除',
-			'mediaMenu.mediaFailedToDelete' => '删除媒体项失败',
-			'mediaMenu.rate' => '评分',
-			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, 电影',
-			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, 电视剧',
+			'settings.requireProfileSelectionOnOpen' => 'æ‰“å¼€åº”ç”¨æ—¶è¯¢é—®é…ç½®æ–‡ä»¶',
+			'settings.requireProfileSelectionOnOpenDescription' => 'æ¯æ¬¡æ‰“å¼€åº”ç”¨æ—¶æ˜¾ç¤ºé…ç½®æ–‡ä»¶é€‰æ‹©',
+			'settings.confirmExitOnBack' => 'é€€å‡ºå‰ç¡®è®¤',
+			'settings.confirmExitOnBackDescription' => 'æŒ‰è¿”å›žé”®é€€å‡ºåº”ç”¨æ—¶æ˜¾ç¤ºç¡®è®¤å¯¹è¯æ¡†',
+			'settings.showNavBarLabels' => 'æ˜¾ç¤ºå¯¼èˆªæ æ ‡ç­¾',
+			'settings.showNavBarLabelsDescription' => 'åœ¨å¯¼èˆªæ å›¾æ ‡ä¸‹æ–¹æ˜¾ç¤ºæ–‡å­—æ ‡ç­¾',
+			'search.hint' => 'æœç´¢ç”µå½±ã€ç³»åˆ—ã€éŸ³ä¹...',
+			'search.tryDifferentTerm' => 'å°è¯•ä¸åŒçš„æœç´¢è¯',
+			'search.searchYourMedia' => 'æœç´¢åª’ä½“',
+			'search.enterTitleActorOrKeyword' => 'è¾“å…¥æ ‡é¢˜ã€æ¼”å‘˜æˆ–å…³é”®è¯',
+			'hotkeys.setShortcutFor' => ({required Object actionName}) => 'ä¸º ${actionName} è®¾ç½®å¿«æ·é”®',
+			'hotkeys.clearShortcut' => 'æ¸…é™¤å¿«æ·é”®',
+			'hotkeys.actions.playPause' => 'æ’­æ”¾/æš‚åœ',
+			'hotkeys.actions.volumeUp' => 'å¢žå¤§éŸ³é‡',
+			'hotkeys.actions.volumeDown' => 'å‡å°éŸ³é‡',
+			'hotkeys.actions.seekForward' => ({required Object seconds}) => 'å¿«è¿› (${seconds}ç§’)',
+			'hotkeys.actions.seekBackward' => ({required Object seconds}) => 'å¿«é€€ (${seconds}ç§’)',
+			'hotkeys.actions.fullscreenToggle' => 'åˆ‡æ¢å…¨å±',
+			'hotkeys.actions.muteToggle' => 'åˆ‡æ¢é™éŸ³',
+			'hotkeys.actions.subtitleToggle' => 'åˆ‡æ¢å­—å¹•',
+			'hotkeys.actions.audioTrackNext' => 'ä¸‹ä¸€éŸ³è½¨',
+			'hotkeys.actions.subtitleTrackNext' => 'ä¸‹ä¸€å­—å¹•è½¨',
+			'hotkeys.actions.chapterNext' => 'ä¸‹ä¸€ç« èŠ‚',
+			'hotkeys.actions.chapterPrevious' => 'ä¸Šä¸€ç« èŠ‚',
+			'hotkeys.actions.speedIncrease' => 'åŠ é€Ÿ',
+			'hotkeys.actions.speedDecrease' => 'å‡é€Ÿ',
+			'hotkeys.actions.speedReset' => 'é‡ç½®é€Ÿåº¦',
+			'hotkeys.actions.subSeekNext' => 'è·³è½¬åˆ°ä¸‹ä¸€å­—å¹•',
+			'hotkeys.actions.subSeekPrev' => 'è·³è½¬åˆ°ä¸Šä¸€å­—å¹•',
+			'hotkeys.actions.shaderToggle' => 'åˆ‡æ¢ç€è‰²å™¨',
+			'hotkeys.actions.skipMarker' => 'è·³è¿‡ç‰‡å¤´/ç‰‡å°¾',
+			'pinEntry.enterPin' => 'è¾“å…¥ PIN',
+			'pinEntry.showPin' => 'æ˜¾ç¤º PIN',
+			'pinEntry.hidePin' => 'éšè— PIN',
+			'fileInfo.title' => 'æ–‡ä»¶ä¿¡æ¯',
+			'fileInfo.video' => 'è§†é¢‘',
+			'fileInfo.audio' => 'éŸ³é¢‘',
+			'fileInfo.file' => 'æ–‡ä»¶',
+			'fileInfo.advanced' => 'é«˜çº§',
+			'fileInfo.codec' => 'ç¼–è§£ç å™¨',
+			'fileInfo.resolution' => 'åˆ†è¾¨çŽ‡',
+			'fileInfo.bitrate' => 'æ¯”ç‰¹çŽ‡',
+			'fileInfo.frameRate' => 'å¸§çŽ‡',
+			'fileInfo.aspectRatio' => 'å®½é«˜æ¯”',
+			'fileInfo.profile' => 'é…ç½®æ–‡ä»¶',
+			'fileInfo.bitDepth' => 'ä½æ·±åº¦',
+			'fileInfo.colorSpace' => 'è‰²å½©ç©ºé—´',
+			'fileInfo.colorRange' => 'è‰²å½©èŒƒå›´',
+			'fileInfo.colorPrimaries' => 'é¢œè‰²åŽŸè‰²',
+			'fileInfo.chromaSubsampling' => 'è‰²åº¦å­é‡‡æ ·',
+			'fileInfo.channels' => 'å£°é“',
+			'fileInfo.path' => 'è·¯å¾„',
+			'fileInfo.size' => 'å¤§å°',
+			'fileInfo.container' => 'å®¹å™¨',
+			'fileInfo.duration' => 'æ—¶é•¿',
+			'fileInfo.optimizedForStreaming' => 'å·²ä¼˜åŒ–ç”¨äºŽæµåª’ä½“',
+			'fileInfo.has64bitOffsets' => '64ä½åç§»é‡',
+			'mediaMenu.markAsWatched' => 'æ ‡è®°ä¸ºå·²è§‚çœ‹',
+			'mediaMenu.markAsUnwatched' => 'æ ‡è®°ä¸ºæœªè§‚çœ‹',
+			'mediaMenu.removeFromContinueWatching' => 'ä»Žç»§ç»­è§‚çœ‹ä¸­ç§»é™¤',
+			'mediaMenu.goToSeries' => 'è½¬åˆ°ç³»åˆ—',
+			'mediaMenu.goToSeason' => 'è½¬åˆ°å­£',
+			'mediaMenu.shufflePlay' => 'éšæœºæ’­æ”¾',
+			'mediaMenu.fileInfo' => 'æ–‡ä»¶ä¿¡æ¯',
+			'mediaMenu.deleteFromServer' => 'ä»ŽæœåŠ¡å™¨åˆ é™¤',
+			'mediaMenu.confirmDelete' => 'è¿™å°†æ°¸ä¹…åˆ é™¤æ­¤åª’ä½“åŠå…¶æ–‡ä»¶ã€‚æ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚',
+			'mediaMenu.deleteMultipleWarning' => 'è¿™åŒ…æ‹¬æ‰€æœ‰å‰§é›†åŠå…¶æ–‡ä»¶ã€‚',
+			'mediaMenu.mediaDeletedSuccessfully' => 'åª’ä½“é¡¹å·²æˆåŠŸåˆ é™¤',
+			'mediaMenu.mediaFailedToDelete' => 'åˆ é™¤åª’ä½“é¡¹å¤±è´¥',
+			'mediaMenu.rate' => 'è¯„åˆ†',
+			'accessibility.mediaCardMovie' => ({required Object title}) => '${title}, ç”µå½±',
+			'accessibility.mediaCardShow' => ({required Object title}) => '${title}, ç”µè§†å‰§',
 			'accessibility.mediaCardEpisode' => ({required Object title, required Object episodeInfo}) => '${title}, ${episodeInfo}',
 			'accessibility.mediaCardSeason' => ({required Object title, required Object seasonInfo}) => '${title}, ${seasonInfo}',
-			'accessibility.mediaCardWatched' => '已观看',
-			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => '已观看 ${percent} 百分比',
-			'accessibility.mediaCardUnwatched' => '未观看',
-			'accessibility.tapToPlay' => '点击播放',
-			'tooltips.shufflePlay' => '随机播放',
-			'tooltips.playTrailer' => '播放预告片',
-			'tooltips.markAsWatched' => '标记为已观看',
-			'tooltips.markAsUnwatched' => '标记为未观看',
-			'videoControls.audioLabel' => '音频',
-			'videoControls.subtitlesLabel' => '字幕',
-			'videoControls.resetToZero' => '重置为 0ms',
+			'accessibility.mediaCardWatched' => 'å·²è§‚çœ‹',
+			'accessibility.mediaCardPartiallyWatched' => ({required Object percent}) => 'å·²è§‚çœ‹ ${percent} ç™¾åˆ†æ¯”',
+			'accessibility.mediaCardUnwatched' => 'æœªè§‚çœ‹',
+			'accessibility.tapToPlay' => 'ç‚¹å‡»æ’­æ”¾',
+			'tooltips.shufflePlay' => 'éšæœºæ’­æ”¾',
+			'tooltips.playTrailer' => 'æ’­æ”¾é¢„å‘Šç‰‡',
+			'tooltips.markAsWatched' => 'æ ‡è®°ä¸ºå·²è§‚çœ‹',
+			'tooltips.markAsUnwatched' => 'æ ‡è®°ä¸ºæœªè§‚çœ‹',
+			'videoControls.audioLabel' => 'éŸ³é¢‘',
+			'videoControls.subtitlesLabel' => 'å­—å¹•',
+			'videoControls.resetToZero' => 'é‡ç½®ä¸º 0ms',
 			'videoControls.addTime' => ({required Object amount, required Object unit}) => '+${amount}${unit}',
 			'videoControls.minusTime' => ({required Object amount, required Object unit}) => '-${amount}${unit}',
-			'videoControls.playsLater' => ({required Object label}) => '${label} 播放较晚',
-			'videoControls.playsEarlier' => ({required Object label}) => '${label} 播放较早',
-			'videoControls.noOffset' => '无偏移',
-			'videoControls.letterbox' => '信箱模式（Letterbox）',
-			'videoControls.fillScreen' => '填充屏幕',
-			'videoControls.stretch' => '拉伸',
-			'videoControls.lockRotation' => '锁定旋转',
-			'videoControls.unlockRotation' => '解锁旋转',
-			'videoControls.timerActive' => '定时器已激活',
-			'videoControls.playbackWillPauseIn' => ({required Object duration}) => '播放将在 ${duration} 后暂停',
-			'videoControls.sleepTimerCompleted' => '睡眠定时器已完成 - 播放已暂停',
-			'videoControls.stillWatching' => '还在看吗？',
-			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}秒后暂停',
-			'videoControls.continueWatching' => '继续',
-			'videoControls.autoPlayNext' => '自动播放下一集',
-			'videoControls.playNext' => '播放下一集',
-			'videoControls.playButton' => '播放',
-			'videoControls.pauseButton' => '暂停',
-			'videoControls.seekBackwardButton' => ({required Object seconds}) => '后退 ${seconds} 秒',
-			'videoControls.seekForwardButton' => ({required Object seconds}) => '前进 ${seconds} 秒',
-			'videoControls.previousButton' => '上一集',
-			'videoControls.nextButton' => '下一集',
-			'videoControls.previousChapterButton' => '上一章节',
-			'videoControls.nextChapterButton' => '下一章节',
-			'videoControls.muteButton' => '静音',
-			'videoControls.unmuteButton' => '取消静音',
-			'videoControls.settingsButton' => '视频设置',
-			'videoControls.audioTrackButton' => '音轨',
-			'videoControls.subtitlesButton' => '字幕',
-			'videoControls.tracksButton' => '音频和字幕',
-			'videoControls.chaptersButton' => '章节',
-			'videoControls.versionsButton' => '视频版本',
-			'videoControls.pipButton' => '画中画模式',
-			'videoControls.aspectRatioButton' => '宽高比',
-			'videoControls.ambientLighting' => '氛围灯光',
-			'videoControls.ambientLightingOn' => '开启氛围灯光',
-			'videoControls.ambientLightingOff' => '关闭氛围灯光',
-			'videoControls.fullscreenButton' => '进入全屏',
-			'videoControls.exitFullscreenButton' => '退出全屏',
-			'videoControls.alwaysOnTopButton' => '置顶窗口',
-			'videoControls.rotationLockButton' => '旋转锁定',
-			'videoControls.timelineSlider' => '视频时间轴',
-			'videoControls.volumeSlider' => '音量调节',
-			'videoControls.endsAt' => ({required Object time}) => '${time} 结束',
-			'videoControls.pipActive' => '正在画中画模式中播放',
-			'videoControls.pipFailed' => '画中画启动失败',
-			'videoControls.pipErrors.androidVersion' => '需要 Android 8.0 或更高版本',
-			'videoControls.pipErrors.iosVersion' => '需要 iOS 15.0 或更高版本',
-			'videoControls.pipErrors.permissionDisabled' => '画中画权限已禁用。请在设置 > 应用 > Plezy > 画中画中启用',
-			'videoControls.pipErrors.notSupported' => '此设备不支持画中画模式',
-			'videoControls.pipErrors.voSwitchFailed' => '无法切换画中画的视频输出',
-			'videoControls.pipErrors.failed' => '画中画启动失败',
-			'videoControls.pipErrors.unknown' => ({required Object error}) => '发生错误：${error}',
-			'videoControls.chapters' => '章节',
-			'videoControls.noChaptersAvailable' => '没有可用的章节',
+			'videoControls.playsLater' => ({required Object label}) => '${label} æ’­æ”¾è¾ƒæ™š',
+			'videoControls.playsEarlier' => ({required Object label}) => '${label} æ’­æ”¾è¾ƒæ—©',
+			'videoControls.noOffset' => 'æ— åç§»',
+			'videoControls.letterbox' => 'ä¿¡ç®±æ¨¡å¼ï¼ˆLetterboxï¼‰',
+			'videoControls.fillScreen' => 'å¡«å……å±å¹•',
+			'videoControls.stretch' => 'æ‹‰ä¼¸',
+			'videoControls.lockRotation' => 'é”å®šæ—‹è½¬',
+			'videoControls.unlockRotation' => 'è§£é”æ—‹è½¬',
+			'videoControls.timerActive' => 'å®šæ—¶å™¨å·²æ¿€æ´»',
+			'videoControls.playbackWillPauseIn' => ({required Object duration}) => 'æ’­æ”¾å°†åœ¨ ${duration} åŽæš‚åœ',
+			'videoControls.sleepTimerCompleted' => 'ç¡çœ å®šæ—¶å™¨å·²å®Œæˆ - æ’­æ”¾å·²æš‚åœ',
+			'videoControls.stillWatching' => 'è¿˜åœ¨çœ‹å—ï¼Ÿ',
+			'videoControls.pausingIn' => ({required Object seconds}) => '${seconds}ç§’åŽæš‚åœ',
+			'videoControls.continueWatching' => 'ç»§ç»­',
+			'videoControls.autoPlayNext' => 'è‡ªåŠ¨æ’­æ”¾ä¸‹ä¸€é›†',
+			'videoControls.playNext' => 'æ’­æ”¾ä¸‹ä¸€é›†',
+			'videoControls.playButton' => 'æ’­æ”¾',
+			'videoControls.pauseButton' => 'æš‚åœ',
+			'videoControls.seekBackwardButton' => ({required Object seconds}) => 'åŽé€€ ${seconds} ç§’',
+			'videoControls.seekForwardButton' => ({required Object seconds}) => 'å‰è¿› ${seconds} ç§’',
+			'videoControls.previousButton' => 'ä¸Šä¸€é›†',
+			'videoControls.nextButton' => 'ä¸‹ä¸€é›†',
+			'videoControls.previousChapterButton' => 'ä¸Šä¸€ç« èŠ‚',
+			'videoControls.nextChapterButton' => 'ä¸‹ä¸€ç« èŠ‚',
+			'videoControls.muteButton' => 'é™éŸ³',
+			'videoControls.unmuteButton' => 'å–æ¶ˆé™éŸ³',
+			'videoControls.settingsButton' => 'è§†é¢‘è®¾ç½®',
+			'videoControls.audioTrackButton' => 'éŸ³è½¨',
+			'videoControls.subtitlesButton' => 'å­—å¹•',
+			'videoControls.tracksButton' => 'éŸ³é¢‘å’Œå­—å¹•',
+			'videoControls.chaptersButton' => 'ç« èŠ‚',
+			'videoControls.versionsButton' => 'è§†é¢‘ç‰ˆæœ¬',
+			'videoControls.pipButton' => 'ç”»ä¸­ç”»æ¨¡å¼',
+			'videoControls.aspectRatioButton' => 'å®½é«˜æ¯”',
+			'videoControls.ambientLighting' => 'æ°›å›´ç¯å…‰',
+			'videoControls.ambientLightingOn' => 'å¼€å¯æ°›å›´ç¯å…‰',
+			'videoControls.ambientLightingOff' => 'å…³é—­æ°›å›´ç¯å…‰',
+			'videoControls.fullscreenButton' => 'è¿›å…¥å…¨å±',
+			'videoControls.exitFullscreenButton' => 'é€€å‡ºå…¨å±',
+			'videoControls.alwaysOnTopButton' => 'ç½®é¡¶çª—å£',
+			'videoControls.rotationLockButton' => 'æ—‹è½¬é”å®š',
+			'videoControls.timelineSlider' => 'è§†é¢‘æ—¶é—´è½´',
+			'videoControls.volumeSlider' => 'éŸ³é‡è°ƒèŠ‚',
+			'videoControls.endsAt' => ({required Object time}) => '${time} ç»“æŸ',
+			'videoControls.pipActive' => 'æ­£åœ¨ç”»ä¸­ç”»æ¨¡å¼ä¸­æ’­æ”¾',
+			'videoControls.pipFailed' => 'ç”»ä¸­ç”»å¯åŠ¨å¤±è´¥',
+			'videoControls.pipErrors.androidVersion' => 'éœ€è¦ Android 8.0 æˆ–æ›´é«˜ç‰ˆæœ¬',
+			'videoControls.pipErrors.iosVersion' => 'éœ€è¦ iOS 15.0 æˆ–æ›´é«˜ç‰ˆæœ¬',
+			'videoControls.pipErrors.permissionDisabled' => 'ç”»ä¸­ç”»æƒé™å·²ç¦ç”¨ã€‚è¯·åœ¨è®¾ç½® > åº”ç”¨ > Plezy > ç”»ä¸­ç”»ä¸­å¯ç”¨',
+			'videoControls.pipErrors.notSupported' => 'æ­¤è®¾å¤‡ä¸æ”¯æŒç”»ä¸­ç”»æ¨¡å¼',
+			'videoControls.pipErrors.voSwitchFailed' => 'æ— æ³•åˆ‡æ¢ç”»ä¸­ç”»çš„è§†é¢‘è¾“å‡º',
+			'videoControls.pipErrors.failed' => 'ç”»ä¸­ç”»å¯åŠ¨å¤±è´¥',
+			'videoControls.pipErrors.unknown' => ({required Object error}) => 'å‘ç”Ÿé”™è¯¯ï¼š${error}',
+			'videoControls.chapters' => 'ç« èŠ‚',
+			'videoControls.noChaptersAvailable' => 'æ²¡æœ‰å¯ç”¨çš„ç« èŠ‚',
 			'videoControls.queue' => 'Queue',
 			'videoControls.noQueueItems' => 'No items in queue',
-			'userStatus.admin' => '管理员',
-			'userStatus.restricted' => '受限',
-			'userStatus.protected' => '受保护',
-			'userStatus.current' => '当前',
-			'messages.markedAsWatched' => '已标记为已观看',
-			'messages.markedAsUnwatched' => '已标记为未观看',
-			'messages.markedAsWatchedOffline' => '已标记为已观看 (将在联网时同步)',
-			'messages.markedAsUnwatchedOffline' => '已标记为未观看 (将在联网时同步)',
-			'messages.removedFromContinueWatching' => '已从继续观看中移除',
-			'messages.errorLoading' => ({required Object error}) => '错误: ${error}',
-			'messages.fileInfoNotAvailable' => '文件信息不可用',
-			'messages.errorLoadingFileInfo' => ({required Object error}) => '加载文件信息时出错: ${error}',
-			'messages.errorLoadingSeries' => '加载系列时出错',
-			'messages.errorLoadingSeason' => '加载季时出错',
-			'messages.musicNotSupported' => '尚不支持播放音乐',
-			'messages.logsCleared' => '日志已清除',
-			'messages.logsCopied' => '日志已复制到剪贴板',
-			'messages.noLogsAvailable' => '没有可用日志',
-			'messages.libraryScanning' => ({required Object title}) => '正在扫描 “${title}”...',
-			'messages.libraryScanStarted' => ({required Object title}) => '已开始扫描 “${title}” 媒体库',
-			'messages.libraryScanFailed' => ({required Object error}) => '无法扫描媒体库: ${error}',
-			'messages.metadataRefreshing' => ({required Object title}) => '正在刷新 “${title}” 的元数据...',
-			'messages.metadataRefreshStarted' => ({required Object title}) => '已开始刷新 “${title}” 的元数据',
-			'messages.metadataRefreshFailed' => ({required Object error}) => '无法刷新元数据: ${error}',
-			'messages.logoutConfirm' => '你确定要登出吗？',
-			'messages.noSeasonsFound' => '未找到季',
-			'messages.noEpisodesFound' => '在第一季中未找到剧集',
-			'messages.noEpisodesFoundGeneral' => '未找到剧集',
-			'messages.noResultsFound' => '未找到结果',
-			'messages.sleepTimerSet' => ({required Object label}) => '睡眠定时器已设置为 ${label}',
-			'messages.noItemsAvailable' => '没有可用的项目',
-			'messages.failedToCreatePlayQueueNoItems' => '创建播放队列失败 - 没有项目',
-			'messages.failedPlayback' => ({required Object action, required Object error}) => '无法${action}: ${error}',
-			'messages.switchingToCompatiblePlayer' => '正在切换到兼容的播放器...',
+			'userStatus.admin' => 'ç®¡ç†å‘˜',
+			'userStatus.restricted' => 'å—é™',
+			'userStatus.protected' => 'å—ä¿æŠ¤',
+			'userStatus.current' => 'å½“å‰',
+			'messages.markedAsWatched' => 'å·²æ ‡è®°ä¸ºå·²è§‚çœ‹',
+			'messages.markedAsUnwatched' => 'å·²æ ‡è®°ä¸ºæœªè§‚çœ‹',
+			'messages.markedAsWatchedOffline' => 'å·²æ ‡è®°ä¸ºå·²è§‚çœ‹ (å°†åœ¨è”ç½‘æ—¶åŒæ­¥)',
+			'messages.markedAsUnwatchedOffline' => 'å·²æ ‡è®°ä¸ºæœªè§‚çœ‹ (å°†åœ¨è”ç½‘æ—¶åŒæ­¥)',
+			'messages.removedFromContinueWatching' => 'å·²ä»Žç»§ç»­è§‚çœ‹ä¸­ç§»é™¤',
+			'messages.errorLoading' => ({required Object error}) => 'é”™è¯¯: ${error}',
+			'messages.fileInfoNotAvailable' => 'æ–‡ä»¶ä¿¡æ¯ä¸å¯ç”¨',
+			'messages.errorLoadingFileInfo' => ({required Object error}) => 'åŠ è½½æ–‡ä»¶ä¿¡æ¯æ—¶å‡ºé”™: ${error}',
+			'messages.errorLoadingSeries' => 'åŠ è½½ç³»åˆ—æ—¶å‡ºé”™',
+			'messages.errorLoadingSeason' => 'åŠ è½½å­£æ—¶å‡ºé”™',
+			'messages.musicNotSupported' => 'å°šä¸æ”¯æŒæ’­æ”¾éŸ³ä¹',
+			'messages.logsCleared' => 'æ—¥å¿—å·²æ¸…é™¤',
+			'messages.logsCopied' => 'æ—¥å¿—å·²å¤åˆ¶åˆ°å‰ªè´´æ¿',
+			'messages.noLogsAvailable' => 'æ²¡æœ‰å¯ç”¨æ—¥å¿—',
+			'messages.libraryScanning' => ({required Object title}) => 'æ­£åœ¨æ‰«æ â€œ${title}â€...',
+			'messages.libraryScanStarted' => ({required Object title}) => 'å·²å¼€å§‹æ‰«æ â€œ${title}â€ åª’ä½“åº“',
+			'messages.libraryScanFailed' => ({required Object error}) => 'æ— æ³•æ‰«æåª’ä½“åº“: ${error}',
+			'messages.metadataRefreshing' => ({required Object title}) => 'æ­£åœ¨åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®...',
+			'messages.metadataRefreshStarted' => ({required Object title}) => 'å·²å¼€å§‹åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®',
+			'messages.metadataRefreshFailed' => ({required Object error}) => 'æ— æ³•åˆ·æ–°å…ƒæ•°æ®: ${error}',
+			'messages.logoutConfirm' => 'ä½ ç¡®å®šè¦ç™»å‡ºå—ï¼Ÿ',
+			'messages.noSeasonsFound' => 'æœªæ‰¾åˆ°å­£',
+			'messages.noEpisodesFound' => 'åœ¨ç¬¬ä¸€å­£ä¸­æœªæ‰¾åˆ°å‰§é›†',
+			'messages.noEpisodesFoundGeneral' => 'æœªæ‰¾åˆ°å‰§é›†',
+			'messages.noResultsFound' => 'æœªæ‰¾åˆ°ç»“æžœ',
+			'messages.sleepTimerSet' => ({required Object label}) => 'ç¡çœ å®šæ—¶å™¨å·²è®¾ç½®ä¸º ${label}',
+			'messages.noItemsAvailable' => 'æ²¡æœ‰å¯ç”¨çš„é¡¹ç›®',
+			'messages.failedToCreatePlayQueueNoItems' => 'åˆ›å»ºæ’­æ”¾é˜Ÿåˆ—å¤±è´¥ - æ²¡æœ‰é¡¹ç›®',
+			'messages.failedPlayback' => ({required Object action, required Object error}) => 'æ— æ³•${action}: ${error}',
+			'messages.switchingToCompatiblePlayer' => 'æ­£åœ¨åˆ‡æ¢åˆ°å…¼å®¹çš„æ’­æ”¾å™¨...',
 			'messages.logsUploaded' => 'Logs uploaded',
 			'messages.logsUploadFailed' => 'Failed to upload logs',
 			'messages.logId' => 'Log ID',
-			'subtitlingStyling.stylingOptions' => '样式选项',
-			'subtitlingStyling.fontSize' => '字号',
-			'subtitlingStyling.textColor' => '文本颜色',
-			'subtitlingStyling.borderSize' => '边框大小',
-			'subtitlingStyling.borderColor' => '边框颜色',
-			'subtitlingStyling.backgroundOpacity' => '背景不透明度',
-			'subtitlingStyling.backgroundColor' => '背景颜色',
+			'subtitlingStyling.stylingOptions' => 'æ ·å¼é€‰é¡¹',
+			'subtitlingStyling.fontSize' => 'å­—å·',
+			'subtitlingStyling.textColor' => 'æ–‡æœ¬é¢œè‰²',
+			'subtitlingStyling.borderSize' => 'è¾¹æ¡†å¤§å°',
+			'subtitlingStyling.borderColor' => 'è¾¹æ¡†é¢œè‰²',
+			'subtitlingStyling.backgroundOpacity' => 'èƒŒæ™¯ä¸é€æ˜Žåº¦',
+			'subtitlingStyling.backgroundColor' => 'èƒŒæ™¯é¢œè‰²',
 			'subtitlingStyling.position' => 'Position',
-			'mpvConfig.title' => 'mpv 配置',
-			'mpvConfig.description' => '高级视频播放器设置',
-			'mpvConfig.presets' => '预设',
-			'mpvConfig.noPresets' => '没有保存的预设',
-			'mpvConfig.saveAsPreset' => '保存为预设...',
-			'mpvConfig.presetName' => '预设名称',
-			'mpvConfig.presetNameHint' => '输入此预设的名称',
-			'mpvConfig.loadPreset' => '加载',
-			'mpvConfig.deletePreset' => '删除',
-			'mpvConfig.presetSaved' => '预设已保存',
-			'mpvConfig.presetLoaded' => '预设已加载',
-			'mpvConfig.presetDeleted' => '预设已删除',
-			'mpvConfig.confirmDeletePreset' => '确定要删除此预设吗？',
+			'mpvConfig.title' => 'mpv é…ç½®',
+			'mpvConfig.description' => 'é«˜çº§è§†é¢‘æ’­æ”¾å™¨è®¾ç½®',
+			'mpvConfig.presets' => 'é¢„è®¾',
+			'mpvConfig.noPresets' => 'æ²¡æœ‰ä¿å­˜çš„é¢„è®¾',
+			'mpvConfig.saveAsPreset' => 'ä¿å­˜ä¸ºé¢„è®¾...',
+			'mpvConfig.presetName' => 'é¢„è®¾åç§°',
+			'mpvConfig.presetNameHint' => 'è¾“å…¥æ­¤é¢„è®¾çš„åç§°',
+			'mpvConfig.loadPreset' => 'åŠ è½½',
+			'mpvConfig.deletePreset' => 'åˆ é™¤',
+			'mpvConfig.presetSaved' => 'é¢„è®¾å·²ä¿å­˜',
+			'mpvConfig.presetLoaded' => 'é¢„è®¾å·²åŠ è½½',
+			'mpvConfig.presetDeleted' => 'é¢„è®¾å·²åˆ é™¤',
+			'mpvConfig.confirmDeletePreset' => 'ç¡®å®šè¦åˆ é™¤æ­¤é¢„è®¾å—ï¼Ÿ',
 			'mpvConfig.configPlaceholder' => 'gpu-api=vulkan\nhwdec=auto\n# comment',
-			'dialog.confirmAction' => '确认操作',
-			'discover.title' => '发现',
-			'discover.switchProfile' => '切换用户',
-			'discover.noContentAvailable' => '没有可用内容',
-			'discover.addMediaToLibraries' => '请向你的媒体库添加一些媒体',
-			'discover.continueWatching' => '继续观看',
+			'dialog.confirmAction' => 'ç¡®è®¤æ“ä½œ',
+			'discover.title' => 'å‘çŽ°',
+			'discover.switchProfile' => 'åˆ‡æ¢ç”¨æˆ·',
+			'discover.noContentAvailable' => 'æ²¡æœ‰å¯ç”¨å†…å®¹',
+			'discover.addMediaToLibraries' => 'è¯·å‘ä½ çš„åª’ä½“åº“æ·»åŠ ä¸€äº›åª’ä½“',
+			'discover.continueWatching' => 'ç»§ç»­è§‚çœ‹',
 			'discover.playEpisode' => ({required Object season, required Object episode}) => 'S${season}E${episode}',
-			'discover.overview' => '概述',
-			'discover.cast' => '演员表',
-			'discover.extras' => '预告片与花絮',
-			'discover.seasons' => '季数',
-			'discover.studio' => '制作公司',
-			'discover.rating' => '年龄分级',
-			'discover.episodeCount' => ({required Object count}) => '${count} 集',
-			'discover.watchedProgress' => ({required Object watched, required Object total}) => '已观看 ${watched}/${total} 集',
-			'discover.movie' => '电影',
-			'discover.tvShow' => '电视剧',
-			'discover.minutesLeft' => ({required Object minutes}) => '剩余 ${minutes} 分钟',
-			'errors.searchFailed' => ({required Object error}) => '搜索失败: ${error}',
-			'errors.connectionTimeout' => ({required Object context}) => '加载 ${context} 时连接超时',
-			'errors.connectionFailed' => '无法连接到 Plex 服务器',
-			'errors.failedToLoad' => ({required Object context, required Object error}) => '无法加载 ${context}: ${error}',
-			'errors.noClientAvailable' => '没有可用客户端',
-			'errors.authenticationFailed' => ({required Object error}) => '验证失败: ${error}',
-			'errors.couldNotLaunchUrl' => '无法打开授权 URL',
-			'errors.pleaseEnterToken' => '请输入一个令牌',
-			'errors.invalidToken' => '令牌无效',
-			'errors.failedToVerifyToken' => ({required Object error}) => '无法验证令牌: ${error}',
-			'errors.failedToSwitchProfile' => ({required Object displayName}) => '无法切换到 ${displayName}',
-			'libraries.title' => '媒体库',
-			'libraries.scanLibraryFiles' => '扫描媒体库文件',
-			'libraries.scanLibrary' => '扫描媒体库',
-			'libraries.analyze' => '分析',
-			'libraries.analyzeLibrary' => '分析媒体库',
-			'libraries.refreshMetadata' => '刷新元数据',
-			'libraries.emptyTrash' => '清空回收站',
-			'libraries.emptyingTrash' => ({required Object title}) => '正在清空 “${title}” 的回收站...',
-			'libraries.trashEmptied' => ({required Object title}) => '已清空 “${title}” 的回收站',
-			'libraries.failedToEmptyTrash' => ({required Object error}) => '无法清空回收站: ${error}',
-			'libraries.analyzing' => ({required Object title}) => '正在分析 “${title}”...',
-			'libraries.analysisStarted' => ({required Object title}) => '已开始分析 “${title}”',
-			'libraries.failedToAnalyze' => ({required Object error}) => '无法分析媒体库: ${error}',
-			'libraries.noLibrariesFound' => '未找到媒体库',
-			'libraries.thisLibraryIsEmpty' => '此媒体库为空',
-			'libraries.all' => '全部',
-			'libraries.clearAll' => '全部清除',
-			'libraries.scanLibraryConfirm' => ({required Object title}) => '确定要扫描 “${title}” 吗？',
-			'libraries.analyzeLibraryConfirm' => ({required Object title}) => '确定要分析 “${title}” 吗？',
-			'libraries.refreshMetadataConfirm' => ({required Object title}) => '确定要刷新 “${title}” 的元数据吗？',
-			'libraries.emptyTrashConfirm' => ({required Object title}) => '确定要清空 “${title}” 的回收站吗？',
-			'libraries.manageLibraries' => '管理媒体库',
-			'libraries.sort' => '排序',
-			'libraries.sortBy' => '排序依据',
-			'libraries.filters' => '筛选器',
-			'libraries.confirmActionMessage' => '确定要执行此操作吗？',
-			'libraries.showLibrary' => '显示媒体库',
-			'libraries.hideLibrary' => '隐藏媒体库',
-			'libraries.libraryOptions' => '媒体库选项',
-			'libraries.content' => '媒体库内容',
-			'libraries.selectLibrary' => '选择媒体库',
-			'libraries.filtersWithCount' => ({required Object count}) => '筛选器（${count}）',
-			'libraries.noRecommendations' => '暂无推荐',
-			'libraries.noCollections' => '此媒体库中没有合集',
-			'libraries.noFoldersFound' => '未找到文件夹',
-			'libraries.folders' => '文件夹',
-			'libraries.tabs.recommended' => '推荐',
-			'libraries.tabs.browse' => '浏览',
-			'libraries.tabs.collections' => '合集',
-			'libraries.tabs.playlists' => '播放列表',
-			'libraries.groupings.all' => '全部',
-			'libraries.groupings.movies' => '电影',
-			'libraries.groupings.shows' => '剧集',
-			'libraries.groupings.seasons' => '季',
-			'libraries.groupings.episodes' => '集',
-			'libraries.groupings.folders' => '文件夹',
-			'about.title' => '关于',
-			'about.openSourceLicenses' => '开源许可证',
-			'about.versionLabel' => ({required Object version}) => '版本 ${version}',
-			'about.appDescription' => '一款精美的 Flutter Plex 客户端',
-			'about.viewLicensesDescription' => '查看第三方库的许可证',
-			'serverSelection.allServerConnectionsFailed' => '无法连接到任何服务器。请检查你的网络并重试。',
-			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => '未找到 ${username} (${email}) 的服务器',
-			'serverSelection.failedToLoadServers' => ({required Object error}) => '无法加载服务器: ${error}',
-			'hubDetail.title' => '标题',
-			'hubDetail.releaseYear' => '发行年份',
-			'hubDetail.dateAdded' => '添加日期',
-			'hubDetail.rating' => '评分',
-			'hubDetail.noItemsFound' => '未找到项目',
-			'logs.clearLogs' => '清除日志',
-			'logs.copyLogs' => '复制日志',
+			'discover.overview' => 'æ¦‚è¿°',
+			'discover.cast' => 'æ¼”å‘˜è¡¨',
+			'discover.extras' => 'é¢„å‘Šç‰‡ä¸ŽèŠ±çµ®',
+			'discover.seasons' => 'å­£æ•°',
+			'discover.studio' => 'åˆ¶ä½œå…¬å¸',
+			'discover.rating' => 'å¹´é¾„åˆ†çº§',
+			'discover.episodeCount' => ({required Object count}) => '${count} é›†',
+			'discover.watchedProgress' => ({required Object watched, required Object total}) => 'å·²è§‚çœ‹ ${watched}/${total} é›†',
+			'discover.movie' => 'ç”µå½±',
+			'discover.tvShow' => 'ç”µè§†å‰§',
+			'discover.minutesLeft' => ({required Object minutes}) => 'å‰©ä½™ ${minutes} åˆ†é’Ÿ',
+			'errors.searchFailed' => ({required Object error}) => 'æœç´¢å¤±è´¥: ${error}',
+			'errors.connectionTimeout' => ({required Object context}) => 'åŠ è½½ ${context} æ—¶è¿žæŽ¥è¶…æ—¶',
+			'errors.connectionFailed' => 'æ— æ³•è¿žæŽ¥åˆ° Plex æœåŠ¡å™¨',
+			'errors.failedToLoad' => ({required Object context, required Object error}) => 'æ— æ³•åŠ è½½ ${context}: ${error}',
+			'errors.noClientAvailable' => 'æ²¡æœ‰å¯ç”¨å®¢æˆ·ç«¯',
+			'errors.authenticationFailed' => ({required Object error}) => 'éªŒè¯å¤±è´¥: ${error}',
+			'errors.couldNotLaunchUrl' => 'æ— æ³•æ‰“å¼€æŽˆæƒ URL',
+			'errors.pleaseEnterToken' => 'è¯·è¾“å…¥ä¸€ä¸ªä»¤ç‰Œ',
+			'errors.invalidToken' => 'ä»¤ç‰Œæ— æ•ˆ',
+			'errors.failedToVerifyToken' => ({required Object error}) => 'æ— æ³•éªŒè¯ä»¤ç‰Œ: ${error}',
+			'errors.failedToSwitchProfile' => ({required Object displayName}) => 'æ— æ³•åˆ‡æ¢åˆ° ${displayName}',
+			'libraries.title' => 'åª’ä½“åº“',
+			'libraries.scanLibraryFiles' => 'æ‰«æåª’ä½“åº“æ–‡ä»¶',
+			'libraries.scanLibrary' => 'æ‰«æåª’ä½“åº“',
+			'libraries.analyze' => 'åˆ†æž',
+			'libraries.analyzeLibrary' => 'åˆ†æžåª’ä½“åº“',
+			'libraries.refreshMetadata' => 'åˆ·æ–°å…ƒæ•°æ®',
+			'libraries.emptyTrash' => 'æ¸…ç©ºå›žæ”¶ç«™',
+			'libraries.emptyingTrash' => ({required Object title}) => 'æ­£åœ¨æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™...',
+			'libraries.trashEmptied' => ({required Object title}) => 'å·²æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™',
+			'libraries.failedToEmptyTrash' => ({required Object error}) => 'æ— æ³•æ¸…ç©ºå›žæ”¶ç«™: ${error}',
+			'libraries.analyzing' => ({required Object title}) => 'æ­£åœ¨åˆ†æž â€œ${title}â€...',
+			'libraries.analysisStarted' => ({required Object title}) => 'å·²å¼€å§‹åˆ†æž â€œ${title}â€',
+			'libraries.failedToAnalyze' => ({required Object error}) => 'æ— æ³•åˆ†æžåª’ä½“åº“: ${error}',
+			'libraries.noLibrariesFound' => 'æœªæ‰¾åˆ°åª’ä½“åº“',
+			'libraries.thisLibraryIsEmpty' => 'æ­¤åª’ä½“åº“ä¸ºç©º',
+			'libraries.all' => 'å…¨éƒ¨',
+			'libraries.clearAll' => 'å…¨éƒ¨æ¸…é™¤',
+			'libraries.scanLibraryConfirm' => ({required Object title}) => 'ç¡®å®šè¦æ‰«æ â€œ${title}â€ å—ï¼Ÿ',
+			'libraries.analyzeLibraryConfirm' => ({required Object title}) => 'ç¡®å®šè¦åˆ†æž â€œ${title}â€ å—ï¼Ÿ',
+			'libraries.refreshMetadataConfirm' => ({required Object title}) => 'ç¡®å®šè¦åˆ·æ–° â€œ${title}â€ çš„å…ƒæ•°æ®å—ï¼Ÿ',
+			'libraries.emptyTrashConfirm' => ({required Object title}) => 'ç¡®å®šè¦æ¸…ç©º â€œ${title}â€ çš„å›žæ”¶ç«™å—ï¼Ÿ',
+			'libraries.manageLibraries' => 'ç®¡ç†åª’ä½“åº“',
+			'libraries.sort' => 'æŽ’åº',
+			'libraries.sortBy' => 'æŽ’åºä¾æ®',
+			'libraries.filters' => 'ç­›é€‰å™¨',
+			'libraries.confirmActionMessage' => 'ç¡®å®šè¦æ‰§è¡Œæ­¤æ“ä½œå—ï¼Ÿ',
+			'libraries.showLibrary' => 'æ˜¾ç¤ºåª’ä½“åº“',
+			'libraries.hideLibrary' => 'éšè—åª’ä½“åº“',
+			'libraries.libraryOptions' => 'åª’ä½“åº“é€‰é¡¹',
+			'libraries.content' => 'åª’ä½“åº“å†…å®¹',
+			'libraries.selectLibrary' => 'é€‰æ‹©åª’ä½“åº“',
+			'libraries.filtersWithCount' => ({required Object count}) => 'ç­›é€‰å™¨ï¼ˆ${count}ï¼‰',
+			'libraries.noRecommendations' => 'æš‚æ— æŽ¨è',
+			'libraries.noCollections' => 'æ­¤åª’ä½“åº“ä¸­æ²¡æœ‰åˆé›†',
+			'libraries.noFoldersFound' => 'æœªæ‰¾åˆ°æ–‡ä»¶å¤¹',
+			'libraries.folders' => 'æ–‡ä»¶å¤¹',
+			'libraries.tabs.recommended' => 'æŽ¨è',
+			'libraries.tabs.browse' => 'æµè§ˆ',
+			'libraries.tabs.collections' => 'åˆé›†',
+			'libraries.tabs.playlists' => 'æ’­æ”¾åˆ—è¡¨',
+			'libraries.groupings.all' => 'å…¨éƒ¨',
+			'libraries.groupings.movies' => 'ç”µå½±',
+			'libraries.groupings.shows' => 'å‰§é›†',
+			'libraries.groupings.seasons' => 'å­£',
+			'libraries.groupings.episodes' => 'é›†',
+			'libraries.groupings.folders' => 'æ–‡ä»¶å¤¹',
+			'about.title' => 'å…³äºŽ',
+			'about.openSourceLicenses' => 'å¼€æºè®¸å¯è¯',
+			'about.versionLabel' => ({required Object version}) => 'ç‰ˆæœ¬ ${version}',
+			'about.appDescription' => 'ä¸€æ¬¾ç²¾ç¾Žçš„ Flutter Plex å®¢æˆ·ç«¯',
+			'about.viewLicensesDescription' => 'æŸ¥çœ‹ç¬¬ä¸‰æ–¹åº“çš„è®¸å¯è¯',
+			'serverSelection.allServerConnectionsFailed' => 'æ— æ³•è¿žæŽ¥åˆ°ä»»ä½•æœåŠ¡å™¨ã€‚è¯·æ£€æŸ¥ä½ çš„ç½‘ç»œå¹¶é‡è¯•ã€‚',
+			'serverSelection.noServersFoundForAccount' => ({required Object username, required Object email}) => 'æœªæ‰¾åˆ° ${username} (${email}) çš„æœåŠ¡å™¨',
+			'serverSelection.failedToLoadServers' => ({required Object error}) => 'æ— æ³•åŠ è½½æœåŠ¡å™¨: ${error}',
+			'hubDetail.title' => 'æ ‡é¢˜',
+			'hubDetail.releaseYear' => 'å‘è¡Œå¹´ä»½',
+			'hubDetail.dateAdded' => 'æ·»åŠ æ—¥æœŸ',
+			'hubDetail.rating' => 'è¯„åˆ†',
+			'hubDetail.noItemsFound' => 'æœªæ‰¾åˆ°é¡¹ç›®',
+			'logs.clearLogs' => 'æ¸…é™¤æ—¥å¿—',
+			'logs.copyLogs' => 'å¤åˆ¶æ—¥å¿—',
 			'logs.uploadLogs' => 'Upload Logs',
-			'logs.error' => '错误:',
-			'logs.stackTrace' => '堆栈跟踪 (Stack Trace):',
-			'licenses.relatedPackages' => '相关软件包',
-			'licenses.license' => '许可证',
-			'licenses.licenseNumber' => ({required Object number}) => '许可证 ${number}',
-			'licenses.licensesCount' => ({required Object count}) => '${count} 个许可证',
-			'navigation.libraries' => '媒体库',
-			'navigation.downloads' => '下载',
-			'navigation.liveTv' => '电视直播',
-			'liveTv.title' => '电视直播',
-			'liveTv.channels' => '频道',
-			'liveTv.guide' => '节目指南',
-			'liveTv.noChannels' => '没有可用的频道',
-			'liveTv.noDvr' => '没有服务器配置了DVR',
-			'liveTv.tuneFailed' => '无法调谐频道',
-			'liveTv.loading' => '正在加载频道...',
-			'liveTv.nowPlaying' => '正在播放',
-			'liveTv.noPrograms' => '没有可用的节目数据',
-			'liveTv.channelNumber' => ({required Object number}) => '频道 ${number}',
-			'liveTv.live' => '直播',
-			'liveTv.hd' => '高清',
-			'liveTv.premiere' => '新',
+			'logs.error' => 'é”™è¯¯:',
+			'logs.stackTrace' => 'å †æ ˆè·Ÿè¸ª (Stack Trace):',
+			'licenses.relatedPackages' => 'ç›¸å…³è½¯ä»¶åŒ…',
+			'licenses.license' => 'è®¸å¯è¯',
+			'licenses.licenseNumber' => ({required Object number}) => 'è®¸å¯è¯ ${number}',
+			'licenses.licensesCount' => ({required Object count}) => '${count} ä¸ªè®¸å¯è¯',
+			'navigation.libraries' => 'åª’ä½“åº“',
+			'navigation.downloads' => 'ä¸‹è½½',
+			'navigation.liveTv' => 'ç”µè§†ç›´æ’­',
+			'liveTv.title' => 'ç”µè§†ç›´æ’­',
+			'liveTv.channels' => 'é¢‘é“',
+			'liveTv.guide' => 'èŠ‚ç›®æŒ‡å—',
+			'liveTv.noChannels' => 'æ²¡æœ‰å¯ç”¨çš„é¢‘é“',
+			'liveTv.noDvr' => 'æ²¡æœ‰æœåŠ¡å™¨é…ç½®äº†DVR',
+			'liveTv.tuneFailed' => 'æ— æ³•è°ƒè°é¢‘é“',
+			'liveTv.loading' => 'æ­£åœ¨åŠ è½½é¢‘é“...',
+			'liveTv.nowPlaying' => 'æ­£åœ¨æ’­æ”¾',
+			'liveTv.noPrograms' => 'æ²¡æœ‰å¯ç”¨çš„èŠ‚ç›®æ•°æ®',
+			'liveTv.channelNumber' => ({required Object number}) => 'é¢‘é“ ${number}',
+			'liveTv.live' => 'ç›´æ’­',
+			'liveTv.hd' => 'é«˜æ¸…',
+			'liveTv.premiere' => 'æ–°',
 			_ => null,
 		} ?? switch (path) {
-			'liveTv.reloadGuide' => '重新加载节目指南',
-			'liveTv.allChannels' => '所有频道',
-			'liveTv.now' => '现在',
-			'liveTv.today' => '今天',
-			'liveTv.midnight' => '午夜',
-			'liveTv.overnight' => '凌晨',
-			'liveTv.morning' => '上午',
-			'liveTv.daytime' => '白天',
-			'liveTv.evening' => '晚上',
-			'liveTv.lateNight' => '深夜',
-			'liveTv.whatsOn' => '正在播出',
-			'liveTv.watchChannel' => '观看频道',
-			'downloads.title' => '下载',
-			'downloads.manage' => '管理',
-			'downloads.tvShows' => '电视剧',
-			'downloads.movies' => '电影',
-			'downloads.noDownloads' => '暂无下载',
-			'downloads.noDownloadsDescription' => '下载的内容将在此处显示以供离线观看',
-			'downloads.downloadNow' => '下载',
-			'downloads.deleteDownload' => '删除下载',
-			'downloads.retryDownload' => '重试下载',
-			'downloads.downloadQueued' => '下载已排队',
-			'downloads.episodesQueued' => ({required Object count}) => '${count} 集已加入下载队列',
-			'downloads.downloadDeleted' => '下载已删除',
-			'downloads.deleteConfirm' => ({required Object title}) => '确定要删除 "${title}" 吗？下载的文件将从您的设备中删除。',
-			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => '正在删除 ${title}... (${current}/${total})',
-			'downloads.noDownloadsTree' => '暂无下载',
-			'downloads.pauseAll' => '全部暂停',
-			'downloads.resumeAll' => '全部继续',
-			'downloads.deleteAll' => '全部删除',
-			'playlists.title' => '播放列表',
-			'playlists.noPlaylists' => '未找到播放列表',
-			'playlists.create' => '创建播放列表',
-			'playlists.playlistName' => '播放列表名称',
-			'playlists.enterPlaylistName' => '输入播放列表名称',
-			'playlists.delete' => '删除播放列表',
-			'playlists.removeItem' => '从播放列表中移除',
-			'playlists.smartPlaylist' => '智能播放列表',
-			'playlists.itemCount' => ({required Object count}) => '${count} 个项目',
-			'playlists.oneItem' => '1 个项目',
-			'playlists.emptyPlaylist' => '此播放列表为空',
-			'playlists.deleteConfirm' => '删除播放列表？',
-			'playlists.deleteMessage' => ({required Object name}) => '确定要删除 "${name}" 吗？',
-			'playlists.created' => '播放列表已创建',
-			'playlists.deleted' => '播放列表已删除',
-			'playlists.itemAdded' => '已添加到播放列表',
-			'playlists.itemRemoved' => '已从播放列表中移除',
-			'playlists.selectPlaylist' => '选择播放列表',
-			'playlists.errorCreating' => '创建播放列表失败',
-			'playlists.errorDeleting' => '删除播放列表失败',
-			'playlists.errorLoading' => '加载播放列表失败',
-			'playlists.errorAdding' => '添加到播放列表失败',
-			'playlists.errorReordering' => '重新排序播放列表项目失败',
-			'playlists.errorRemoving' => '从播放列表中移除失败',
-			'playlists.playlist' => '播放列表',
-			'collections.title' => '合集',
-			'collections.collection' => '合集',
-			'collections.empty' => '合集为空',
-			'collections.unknownLibrarySection' => '无法删除：未知的媒体库分区',
-			'collections.deleteCollection' => '删除合集',
-			'collections.deleteConfirm' => ({required Object title}) => '确定要删除"${title}"吗？此操作无法撤销。',
-			'collections.deleted' => '已删除合集',
-			'collections.deleteFailed' => '删除合集失败',
-			'collections.deleteFailedWithError' => ({required Object error}) => '删除合集失败：${error}',
-			'collections.failedToLoadItems' => ({required Object error}) => '加载合集项目失败：${error}',
-			'collections.selectCollection' => '选择合集',
-			'collections.collectionName' => '合集名称',
-			'collections.enterCollectionName' => '输入合集名称',
-			'collections.addedToCollection' => '已添加到合集',
-			'collections.errorAddingToCollection' => '添加到合集失败',
-			'collections.created' => '已创建合集',
-			'collections.removeFromCollection' => '从合集移除',
-			'collections.removeFromCollectionConfirm' => ({required Object title}) => '将“${title}”从此合集移除？',
-			'collections.removedFromCollection' => '已从合集移除',
-			'collections.removeFromCollectionFailed' => '从合集移除失败',
-			'collections.removeFromCollectionError' => ({required Object error}) => '从合集移除时出错：${error}',
-			'watchTogether.title' => '一起看',
-			'watchTogether.description' => '与朋友和家人同步观看内容',
-			'watchTogether.createSession' => '创建会话',
-			'watchTogether.creating' => '创建中...',
-			'watchTogether.joinSession' => '加入会话',
-			'watchTogether.joining' => '加入中...',
-			'watchTogether.controlMode' => '控制模式',
-			'watchTogether.controlModeQuestion' => '谁可以控制播放？',
-			'watchTogether.hostOnly' => '仅主持人',
-			'watchTogether.anyone' => '任何人',
-			'watchTogether.hostingSession' => '主持会话',
-			'watchTogether.inSession' => '在会话中',
-			'watchTogether.sessionCode' => '会话代码',
-			'watchTogether.hostControlsPlayback' => '主持人控制播放',
-			'watchTogether.anyoneCanControl' => '任何人都可以控制播放',
-			'watchTogether.hostControls' => '主持人控制',
-			'watchTogether.anyoneControls' => '任何人控制',
-			'watchTogether.participants' => '参与者',
-			'watchTogether.host' => '主持人',
-			'watchTogether.hostBadge' => '主持人',
-			'watchTogether.youAreHost' => '你是主持人',
-			'watchTogether.watchingWithOthers' => '与他人一起观看',
-			'watchTogether.endSession' => '结束会话',
-			'watchTogether.leaveSession' => '离开会话',
-			'watchTogether.endSessionQuestion' => '结束会话？',
-			'watchTogether.leaveSessionQuestion' => '离开会话？',
-			'watchTogether.endSessionConfirm' => '这将为所有参与者结束会话。',
-			'watchTogether.leaveSessionConfirm' => '你将被移出会话。',
-			'watchTogether.endSessionConfirmOverlay' => '这将为所有参与者结束观看会话。',
-			'watchTogether.leaveSessionConfirmOverlay' => '你将断开与观看会话的连接。',
-			'watchTogether.end' => '结束',
-			'watchTogether.leave' => '离开',
-			'watchTogether.syncing' => '同步中...',
-			'watchTogether.joinWatchSession' => '加入观看会话',
-			'watchTogether.enterCodeHint' => '输入8位代码',
-			'watchTogether.pasteFromClipboard' => '从剪贴板粘贴',
-			'watchTogether.pleaseEnterCode' => '请输入会话代码',
-			'watchTogether.codeMustBe8Chars' => '会话代码必须是8个字符',
-			'watchTogether.joinInstructions' => '输入主持人分享的会话代码以加入他们的观看会话。',
-			'watchTogether.failedToCreate' => '创建会话失败',
-			'watchTogether.failedToJoin' => '加入会话失败',
-			'watchTogether.sessionCodeCopied' => '会话代码已复制到剪贴板',
-			'watchTogether.relayUnreachable' => '无法连接到中继服务器。这可能是由于您的网络运营商屏蔽了连接。您仍然可以尝试，但一起观看功能可能无法正常使用。',
-			'watchTogether.reconnectingToHost' => '正在重新连接到主持人...',
-			'watchTogether.participantJoined' => ({required Object name}) => '${name} 加入了',
-			'watchTogether.participantLeft' => ({required Object name}) => '${name} 离开了',
-			'shaders.title' => '着色器',
-			'shaders.noShaderDescription' => '无视频增强',
-			'shaders.nvscalerDescription' => 'NVIDIA 图像缩放，使视频更清晰',
-			'shaders.qualityFast' => '快速',
-			'shaders.qualityHQ' => '高质量',
-			'shaders.mode' => '模式',
+			'liveTv.reloadGuide' => 'é‡æ–°åŠ è½½èŠ‚ç›®æŒ‡å—',
+			'liveTv.allChannels' => 'æ‰€æœ‰é¢‘é“',
+			'liveTv.now' => 'çŽ°åœ¨',
+			'liveTv.today' => 'ä»Šå¤©',
+			'liveTv.midnight' => 'åˆå¤œ',
+			'liveTv.overnight' => 'å‡Œæ™¨',
+			'liveTv.morning' => 'ä¸Šåˆ',
+			'liveTv.daytime' => 'ç™½å¤©',
+			'liveTv.evening' => 'æ™šä¸Š',
+			'liveTv.lateNight' => 'æ·±å¤œ',
+			'liveTv.whatsOn' => 'æ­£åœ¨æ’­å‡º',
+			'liveTv.watchChannel' => 'è§‚çœ‹é¢‘é“',
+			'downloads.title' => 'ä¸‹è½½',
+			'downloads.manage' => 'ç®¡ç†',
+			'downloads.tvShows' => 'ç”µè§†å‰§',
+			'downloads.movies' => 'ç”µå½±',
+			'downloads.noDownloads' => 'æš‚æ— ä¸‹è½½',
+			'downloads.noDownloadsDescription' => 'ä¸‹è½½çš„å†…å®¹å°†åœ¨æ­¤å¤„æ˜¾ç¤ºä»¥ä¾›ç¦»çº¿è§‚çœ‹',
+			'downloads.downloadNow' => 'ä¸‹è½½',
+			'downloads.deleteDownload' => 'åˆ é™¤ä¸‹è½½',
+			'downloads.retryDownload' => 'é‡è¯•ä¸‹è½½',
+			'downloads.downloadQueued' => 'ä¸‹è½½å·²æŽ’é˜Ÿ',
+			'downloads.episodesQueued' => ({required Object count}) => '${count} é›†å·²åŠ å…¥ä¸‹è½½é˜Ÿåˆ—',
+			'downloads.downloadDeleted' => 'ä¸‹è½½å·²åˆ é™¤',
+			'downloads.deleteConfirm' => ({required Object title}) => 'ç¡®å®šè¦åˆ é™¤ "${title}" å—ï¼Ÿä¸‹è½½çš„æ–‡ä»¶å°†ä»Žæ‚¨çš„è®¾å¤‡ä¸­åˆ é™¤ã€‚',
+			'downloads.deletingWithProgress' => ({required Object title, required Object current, required Object total}) => 'æ­£åœ¨åˆ é™¤ ${title}... (${current}/${total})',
+			'downloads.noDownloadsTree' => 'æš‚æ— ä¸‹è½½',
+			'downloads.pauseAll' => 'å…¨éƒ¨æš‚åœ',
+			'downloads.resumeAll' => 'å…¨éƒ¨ç»§ç»­',
+			'downloads.deleteAll' => 'å…¨éƒ¨åˆ é™¤',
+			'playlists.title' => 'æ’­æ”¾åˆ—è¡¨',
+			'playlists.noPlaylists' => 'æœªæ‰¾åˆ°æ’­æ”¾åˆ—è¡¨',
+			'playlists.create' => 'åˆ›å»ºæ’­æ”¾åˆ—è¡¨',
+			'playlists.playlistName' => 'æ’­æ”¾åˆ—è¡¨åç§°',
+			'playlists.enterPlaylistName' => 'è¾“å…¥æ’­æ”¾åˆ—è¡¨åç§°',
+			'playlists.delete' => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨',
+			'playlists.removeItem' => 'ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤',
+			'playlists.smartPlaylist' => 'æ™ºèƒ½æ’­æ”¾åˆ—è¡¨',
+			'playlists.itemCount' => ({required Object count}) => '${count} ä¸ªé¡¹ç›®',
+			'playlists.oneItem' => '1 ä¸ªé¡¹ç›®',
+			'playlists.emptyPlaylist' => 'æ­¤æ’­æ”¾åˆ—è¡¨ä¸ºç©º',
+			'playlists.deleteConfirm' => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨ï¼Ÿ',
+			'playlists.deleteMessage' => ({required Object name}) => 'ç¡®å®šè¦åˆ é™¤ "${name}" å—ï¼Ÿ',
+			'playlists.created' => 'æ’­æ”¾åˆ—è¡¨å·²åˆ›å»º',
+			'playlists.deleted' => 'æ’­æ”¾åˆ—è¡¨å·²åˆ é™¤',
+			'playlists.itemAdded' => 'å·²æ·»åŠ åˆ°æ’­æ”¾åˆ—è¡¨',
+			'playlists.itemRemoved' => 'å·²ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤',
+			'playlists.selectPlaylist' => 'é€‰æ‹©æ’­æ”¾åˆ—è¡¨',
+			'playlists.errorCreating' => 'åˆ›å»ºæ’­æ”¾åˆ—è¡¨å¤±è´¥',
+			'playlists.errorDeleting' => 'åˆ é™¤æ’­æ”¾åˆ—è¡¨å¤±è´¥',
+			'playlists.errorLoading' => 'åŠ è½½æ’­æ”¾åˆ—è¡¨å¤±è´¥',
+			'playlists.errorAdding' => 'æ·»åŠ åˆ°æ’­æ”¾åˆ—è¡¨å¤±è´¥',
+			'playlists.errorReordering' => 'é‡æ–°æŽ’åºæ’­æ”¾åˆ—è¡¨é¡¹ç›®å¤±è´¥',
+			'playlists.errorRemoving' => 'ä»Žæ’­æ”¾åˆ—è¡¨ä¸­ç§»é™¤å¤±è´¥',
+			'playlists.playlist' => 'æ’­æ”¾åˆ—è¡¨',
+			'collections.title' => 'åˆé›†',
+			'collections.collection' => 'åˆé›†',
+			'collections.empty' => 'åˆé›†ä¸ºç©º',
+			'collections.unknownLibrarySection' => 'æ— æ³•åˆ é™¤ï¼šæœªçŸ¥çš„åª’ä½“åº“åˆ†åŒº',
+			'collections.deleteCollection' => 'åˆ é™¤åˆé›†',
+			'collections.deleteConfirm' => ({required Object title}) => 'ç¡®å®šè¦åˆ é™¤"${title}"å—ï¼Ÿæ­¤æ“ä½œæ— æ³•æ’¤é”€ã€‚',
+			'collections.deleted' => 'å·²åˆ é™¤åˆé›†',
+			'collections.deleteFailed' => 'åˆ é™¤åˆé›†å¤±è´¥',
+			'collections.deleteFailedWithError' => ({required Object error}) => 'åˆ é™¤åˆé›†å¤±è´¥ï¼š${error}',
+			'collections.failedToLoadItems' => ({required Object error}) => 'åŠ è½½åˆé›†é¡¹ç›®å¤±è´¥ï¼š${error}',
+			'collections.selectCollection' => 'é€‰æ‹©åˆé›†',
+			'collections.collectionName' => 'åˆé›†åç§°',
+			'collections.enterCollectionName' => 'è¾“å…¥åˆé›†åç§°',
+			'collections.addedToCollection' => 'å·²æ·»åŠ åˆ°åˆé›†',
+			'collections.errorAddingToCollection' => 'æ·»åŠ åˆ°åˆé›†å¤±è´¥',
+			'collections.created' => 'å·²åˆ›å»ºåˆé›†',
+			'collections.removeFromCollection' => 'ä»Žåˆé›†ç§»é™¤',
+			'collections.removeFromCollectionConfirm' => ({required Object title}) => 'å°†â€œ${title}â€ä»Žæ­¤åˆé›†ç§»é™¤ï¼Ÿ',
+			'collections.removedFromCollection' => 'å·²ä»Žåˆé›†ç§»é™¤',
+			'collections.removeFromCollectionFailed' => 'ä»Žåˆé›†ç§»é™¤å¤±è´¥',
+			'collections.removeFromCollectionError' => ({required Object error}) => 'ä»Žåˆé›†ç§»é™¤æ—¶å‡ºé”™ï¼š${error}',
+			'watchTogether.title' => 'ä¸€èµ·çœ‹',
+			'watchTogether.description' => 'ä¸Žæœ‹å‹å’Œå®¶äººåŒæ­¥è§‚çœ‹å†…å®¹',
+			'watchTogether.createSession' => 'åˆ›å»ºä¼šè¯',
+			'watchTogether.creating' => 'åˆ›å»ºä¸­...',
+			'watchTogether.joinSession' => 'åŠ å…¥ä¼šè¯',
+			'watchTogether.joining' => 'åŠ å…¥ä¸­...',
+			'watchTogether.controlMode' => 'æŽ§åˆ¶æ¨¡å¼',
+			'watchTogether.controlModeQuestion' => 'è°å¯ä»¥æŽ§åˆ¶æ’­æ”¾ï¼Ÿ',
+			'watchTogether.hostOnly' => 'ä»…ä¸»æŒäºº',
+			'watchTogether.anyone' => 'ä»»ä½•äºº',
+			'watchTogether.hostingSession' => 'ä¸»æŒä¼šè¯',
+			'watchTogether.inSession' => 'åœ¨ä¼šè¯ä¸­',
+			'watchTogether.sessionCode' => 'ä¼šè¯ä»£ç ',
+			'watchTogether.hostControlsPlayback' => 'ä¸»æŒäººæŽ§åˆ¶æ’­æ”¾',
+			'watchTogether.anyoneCanControl' => 'ä»»ä½•äººéƒ½å¯ä»¥æŽ§åˆ¶æ’­æ”¾',
+			'watchTogether.hostControls' => 'ä¸»æŒäººæŽ§åˆ¶',
+			'watchTogether.anyoneControls' => 'ä»»ä½•äººæŽ§åˆ¶',
+			'watchTogether.participants' => 'å‚ä¸Žè€…',
+			'watchTogether.host' => 'ä¸»æŒäºº',
+			'watchTogether.hostBadge' => 'ä¸»æŒäºº',
+			'watchTogether.youAreHost' => 'ä½ æ˜¯ä¸»æŒäºº',
+			'watchTogether.watchingWithOthers' => 'ä¸Žä»–äººä¸€èµ·è§‚çœ‹',
+			'watchTogether.endSession' => 'ç»“æŸä¼šè¯',
+			'watchTogether.leaveSession' => 'ç¦»å¼€ä¼šè¯',
+			'watchTogether.endSessionQuestion' => 'ç»“æŸä¼šè¯ï¼Ÿ',
+			'watchTogether.leaveSessionQuestion' => 'ç¦»å¼€ä¼šè¯ï¼Ÿ',
+			'watchTogether.endSessionConfirm' => 'è¿™å°†ä¸ºæ‰€æœ‰å‚ä¸Žè€…ç»“æŸä¼šè¯ã€‚',
+			'watchTogether.leaveSessionConfirm' => 'ä½ å°†è¢«ç§»å‡ºä¼šè¯ã€‚',
+			'watchTogether.endSessionConfirmOverlay' => 'è¿™å°†ä¸ºæ‰€æœ‰å‚ä¸Žè€…ç»“æŸè§‚çœ‹ä¼šè¯ã€‚',
+			'watchTogether.leaveSessionConfirmOverlay' => 'ä½ å°†æ–­å¼€ä¸Žè§‚çœ‹ä¼šè¯çš„è¿žæŽ¥ã€‚',
+			'watchTogether.end' => 'ç»“æŸ',
+			'watchTogether.leave' => 'ç¦»å¼€',
+			'watchTogether.syncing' => 'åŒæ­¥ä¸­...',
+			'watchTogether.joinWatchSession' => 'åŠ å…¥è§‚çœ‹ä¼šè¯',
+			'watchTogether.enterCodeHint' => 'è¾“å…¥8ä½ä»£ç ',
+			'watchTogether.pasteFromClipboard' => 'ä»Žå‰ªè´´æ¿ç²˜è´´',
+			'watchTogether.pleaseEnterCode' => 'è¯·è¾“å…¥ä¼šè¯ä»£ç ',
+			'watchTogether.codeMustBe8Chars' => 'ä¼šè¯ä»£ç å¿…é¡»æ˜¯8ä¸ªå­—ç¬¦',
+			'watchTogether.joinInstructions' => 'è¾“å…¥ä¸»æŒäººåˆ†äº«çš„ä¼šè¯ä»£ç ä»¥åŠ å…¥ä»–ä»¬çš„è§‚çœ‹ä¼šè¯ã€‚',
+			'watchTogether.failedToCreate' => 'åˆ›å»ºä¼šè¯å¤±è´¥',
+			'watchTogether.failedToJoin' => 'åŠ å…¥ä¼šè¯å¤±è´¥',
+			'watchTogether.sessionCodeCopied' => 'ä¼šè¯ä»£ç å·²å¤åˆ¶åˆ°å‰ªè´´æ¿',
+			'watchTogether.relayUnreachable' => 'æ— æ³•è¿žæŽ¥åˆ°ä¸­ç»§æœåŠ¡å™¨ã€‚è¿™å¯èƒ½æ˜¯ç”±äºŽæ‚¨çš„ç½‘ç»œè¿è¥å•†å±è”½äº†è¿žæŽ¥ã€‚æ‚¨ä»ç„¶å¯ä»¥å°è¯•ï¼Œä½†ä¸€èµ·è§‚çœ‹åŠŸèƒ½å¯èƒ½æ— æ³•æ­£å¸¸ä½¿ç”¨ã€‚',
+			'watchTogether.reconnectingToHost' => 'æ­£åœ¨é‡æ–°è¿žæŽ¥åˆ°ä¸»æŒäºº...',
+			'watchTogether.participantJoined' => ({required Object name}) => '${name} åŠ å…¥äº†',
+			'watchTogether.participantLeft' => ({required Object name}) => '${name} left',
+			'watchTogether.invitations.button' => 'Invitations',
+			'watchTogether.invitations.buttonWithCount' => ({required Object count}) => 'Invitations (${count})',
+			'watchTogether.invitations.inviteFriend' => 'Invite friend',
+			'watchTogether.invitations.invitationSent' => 'Invitation sent',
+			'watchTogether.invitations.searchFriends' => 'Search friends',
+			'watchTogether.invitations.searchHint' => 'Type a name',
+			'watchTogether.invitations.noFriendsFound' => 'No friends found for this account',
+			'watchTogether.invitations.homeBadge' => 'Home',
+			'watchTogether.invitations.friendBadge' => 'Friend',
+			'watchTogether.invitations.inboxTitle' => 'Session invitations',
+			'watchTogether.invitations.noPending' => 'No pending invitations',
+			'watchTogether.invitations.sessionLine' => ({required Object sessionId}) => 'Session: ${sessionId}',
+			'watchTogether.invitations.mediaLine' => ({required Object mediaTitle}) => 'Media: ${mediaTitle}',
+			'watchTogether.invitations.incomingTitle' => 'Watch Together invitation',
+			'watchTogether.invitations.incomingBodyWithMedia' => ({required Object fromName, required Object mediaTitle}) => '${fromName} invited you to watch "${mediaTitle}"',
+			'watchTogether.invitations.incomingBodyWithoutMedia' => ({required Object fromName}) => '${fromName} invited you to a Watch Together session',
+			'watchTogether.invitations.later' => 'Later',
+			'watchTogether.invitations.decline' => 'Decline',
+			'watchTogether.invitations.join' => 'Join',
+			'watchTogether.invitations.close' => 'Close',
+			'shaders.title' => 'ç€è‰²å™¨',
+			'shaders.noShaderDescription' => 'æ— è§†é¢‘å¢žå¼º',
+			'shaders.nvscalerDescription' => 'NVIDIA å›¾åƒç¼©æ”¾ï¼Œä½¿è§†é¢‘æ›´æ¸…æ™°',
+			'shaders.qualityFast' => 'å¿«é€Ÿ',
+			'shaders.qualityHQ' => 'é«˜è´¨é‡',
+			'shaders.mode' => 'æ¨¡å¼',
 			'shaders.importShader' => 'Import Shader',
 			'shaders.customShaderDescription' => 'Custom GLSL shader',
 			'shaders.shaderImported' => 'Shader imported',
@@ -1952,165 +2002,165 @@ extension on TranslationsZh {
 			'shaders.deleteShader' => 'Delete Shader',
 			'shaders.deleteShaderConfirm' => ({required Object name}) => 'Delete "${name}"?',
 			'companionRemote.title' => 'Companion Remote',
-			'companionRemote.connectToDevice' => '连接到设备',
-			'companionRemote.hostRemoteSession' => '创建远程会话',
-			'companionRemote.controlThisDevice' => '使用手机控制此设备',
-			'companionRemote.remoteControl' => '远程控制',
-			'companionRemote.controlDesktop' => '控制桌面设备',
-			'companionRemote.connectedTo' => ({required Object name}) => '已连接到 ${name}',
-			'companionRemote.session.creatingSession' => '正在创建远程会话...',
-			'companionRemote.session.failedToCreate' => '创建远程会话失败：',
-			'companionRemote.session.noSession' => '没有可用的会话',
-			'companionRemote.session.scanQrCode' => '扫描 QR 码',
-			'companionRemote.session.orEnterManually' => '或手动输入',
-			'companionRemote.session.hostAddress' => '主机地址',
-			'companionRemote.session.sessionId' => '会话 ID',
+			'companionRemote.connectToDevice' => 'è¿žæŽ¥åˆ°è®¾å¤‡',
+			'companionRemote.hostRemoteSession' => 'åˆ›å»ºè¿œç¨‹ä¼šè¯',
+			'companionRemote.controlThisDevice' => 'ä½¿ç”¨æ‰‹æœºæŽ§åˆ¶æ­¤è®¾å¤‡',
+			'companionRemote.remoteControl' => 'è¿œç¨‹æŽ§åˆ¶',
+			'companionRemote.controlDesktop' => 'æŽ§åˆ¶æ¡Œé¢è®¾å¤‡',
+			'companionRemote.connectedTo' => ({required Object name}) => 'å·²è¿žæŽ¥åˆ° ${name}',
+			'companionRemote.session.creatingSession' => 'æ­£åœ¨åˆ›å»ºè¿œç¨‹ä¼šè¯...',
+			'companionRemote.session.failedToCreate' => 'åˆ›å»ºè¿œç¨‹ä¼šè¯å¤±è´¥ï¼š',
+			'companionRemote.session.noSession' => 'æ²¡æœ‰å¯ç”¨çš„ä¼šè¯',
+			'companionRemote.session.scanQrCode' => 'æ‰«æ QR ç ',
+			'companionRemote.session.orEnterManually' => 'æˆ–æ‰‹åŠ¨è¾“å…¥',
+			'companionRemote.session.hostAddress' => 'ä¸»æœºåœ°å€',
+			'companionRemote.session.sessionId' => 'ä¼šè¯ ID',
 			'companionRemote.session.pin' => 'PIN',
-			'companionRemote.session.connected' => '已连接',
-			'companionRemote.session.waitingForConnection' => '等待连接中...',
-			'companionRemote.session.usePhoneToControl' => '使用移动设备控制此应用',
-			'companionRemote.session.copiedToClipboard' => ({required Object label}) => '${label}已复制到剪贴板',
-			'companionRemote.session.copyToClipboard' => '复制到剪贴板',
-			'companionRemote.session.newSession' => '新建会话',
-			'companionRemote.session.minimize' => '最小化',
-			'companionRemote.pairing.scan' => '扫描',
-			'companionRemote.pairing.manual' => '手动',
-			'companionRemote.pairing.pairWithDesktop' => '与桌面配对',
-			'companionRemote.pairing.enterSessionDetails' => '输入桌面设备上显示的会话信息',
+			'companionRemote.session.connected' => 'å·²è¿žæŽ¥',
+			'companionRemote.session.waitingForConnection' => 'ç­‰å¾…è¿žæŽ¥ä¸­...',
+			'companionRemote.session.usePhoneToControl' => 'ä½¿ç”¨ç§»åŠ¨è®¾å¤‡æŽ§åˆ¶æ­¤åº”ç”¨',
+			'companionRemote.session.copiedToClipboard' => ({required Object label}) => '${label}å·²å¤åˆ¶åˆ°å‰ªè´´æ¿',
+			'companionRemote.session.copyToClipboard' => 'å¤åˆ¶åˆ°å‰ªè´´æ¿',
+			'companionRemote.session.newSession' => 'æ–°å»ºä¼šè¯',
+			'companionRemote.session.minimize' => 'æœ€å°åŒ–',
+			'companionRemote.pairing.scan' => 'æ‰«æ',
+			'companionRemote.pairing.manual' => 'æ‰‹åŠ¨',
+			'companionRemote.pairing.pairWithDesktop' => 'ä¸Žæ¡Œé¢é…å¯¹',
+			'companionRemote.pairing.enterSessionDetails' => 'è¾“å…¥æ¡Œé¢è®¾å¤‡ä¸Šæ˜¾ç¤ºçš„ä¼šè¯ä¿¡æ¯',
 			'companionRemote.pairing.hostAddressHint' => '192.168.1.100:48632',
-			'companionRemote.pairing.sessionIdHint' => '输入8位会话 ID',
-			'companionRemote.pairing.pinHint' => '输入6位 PIN',
-			'companionRemote.pairing.connecting' => '连接中...',
-			'companionRemote.pairing.tips' => '提示',
-			'companionRemote.pairing.tipDesktop' => '在桌面上打开 Plezy，并从设置或菜单中启用 Companion Remote',
-			'companionRemote.pairing.tipScan' => '使用扫描选项卡扫描桌面上的 QR 码以快速配对',
-			'companionRemote.pairing.tipWifi' => '请确保两台设备连接到同一个 WiFi 网络',
-			'companionRemote.pairing.cameraPermissionRequired' => '扫描 QR 码需要相机权限。\n请在设备设置中授予相机访问权限。',
-			'companionRemote.pairing.cameraError' => ({required Object error}) => '无法启动相机：${error}',
-			'companionRemote.pairing.scanInstruction' => '将相机对准桌面上显示的 QR 码',
-			'companionRemote.pairing.invalidQrCode' => '无效的 QR 码格式',
-			'companionRemote.pairing.validationHostRequired' => '请输入主机地址',
-			'companionRemote.pairing.validationHostFormat' => '格式必须为 IP:端口（例如 192.168.1.100:48632）',
-			'companionRemote.pairing.validationSessionIdRequired' => '请输入会话 ID',
-			'companionRemote.pairing.validationSessionIdLength' => '会话 ID 必须为8个字符',
-			'companionRemote.pairing.validationPinRequired' => '请输入 PIN',
-			'companionRemote.pairing.validationPinLength' => 'PIN 必须为6位数字',
-			'companionRemote.pairing.connectionTimedOut' => '连接超时。请检查会话 ID 和 PIN。',
-			'companionRemote.pairing.sessionNotFound' => '找不到会话。请检查您的凭据。',
-			'companionRemote.pairing.failedToConnect' => ({required Object error}) => '连接失败：${error}',
-			'companionRemote.remote.disconnectConfirm' => '是否要断开远程会话的连接？',
-			'companionRemote.remote.reconnecting' => '重新连接中...',
-			'companionRemote.remote.attemptOf' => ({required Object current}) => '第 ${current} 次尝试，共 5 次',
-			'companionRemote.remote.retryNow' => '立即重试',
-			'companionRemote.remote.connectionError' => '连接错误',
-			'companionRemote.remote.notConnected' => '未连接',
-			'companionRemote.remote.tabRemote' => '遥控',
-			'companionRemote.remote.tabPlay' => '播放',
-			'companionRemote.remote.tabMore' => '更多',
-			'companionRemote.remote.menu' => '菜单',
-			'companionRemote.remote.tabNavigation' => '标签导航',
-			'companionRemote.remote.tabDiscover' => '发现',
-			'companionRemote.remote.tabLibraries' => '媒体库',
-			'companionRemote.remote.tabSearch' => '搜索',
-			'companionRemote.remote.tabDownloads' => '下载',
-			'companionRemote.remote.tabSettings' => '设置',
-			'companionRemote.remote.previous' => '上一个',
-			'companionRemote.remote.playPause' => '播放/暂停',
-			'companionRemote.remote.next' => '下一个',
-			'companionRemote.remote.seekBack' => '后退',
-			'companionRemote.remote.stop' => '停止',
-			'companionRemote.remote.seekForward' => '快进',
-			'companionRemote.remote.volume' => '音量',
-			'companionRemote.remote.volumeDown' => '减小',
-			'companionRemote.remote.volumeUp' => '增大',
-			'companionRemote.remote.fullscreen' => '全屏',
-			'companionRemote.remote.subtitles' => '字幕',
-			'companionRemote.remote.audio' => '音频',
-			'companionRemote.remote.searchHint' => '在桌面上搜索...',
-			'videoSettings.playbackSettings' => '播放设置',
-			'videoSettings.playbackSpeed' => '播放速度',
-			'videoSettings.sleepTimer' => '睡眠定时器',
-			'videoSettings.audioSync' => '音频同步',
-			'videoSettings.subtitleSync' => '字幕同步',
+			'companionRemote.pairing.sessionIdHint' => 'è¾“å…¥8ä½ä¼šè¯ ID',
+			'companionRemote.pairing.pinHint' => 'è¾“å…¥6ä½ PIN',
+			'companionRemote.pairing.connecting' => 'è¿žæŽ¥ä¸­...',
+			'companionRemote.pairing.tips' => 'æç¤º',
+			'companionRemote.pairing.tipDesktop' => 'åœ¨æ¡Œé¢ä¸Šæ‰“å¼€ Plezyï¼Œå¹¶ä»Žè®¾ç½®æˆ–èœå•ä¸­å¯ç”¨ Companion Remote',
+			'companionRemote.pairing.tipScan' => 'ä½¿ç”¨æ‰«æé€‰é¡¹å¡æ‰«ææ¡Œé¢ä¸Šçš„ QR ç ä»¥å¿«é€Ÿé…å¯¹',
+			'companionRemote.pairing.tipWifi' => 'è¯·ç¡®ä¿ä¸¤å°è®¾å¤‡è¿žæŽ¥åˆ°åŒä¸€ä¸ª WiFi ç½‘ç»œ',
+			'companionRemote.pairing.cameraPermissionRequired' => 'æ‰«æ QR ç éœ€è¦ç›¸æœºæƒé™ã€‚\nè¯·åœ¨è®¾å¤‡è®¾ç½®ä¸­æŽˆäºˆç›¸æœºè®¿é—®æƒé™ã€‚',
+			'companionRemote.pairing.cameraError' => ({required Object error}) => 'æ— æ³•å¯åŠ¨ç›¸æœºï¼š${error}',
+			'companionRemote.pairing.scanInstruction' => 'å°†ç›¸æœºå¯¹å‡†æ¡Œé¢ä¸Šæ˜¾ç¤ºçš„ QR ç ',
+			'companionRemote.pairing.invalidQrCode' => 'æ— æ•ˆçš„ QR ç æ ¼å¼',
+			'companionRemote.pairing.validationHostRequired' => 'è¯·è¾“å…¥ä¸»æœºåœ°å€',
+			'companionRemote.pairing.validationHostFormat' => 'æ ¼å¼å¿…é¡»ä¸º IP:ç«¯å£ï¼ˆä¾‹å¦‚ 192.168.1.100:48632ï¼‰',
+			'companionRemote.pairing.validationSessionIdRequired' => 'è¯·è¾“å…¥ä¼šè¯ ID',
+			'companionRemote.pairing.validationSessionIdLength' => 'ä¼šè¯ ID å¿…é¡»ä¸º8ä¸ªå­—ç¬¦',
+			'companionRemote.pairing.validationPinRequired' => 'è¯·è¾“å…¥ PIN',
+			'companionRemote.pairing.validationPinLength' => 'PIN å¿…é¡»ä¸º6ä½æ•°å­—',
+			'companionRemote.pairing.connectionTimedOut' => 'è¿žæŽ¥è¶…æ—¶ã€‚è¯·æ£€æŸ¥ä¼šè¯ ID å’Œ PINã€‚',
+			'companionRemote.pairing.sessionNotFound' => 'æ‰¾ä¸åˆ°ä¼šè¯ã€‚è¯·æ£€æŸ¥æ‚¨çš„å‡­æ®ã€‚',
+			'companionRemote.pairing.failedToConnect' => ({required Object error}) => 'è¿žæŽ¥å¤±è´¥ï¼š${error}',
+			'companionRemote.remote.disconnectConfirm' => 'æ˜¯å¦è¦æ–­å¼€è¿œç¨‹ä¼šè¯çš„è¿žæŽ¥ï¼Ÿ',
+			'companionRemote.remote.reconnecting' => 'é‡æ–°è¿žæŽ¥ä¸­...',
+			'companionRemote.remote.attemptOf' => ({required Object current}) => 'ç¬¬ ${current} æ¬¡å°è¯•ï¼Œå…± 5 æ¬¡',
+			'companionRemote.remote.retryNow' => 'ç«‹å³é‡è¯•',
+			'companionRemote.remote.connectionError' => 'è¿žæŽ¥é”™è¯¯',
+			'companionRemote.remote.notConnected' => 'æœªè¿žæŽ¥',
+			'companionRemote.remote.tabRemote' => 'é¥æŽ§',
+			'companionRemote.remote.tabPlay' => 'æ’­æ”¾',
+			'companionRemote.remote.tabMore' => 'æ›´å¤š',
+			'companionRemote.remote.menu' => 'èœå•',
+			'companionRemote.remote.tabNavigation' => 'æ ‡ç­¾å¯¼èˆª',
+			'companionRemote.remote.tabDiscover' => 'å‘çŽ°',
+			'companionRemote.remote.tabLibraries' => 'åª’ä½“åº“',
+			'companionRemote.remote.tabSearch' => 'æœç´¢',
+			'companionRemote.remote.tabDownloads' => 'ä¸‹è½½',
+			'companionRemote.remote.tabSettings' => 'è®¾ç½®',
+			'companionRemote.remote.previous' => 'ä¸Šä¸€ä¸ª',
+			'companionRemote.remote.playPause' => 'æ’­æ”¾/æš‚åœ',
+			'companionRemote.remote.next' => 'ä¸‹ä¸€ä¸ª',
+			'companionRemote.remote.seekBack' => 'åŽé€€',
+			'companionRemote.remote.stop' => 'åœæ­¢',
+			'companionRemote.remote.seekForward' => 'å¿«è¿›',
+			'companionRemote.remote.volume' => 'éŸ³é‡',
+			'companionRemote.remote.volumeDown' => 'å‡å°',
+			'companionRemote.remote.volumeUp' => 'å¢žå¤§',
+			'companionRemote.remote.fullscreen' => 'å…¨å±',
+			'companionRemote.remote.subtitles' => 'å­—å¹•',
+			'companionRemote.remote.audio' => 'éŸ³é¢‘',
+			'companionRemote.remote.searchHint' => 'åœ¨æ¡Œé¢ä¸Šæœç´¢...',
+			'videoSettings.playbackSettings' => 'æ’­æ”¾è®¾ç½®',
+			'videoSettings.playbackSpeed' => 'æ’­æ”¾é€Ÿåº¦',
+			'videoSettings.sleepTimer' => 'ç¡çœ å®šæ—¶å™¨',
+			'videoSettings.audioSync' => 'éŸ³é¢‘åŒæ­¥',
+			'videoSettings.subtitleSync' => 'å­—å¹•åŒæ­¥',
 			'videoSettings.hdr' => 'HDR',
-			'videoSettings.audioOutput' => '音频输出',
-			'videoSettings.performanceOverlay' => '性能监控',
-			'videoSettings.audioPassthrough' => '音频直通',
-			'videoSettings.audioNormalization' => '音频标准化',
-			'externalPlayer.title' => '外部播放器',
-			'externalPlayer.useExternalPlayer' => '使用外部播放器',
-			'externalPlayer.useExternalPlayerDescription' => '在外部应用中打开视频，而不是使用内置播放器',
-			'externalPlayer.selectPlayer' => '选择播放器',
-			'externalPlayer.systemDefault' => '系统默认',
-			'externalPlayer.addCustomPlayer' => '添加自定义播放器',
-			'externalPlayer.playerName' => '播放器名称',
-			'externalPlayer.playerCommand' => '命令',
-			'externalPlayer.playerPackage' => '包名',
-			'externalPlayer.playerUrlScheme' => 'URL 方案',
-			'externalPlayer.customPlayer' => '自定义播放器',
-			'externalPlayer.off' => '关闭',
-			'externalPlayer.launchFailed' => '无法打开外部播放器',
-			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} 未安装',
-			'externalPlayer.playInExternalPlayer' => '在外部播放器中播放',
-			'metadataEdit.editMetadata' => '编辑...',
-			'metadataEdit.screenTitle' => '编辑元数据',
-			'metadataEdit.basicInfo' => '基本信息',
-			'metadataEdit.artwork' => '封面图片',
-			'metadataEdit.advancedSettings' => '高级设置',
-			'metadataEdit.title' => '标题',
-			'metadataEdit.sortTitle' => '排序标题',
-			'metadataEdit.originalTitle' => '原始标题',
-			'metadataEdit.releaseDate' => '上映日期',
-			'metadataEdit.contentRating' => '内容分级',
-			'metadataEdit.studio' => '制片厂',
-			'metadataEdit.tagline' => '标语',
-			'metadataEdit.summary' => '简介',
-			'metadataEdit.poster' => '海报',
-			'metadataEdit.background' => '背景',
-			'metadataEdit.selectPoster' => '选择海报',
-			'metadataEdit.selectBackground' => '选择背景',
-			'metadataEdit.fromUrl' => '从 URL',
-			'metadataEdit.uploadFile' => '上传文件',
-			'metadataEdit.enterImageUrl' => '输入图片 URL',
-			'metadataEdit.imageUrl' => '图片 URL',
-			'metadataEdit.metadataUpdated' => '元数据已更新',
-			'metadataEdit.metadataUpdateFailed' => '元数据更新失败',
-			'metadataEdit.artworkUpdated' => '封面图片已更新',
-			'metadataEdit.artworkUpdateFailed' => '封面图片更新失败',
-			'metadataEdit.noArtworkAvailable' => '没有可用的封面图片',
-			'metadataEdit.notSet' => '未设置',
-			'metadataEdit.libraryDefault' => '媒体库默认',
-			'metadataEdit.accountDefault' => '账户默认',
-			'metadataEdit.seriesDefault' => '剧集默认',
-			'metadataEdit.episodeSorting' => '剧集排序',
-			'metadataEdit.oldestFirst' => '最旧优先',
-			'metadataEdit.newestFirst' => '最新优先',
-			'metadataEdit.keep' => '保留',
-			'metadataEdit.allEpisodes' => '所有剧集',
-			'metadataEdit.latestEpisodes' => ({required Object count}) => '最新 ${count} 集',
-			'metadataEdit.latestEpisode' => '最新一集',
-			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => '过去 ${count} 天内添加的剧集',
-			'metadataEdit.deleteAfterPlaying' => '播放后删除剧集',
-			'metadataEdit.never' => '从不',
-			'metadataEdit.afterADay' => '一天后',
-			'metadataEdit.afterAWeek' => '一周后',
-			'metadataEdit.afterAMonth' => '一个月后',
-			'metadataEdit.onNextRefresh' => '下次刷新时',
-			'metadataEdit.seasons' => '季',
-			'metadataEdit.show' => '显示',
-			'metadataEdit.hide' => '隐藏',
-			'metadataEdit.episodeOrdering' => '剧集排列顺序',
-			'metadataEdit.tmdbAiring' => 'The Movie Database（播出顺序）',
-			'metadataEdit.tvdbAiring' => 'TheTVDB（播出顺序）',
-			'metadataEdit.tvdbAbsolute' => 'TheTVDB（绝对顺序）',
-			'metadataEdit.metadataLanguage' => '元数据语言',
-			'metadataEdit.useOriginalTitle' => '使用原始标题',
-			'metadataEdit.preferredAudioLanguage' => '首选音频语言',
-			'metadataEdit.preferredSubtitleLanguage' => '首选字幕语言',
-			'metadataEdit.subtitleMode' => '自动选择字幕模式',
-			'metadataEdit.manuallySelected' => '手动选择',
-			'metadataEdit.shownWithForeignAudio' => '外语音频时显示',
-			'metadataEdit.alwaysEnabled' => '始终启用',
+			'videoSettings.audioOutput' => 'éŸ³é¢‘è¾“å‡º',
+			'videoSettings.performanceOverlay' => 'æ€§èƒ½ç›‘æŽ§',
+			'videoSettings.audioPassthrough' => 'éŸ³é¢‘ç›´é€š',
+			'videoSettings.audioNormalization' => 'éŸ³é¢‘æ ‡å‡†åŒ–',
+			'externalPlayer.title' => 'å¤–éƒ¨æ’­æ”¾å™¨',
+			'externalPlayer.useExternalPlayer' => 'ä½¿ç”¨å¤–éƒ¨æ’­æ”¾å™¨',
+			'externalPlayer.useExternalPlayerDescription' => 'åœ¨å¤–éƒ¨åº”ç”¨ä¸­æ‰“å¼€è§†é¢‘ï¼Œè€Œä¸æ˜¯ä½¿ç”¨å†…ç½®æ’­æ”¾å™¨',
+			'externalPlayer.selectPlayer' => 'é€‰æ‹©æ’­æ”¾å™¨',
+			'externalPlayer.systemDefault' => 'ç³»ç»Ÿé»˜è®¤',
+			'externalPlayer.addCustomPlayer' => 'æ·»åŠ è‡ªå®šä¹‰æ’­æ”¾å™¨',
+			'externalPlayer.playerName' => 'æ’­æ”¾å™¨åç§°',
+			'externalPlayer.playerCommand' => 'å‘½ä»¤',
+			'externalPlayer.playerPackage' => 'åŒ…å',
+			'externalPlayer.playerUrlScheme' => 'URL æ–¹æ¡ˆ',
+			'externalPlayer.customPlayer' => 'è‡ªå®šä¹‰æ’­æ”¾å™¨',
+			'externalPlayer.off' => 'å…³é—­',
+			'externalPlayer.launchFailed' => 'æ— æ³•æ‰“å¼€å¤–éƒ¨æ’­æ”¾å™¨',
+			'externalPlayer.appNotInstalled' => ({required Object name}) => '${name} æœªå®‰è£…',
+			'externalPlayer.playInExternalPlayer' => 'åœ¨å¤–éƒ¨æ’­æ”¾å™¨ä¸­æ’­æ”¾',
+			'metadataEdit.editMetadata' => 'ç¼–è¾‘...',
+			'metadataEdit.screenTitle' => 'ç¼–è¾‘å…ƒæ•°æ®',
+			'metadataEdit.basicInfo' => 'åŸºæœ¬ä¿¡æ¯',
+			'metadataEdit.artwork' => 'å°é¢å›¾ç‰‡',
+			'metadataEdit.advancedSettings' => 'é«˜çº§è®¾ç½®',
+			'metadataEdit.title' => 'æ ‡é¢˜',
+			'metadataEdit.sortTitle' => 'æŽ’åºæ ‡é¢˜',
+			'metadataEdit.originalTitle' => 'åŽŸå§‹æ ‡é¢˜',
+			'metadataEdit.releaseDate' => 'ä¸Šæ˜ æ—¥æœŸ',
+			'metadataEdit.contentRating' => 'å†…å®¹åˆ†çº§',
+			'metadataEdit.studio' => 'åˆ¶ç‰‡åŽ‚',
+			'metadataEdit.tagline' => 'æ ‡è¯­',
+			'metadataEdit.summary' => 'ç®€ä»‹',
+			'metadataEdit.poster' => 'æµ·æŠ¥',
+			'metadataEdit.background' => 'èƒŒæ™¯',
+			'metadataEdit.selectPoster' => 'é€‰æ‹©æµ·æŠ¥',
+			'metadataEdit.selectBackground' => 'é€‰æ‹©èƒŒæ™¯',
+			'metadataEdit.fromUrl' => 'ä»Ž URL',
+			'metadataEdit.uploadFile' => 'ä¸Šä¼ æ–‡ä»¶',
+			'metadataEdit.enterImageUrl' => 'è¾“å…¥å›¾ç‰‡ URL',
+			'metadataEdit.imageUrl' => 'å›¾ç‰‡ URL',
+			'metadataEdit.metadataUpdated' => 'å…ƒæ•°æ®å·²æ›´æ–°',
+			'metadataEdit.metadataUpdateFailed' => 'å…ƒæ•°æ®æ›´æ–°å¤±è´¥',
+			'metadataEdit.artworkUpdated' => 'å°é¢å›¾ç‰‡å·²æ›´æ–°',
+			'metadataEdit.artworkUpdateFailed' => 'å°é¢å›¾ç‰‡æ›´æ–°å¤±è´¥',
+			'metadataEdit.noArtworkAvailable' => 'æ²¡æœ‰å¯ç”¨çš„å°é¢å›¾ç‰‡',
+			'metadataEdit.notSet' => 'æœªè®¾ç½®',
+			'metadataEdit.libraryDefault' => 'åª’ä½“åº“é»˜è®¤',
+			'metadataEdit.accountDefault' => 'è´¦æˆ·é»˜è®¤',
+			'metadataEdit.seriesDefault' => 'å‰§é›†é»˜è®¤',
+			'metadataEdit.episodeSorting' => 'å‰§é›†æŽ’åº',
+			'metadataEdit.oldestFirst' => 'æœ€æ—§ä¼˜å…ˆ',
+			'metadataEdit.newestFirst' => 'æœ€æ–°ä¼˜å…ˆ',
+			'metadataEdit.keep' => 'ä¿ç•™',
+			'metadataEdit.allEpisodes' => 'æ‰€æœ‰å‰§é›†',
+			'metadataEdit.latestEpisodes' => ({required Object count}) => 'æœ€æ–° ${count} é›†',
+			'metadataEdit.latestEpisode' => 'æœ€æ–°ä¸€é›†',
+			'metadataEdit.episodesAddedPastDays' => ({required Object count}) => 'è¿‡åŽ» ${count} å¤©å†…æ·»åŠ çš„å‰§é›†',
+			'metadataEdit.deleteAfterPlaying' => 'æ’­æ”¾åŽåˆ é™¤å‰§é›†',
+			'metadataEdit.never' => 'ä»Žä¸',
+			'metadataEdit.afterADay' => 'ä¸€å¤©åŽ',
+			'metadataEdit.afterAWeek' => 'ä¸€å‘¨åŽ',
+			'metadataEdit.afterAMonth' => 'ä¸€ä¸ªæœˆåŽ',
+			'metadataEdit.onNextRefresh' => 'ä¸‹æ¬¡åˆ·æ–°æ—¶',
+			'metadataEdit.seasons' => 'å­£',
+			'metadataEdit.show' => 'æ˜¾ç¤º',
+			'metadataEdit.hide' => 'éšè—',
+			'metadataEdit.episodeOrdering' => 'å‰§é›†æŽ’åˆ—é¡ºåº',
+			'metadataEdit.tmdbAiring' => 'The Movie Databaseï¼ˆæ’­å‡ºé¡ºåºï¼‰',
+			'metadataEdit.tvdbAiring' => 'TheTVDBï¼ˆæ’­å‡ºé¡ºåºï¼‰',
+			'metadataEdit.tvdbAbsolute' => 'TheTVDBï¼ˆç»å¯¹é¡ºåºï¼‰',
+			'metadataEdit.metadataLanguage' => 'å…ƒæ•°æ®è¯­è¨€',
+			'metadataEdit.useOriginalTitle' => 'ä½¿ç”¨åŽŸå§‹æ ‡é¢˜',
+			'metadataEdit.preferredAudioLanguage' => 'é¦–é€‰éŸ³é¢‘è¯­è¨€',
+			'metadataEdit.preferredSubtitleLanguage' => 'é¦–é€‰å­—å¹•è¯­è¨€',
+			'metadataEdit.subtitleMode' => 'è‡ªåŠ¨é€‰æ‹©å­—å¹•æ¨¡å¼',
+			'metadataEdit.manuallySelected' => 'æ‰‹åŠ¨é€‰æ‹©',
+			'metadataEdit.shownWithForeignAudio' => 'å¤–è¯­éŸ³é¢‘æ—¶æ˜¾ç¤º',
+			'metadataEdit.alwaysEnabled' => 'å§‹ç»ˆå¯ç”¨',
 			_ => null,
 		};
 	}

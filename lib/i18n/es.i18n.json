@@ -1,4 +1,4 @@
-{
+﻿{
   "app": {
     "title": "Plezy"
   },
@@ -685,7 +685,29 @@
     "relayUnreachable": "El servidor de retransmisión no está disponible. Esto puede deberse a que tu proveedor de internet bloquea la conexión. Puedes intentarlo de todos modos, pero Watch Together podría no funcionar.",
     "reconnectingToHost": "Reconectando con el anfitrión...",
     "participantJoined": "${name} se unió",
-    "participantLeft": "${name} se fue"
+    "participantLeft": "${name} se fue",
+    "invitations": {
+      "button": "Invitaciones",
+      "buttonWithCount": "Invitaciones (${count})",
+      "inviteFriend": "Invitar amigo",
+      "invitationSent": "Invitación enviada",
+      "searchFriends": "Buscar amigos",
+      "searchHint": "Escribe un nombre",
+      "noFriendsFound": "No se encontraron amigos en esta cuenta",
+      "homeBadge": "Hogar",
+      "friendBadge": "Amigo",
+      "inboxTitle": "Invitaciones a sesión",
+      "noPending": "No hay invitaciones pendientes",
+      "sessionLine": "Sesión: ${sessionId}",
+      "mediaLine": "Contenido: ${mediaTitle}",
+      "incomingTitle": "Invitación de Watch Together",
+      "incomingBodyWithMedia": "${fromName} te invitó a ver \"${mediaTitle}\"",
+      "incomingBodyWithoutMedia": "${fromName} te invitó a una sesión de Watch Together",
+      "later": "Más tarde",
+      "decline": "Rechazar",
+      "join": "Unirse",
+      "close": "Cerrar"
+    }
   },
   "downloads": {
     "title": "Descargas",
@@ -896,3 +918,4 @@
     "alwaysEnabled": "Siempre activado"
   }
 }
+
