@@ -290,7 +290,9 @@ class _NotInSessionViewState extends State<_NotInSessionView> {
           Navigator.of(dialogContext).pop();
           widget.watchTogether.setDisplayName(_currentPlexDisplayName());
           await widget.watchTogether.joinSession(invite.sessionId);
-          invites.acceptInvite(invite);
+          if (invite.isPending) {
+            invites.acceptInvite(invite);
+          }
         },
       ),
     );

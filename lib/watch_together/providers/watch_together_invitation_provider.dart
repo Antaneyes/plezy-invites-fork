@@ -13,6 +13,7 @@ import '../services/watch_together_invitation_service.dart';
 class WatchTogetherInvitationProvider with ChangeNotifier {
   final WatchTogetherInvitationService _service = WatchTogetherInvitationService();
   final List<SessionInvitation> _pendingInvites = [];
+  final List<SessionInvitation> _activeSessionInvites = [];
 
   String? _identity;
   String _displayName = 'User';
@@ -33,12 +34,18 @@ class WatchTogetherInvitationProvider with ChangeNotifier {
       _pendingInvites
         ..clear()
         ..addAll(invites.where((invite) => invite.isPending));
+      _activeSessionInvites
+        ..clear()
+        ..addAll(invites.where((invite) => invite.isRejoinable));
       notifyListeners();
     });
     _inviteReceivedSub = _service.onInviteReceived.listen((invite) {
       _pendingInvites.removeWhere((existing) => existing.id == invite.id);
+      _activeSessionInvites.removeWhere((existing) => existing.id == invite.id);
       if (invite.isPending) {
         _pendingInvites.insert(0, invite);
+      } else if (invite.isRejoinable) {
+        _activeSessionInvites.insert(0, invite);
       }
       if (!_inviteEventsController.isClosed) {
         _inviteEventsController.add(invite);
@@ -62,6 +69,7 @@ class WatchTogetherInvitationProvider with ChangeNotifier {
   }
 
   List<SessionInvitation> get pendingInvites => List.unmodifiable(_pendingInvites);
+  List<SessionInvitation> get activeSessionInvites => List.unmodifiable(_activeSessionInvites);
   int get pendingCount => _pendingInvites.length;
   bool get isConnected => _connected;
   String? get identity => _identity;
@@ -169,18 +177,22 @@ class WatchTogetherInvitationProvider with ChangeNotifier {
   void acceptInvite(SessionInvitation invitation) {
     _service.acceptInvite(invitation.id);
     _pendingInvites.removeWhere((invite) => invite.id == invitation.id);
+    _activeSessionInvites.removeWhere((invite) => invite.id == invitation.id);
+    _activeSessionInvites.insert(0, invitation.copyWith(status: InvitationStatus.accepted));
     notifyListeners();
   }
 
   void declineInvite(SessionInvitation invitation) {
     _service.declineInvite(invitation.id);
     _pendingInvites.removeWhere((invite) => invite.id == invitation.id);
+    _activeSessionInvites.removeWhere((invite) => invite.id == invitation.id);
     notifyListeners();
   }
 
   Future<void> disconnect() async {
     _identity = null;
     _pendingInvites.clear();
+    _activeSessionInvites.clear();
     await _service.disconnect();
     notifyListeners();
   }

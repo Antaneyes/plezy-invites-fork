@@ -135,54 +135,38 @@ class InvitationsInboxDialog extends StatelessWidget {
   Widget build(BuildContext context) {
     return Consumer<WatchTogetherInvitationProvider>(
       builder: (context, provider, child) {
-        final invites = provider.pendingInvites;
+        final pendingInvites = provider.pendingInvites;
+        final activeInvites = provider.activeSessionInvites;
+        final hasInvites = pendingInvites.isNotEmpty || activeInvites.isNotEmpty;
         return AlertDialog(
           title: Text(t.watchTogether.invitations.inboxTitle),
           content: SizedBox(
             width: 520,
-            child: invites.isEmpty
+            child: !hasInvites
                 ? Text(t.watchTogether.invitations.noPending)
-                : ListView.separated(
+                : ListView(
                     shrinkWrap: true,
-                    itemCount: invites.length,
-                    separatorBuilder: (_, _) => const Divider(height: 20),
-                    itemBuilder: (context, index) {
-                      final invite = invites[index];
-                      return Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(invite.fromName, style: Theme.of(context).textTheme.titleMedium),
-                          const SizedBox(height: 4),
-                          Text(
-                            t.watchTogether.invitations.sessionLine(sessionId: invite.sessionId),
-                            style: Theme.of(context).textTheme.bodySmall,
+                    children: [
+                      if (pendingInvites.isNotEmpty) ...[
+                        Text('Pendientes', style: Theme.of(context).textTheme.labelLarge),
+                        const SizedBox(height: 8),
+                        ...pendingInvites.map(
+                          (invite) => _InviteListTile(
+                            invite: invite,
+                            onJoin: () => onJoinInvitation(invite),
+                            onDecline: () => provider.declineInvite(invite),
                           ),
-                          if (invite.mediaTitle != null)
-                            Text(
-                              t.watchTogether.invitations.mediaLine(mediaTitle: invite.mediaTitle!),
-                              style: Theme.of(context).textTheme.bodySmall,
-                            ),
-                          const SizedBox(height: 8),
-                          Row(
-                            children: [
-                              TextButton(
-                                onPressed: () {
-                                  provider.declineInvite(invite);
-                                },
-                                child: Text(t.watchTogether.invitations.decline),
-                              ),
-                              const SizedBox(width: 8),
-                              FilledButton(
-                                onPressed: () async {
-                                  await onJoinInvitation(invite);
-                                },
-                                child: Text(t.watchTogether.invitations.join),
-                              ),
-                            ],
-                          ),
-                        ],
-                      );
-                    },
+                        ),
+                      ],
+                      if (activeInvites.isNotEmpty) ...[
+                        if (pendingInvites.isNotEmpty) const SizedBox(height: 16),
+                        Text('Sesiones activas', style: Theme.of(context).textTheme.labelLarge),
+                        const SizedBox(height: 8),
+                        ...activeInvites.map(
+                          (invite) => _InviteListTile(invite: invite, onJoin: () => onJoinInvitation(invite)),
+                        ),
+                      ],
+                    ],
                   ),
           ),
           actions: [
@@ -190,6 +174,51 @@ class InvitationsInboxDialog extends StatelessWidget {
           ],
         );
       },
+    );
+  }
+}
+
+class _InviteListTile extends StatelessWidget {
+  final SessionInvitation invite;
+  final Future<void> Function() onJoin;
+  final VoidCallback? onDecline;
+
+  const _InviteListTile({required this.invite, required this.onJoin, this.onDecline});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(invite.fromName, style: Theme.of(context).textTheme.titleMedium),
+          const SizedBox(height: 4),
+          Text(
+            t.watchTogether.invitations.sessionLine(sessionId: invite.sessionId),
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+          if (invite.mediaTitle != null)
+            Text(
+              t.watchTogether.invitations.mediaLine(mediaTitle: invite.mediaTitle!),
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              if (onDecline != null) ...[
+                TextButton(onPressed: onDecline, child: Text(t.watchTogether.invitations.decline)),
+                const SizedBox(width: 8),
+              ],
+              FilledButton(
+                onPressed: onJoin,
+                child: Text(onDecline != null ? t.watchTogether.invitations.join : 'Reunirse'),
+              ),
+            ],
+          ),
+          const Divider(height: 20),
+        ],
+      ),
     );
   }
 }

@@ -6,6 +6,7 @@ enum InvitationStatus { pending, accepted, declined, expired }
 
 InvitationStatus _statusFromString(String? value) {
   switch (value) {
+    case 'accepted_active':
     case 'accepted':
       return InvitationStatus.accepted;
     case 'declined':
@@ -45,6 +46,7 @@ class SessionInvitation {
   });
 
   bool get isPending => status == InvitationStatus.pending;
+  bool get isRejoinable => status == InvitationStatus.accepted;
 
   factory SessionInvitation.fromMap(Map<String, dynamic> json) {
     String? mediaTitle;
@@ -76,12 +78,8 @@ class SessionInvitation {
       fromIdentity: (json['fromIdentity'] as String?) ?? '',
       fromName: (json['fromName'] as String?) ?? 'Host',
       toIdentity: (json['toIdentity'] as String?) ?? '',
-      createdAt: DateTime.fromMillisecondsSinceEpoch(
-        (json['createdAt'] as num?)?.toInt() ?? 0,
-      ),
-      expiresAt: DateTime.fromMillisecondsSinceEpoch(
-        (json['expiresAt'] as num?)?.toInt() ?? 0,
-      ),
+      createdAt: DateTime.fromMillisecondsSinceEpoch((json['createdAt'] as num?)?.toInt() ?? 0),
+      expiresAt: DateTime.fromMillisecondsSinceEpoch((json['expiresAt'] as num?)?.toInt() ?? 0),
       status: _statusFromString(json['status'] as String?),
       mediaTitle: mediaTitle,
       controlMode: controlMode,

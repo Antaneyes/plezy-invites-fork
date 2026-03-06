@@ -308,7 +308,7 @@ func (s *Server) persistInvitationsLocked() {
 	}
 	entries := make([]invitePersisted, 0, len(s.invitations))
 	for _, invite := range s.invitations {
-		if invite.Status != "pending" {
+		if invite.Status != "pending" && invite.Status != "accepted_active" {
 			continue
 		}
 		entries = append(entries, invitePersisted{
@@ -351,11 +351,11 @@ func (s *Server) loadInvitationsFromDisk() {
 	}
 	now := time.Now()
 	for _, entry := range entries {
-		if entry.ID == "" || entry.Status != "pending" {
+		if entry.ID == "" || (entry.Status != "pending" && entry.Status != "accepted_active") {
 			continue
 		}
 		expiresAt := time.UnixMilli(entry.ExpiresAtMs)
-		if now.After(expiresAt) {
+		if entry.Status == "pending" && now.After(expiresAt) {
 			continue
 		}
 		s.invitations[entry.ID] = &Invitation{
@@ -366,11 +366,11 @@ func (s *Server) loadInvitationsFromDisk() {
 			ToIdentity:   entry.ToIdentity,
 			CreatedAt:    time.UnixMilli(entry.CreatedAtMs),
 			ExpiresAt:    expiresAt,
-			Status:       "pending",
+			Status:       entry.Status,
 			Payload:      entry.Payload,
 		}
 	}
-	log.Printf("invites: loaded %d pending invite(s) from disk", len(s.invitations))
+	log.Printf("invites: loaded %d invite(s) from disk", len(s.invitations))
 }
 
 func (s *Server) cleanupLoop() {
@@ -391,11 +391,26 @@ func (s *Server) cleanupLoop() {
 			}
 		}
 		for id, invite := range s.invitations {
-			if invite.Status != "pending" || now.After(invite.ExpiresAt) {
+			switch invite.Status {
+			case "pending":
+				if now.After(invite.ExpiresAt) {
+					delete(s.invitations, id)
+				}
+			case "accepted_active", "accepted":
+				if _, exists := s.rooms[invite.SessionID]; !exists {
+					delete(s.invitations, id)
+				}
+			default:
 				delete(s.invitations, id)
 			}
 		}
-		if len(s.invitations) > maxPendingInvites {
+		pendingCount := 0
+		for _, inv := range s.invitations {
+			if inv.Status == "pending" {
+				pendingCount++
+			}
+		}
+		if pendingCount > maxPendingInvites {
 			// Back-pressure protection: drop oldest pending invites first.
 			type pair struct {
 				id string
@@ -409,7 +424,7 @@ func (s *Server) cleanupLoop() {
 			}
 			if len(pending) > 0 {
 				// Simple O(n^2) selection for small bounded set.
-				for len(s.invitations) > maxPendingInvites {
+				for pendingCount > maxPendingInvites {
 					oldestIdx := 0
 					for idx := 1; idx < len(pending); idx++ {
 						if pending[idx].t.Before(pending[oldestIdx].t) {
@@ -417,6 +432,7 @@ func (s *Server) cleanupLoop() {
 						}
 					}
 					delete(s.invitations, pending[oldestIdx].id)
+					pendingCount--
 					pending = append(pending[:oldestIdx], pending[oldestIdx+1:]...)
 					if len(pending) == 0 {
 						break
@@ -477,7 +493,7 @@ func (s *Server) unregisterIdentity(conn *websocket.Conn) {
 	}
 }
 
-func (s *Server) pendingInvitesFor(identity string) []invitePayload {
+func (s *Server) availableInvitesFor(identity string) []invitePayload {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
 	now := time.Now()
@@ -486,10 +502,20 @@ func (s *Server) pendingInvitesFor(identity string) []invitePayload {
 		if invite.ToIdentity != identity {
 			continue
 		}
-		if invite.Status != "pending" || now.After(invite.ExpiresAt) {
+		if invite.Status == "pending" {
+			if now.After(invite.ExpiresAt) {
+				continue
+			}
+			out = append(out, invite.toPayload())
 			continue
 		}
-		out = append(out, invite.toPayload())
+		if invite.Status == "accepted_active" || invite.Status == "accepted" {
+			if _, exists := s.rooms[invite.SessionID]; !exists {
+				continue
+			}
+			out = append(out, invite.toPayload())
+			continue
+		}
 	}
 	return out
 }
@@ -699,7 +725,7 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 			currentIdentity = msg.Identity
 			s.registerIdentity(conn, msg.Identity)
 			s.sendJSON(conn, serverMsg{Type: "registered", Identity: msg.Identity})
-			pending := s.pendingInvitesFor(msg.Identity)
+			pending := s.availableInvitesFor(msg.Identity)
 			s.sendJSON(conn, serverMsg{Type: "invites", Invites: pending})
 
 		case "getInvites":
@@ -707,7 +733,7 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 				s.sendError(conn, "not_registered", "register identity first")
 				continue
 			}
-			pending := s.pendingInvitesFor(currentIdentity)
+			pending := s.availableInvitesFor(currentIdentity)
 			s.sendJSON(conn, serverMsg{Type: "invites", Invites: pending})
 
 		case "createInvite":
@@ -769,7 +795,11 @@ func (s *Server) handleWS(w http.ResponseWriter, r *http.Request) {
 				s.sendError(conn, "invite_expired", "Invite has expired")
 				continue
 			}
-			invite.Status = msg.Action
+			if msg.Action == "accepted" {
+				invite.Status = "accepted_active"
+			} else {
+				invite.Status = msg.Action
+			}
 			p := invite.toPayload()
 			payload = &p
 			fromIdentity = invite.FromIdentity
