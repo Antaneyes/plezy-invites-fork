@@ -276,6 +276,13 @@ type Server struct {
 	mu    sync.RWMutex
 }
 
+func (r *Room) hostConnected() bool {
+	r.mu.RLock()
+	defer r.mu.RUnlock()
+	_, ok := r.Peers[r.HostPeerID]
+	return ok
+}
+
 func newServer(logDir, inviteStorePath string) *Server {
 	s := &Server{
 		rooms: make(map[string]*Room),
@@ -354,6 +361,11 @@ func (s *Server) loadInvitationsFromDisk() {
 		if entry.ID == "" || (entry.Status != "pending" && entry.Status != "accepted_active") {
 			continue
 		}
+		// accepted_active invitations are only valid while a live room exists.
+		// Rooms are in-memory and are lost on relay restart, so do not restore them.
+		if entry.Status == "accepted_active" {
+			continue
+		}
 		expiresAt := time.UnixMilli(entry.ExpiresAtMs)
 		if entry.Status == "pending" && now.After(expiresAt) {
 			continue
@@ -397,7 +409,8 @@ func (s *Server) cleanupLoop() {
 					delete(s.invitations, id)
 				}
 			case "accepted_active", "accepted":
-				if _, exists := s.rooms[invite.SessionID]; !exists {
+				room, exists := s.rooms[invite.SessionID]
+				if !exists || !room.hostConnected() {
 					delete(s.invitations, id)
 				}
 			default:
@@ -510,7 +523,8 @@ func (s *Server) availableInvitesFor(identity string) []invitePayload {
 			continue
 		}
 		if invite.Status == "accepted_active" || invite.Status == "accepted" {
-			if _, exists := s.rooms[invite.SessionID]; !exists {
+			room, exists := s.rooms[invite.SessionID]
+			if !exists || !room.hostConnected() {
 				continue
 			}
 			out = append(out, invite.toPayload())
